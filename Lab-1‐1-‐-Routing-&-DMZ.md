@@ -45,4 +45,64 @@ To start configuring FW01, I started by going into vCenter, and adjusting networ
 
 ![{756D27A4-C571-4683-BCCC-6CA7C40873CE}](https://github.com/user-attachments/assets/634d3be7-35ff-4a94-a416-242bf5b8776d)
 
+I then booted and logged into FW01, here I ran the following commands to change the hostname:
+
+```
+# Enter the configuration terminal
+configure
+
+# Set the hostname
+set system host-name fw1-yourname
+
+# Commit and save the changes
+commit
+save
+
+# Exit out of the configuration terminal
+exit 
+```
+
+After this I checked the active interfaces by running the `show interfaces` command to confirm that all three of my connections were there:
+
+![{7E9A2D87-2B97-4CC5-92FB-6D9DFDBDE053}](https://github.com/user-attachments/assets/c5f95677-26c4-4828-b872-68d2f9b78147)
+
+In the off chance that there was some lingering DHCP addresses I needed to delete, I would be able to do this with the following commands:
+
+```
+# Enter the configuration terminal
+configure
+
+# Delete the DHCP address from interface eth0
+delete interfaces ethernet eth0 address dhcp
+
+# Commit and save the changes
+commit
+save
+
+# exit the configuration terminal
+exit
+```
+
+I did not have to do this in my case, so I moved on to setting descriptions for each of my interfaces. I did this by running the following commands:
+```
+# Enter the configuration terminal
+configure
+
+# Set the description for eth0
+set interfaces ethernet eth0 description SEC350-WAN
+
+# Set the description for eth1
+set interfaces ethernet eth1 description SEC350-DMZ
+
+# Set the description for eth1
+set interfaces ethernet eth1 description SEC350-LAN
+
+# Commit and save the changes
+commit
+save
+
+# Exit the configuration terminal
+exit
+```
+
 ## Deliverables
