@@ -37,4 +37,12 @@ After this I opened up a web browser and navigated to Champlain's homepage. Here
 
 ![{0CF95335-1412-4738-A641-8C6D0A56DB91}](https://github.com/user-attachments/assets/9956f957-ab58-4a06-8a5b-85df3d239f0b)
 
+With this done, I moved onto configuring FW01.
+
+### Part 02 - Configuring FW01
+
+To start configuring FW01, I started by going into vCenter, and adjusting network adapter 2 to use my DMZ network, and then added a new connection with my LAN network.
+
+![{756D27A4-C571-4683-BCCC-6CA7C40873CE}](https://github.com/user-attachments/assets/634d3be7-35ff-4a94-a416-242bf5b8776d)
+
 ## Deliverables
