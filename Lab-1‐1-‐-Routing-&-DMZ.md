@@ -24,11 +24,17 @@ adduser isaiah
 
 # Add the "isaiah" user to the sudo group
 usermod -aG sudo isaiah
+
+# Change the hostname
+hostnamectl set-hostname rw01-isaiah
 ```
 
 After this I had to assign RW01 an IP address from our IP distribution. I did this by going to my connection settings, and adding a new manual connection with an IP address of `10.0.17.42`, a subnet mask of `255.255.255.0`, and a default gateway of `10.0.17.2`. I then went into my terminal and ran the command `ip a` to display my active IP address.
 
 ![{E9F729D2-0BF9-47F4-8F3D-811A85CB14CE}](https://github.com/user-attachments/assets/19d132a8-e4a4-47f9-8379-0cd4c0723838)
 
+After this I opened up a web browser and navigated to Champlain's homepage. Here I took a screenshot for my first deliverable.
+
+![{0CF95335-1412-4738-A641-8C6D0A56DB91}](https://github.com/user-attachments/assets/9956f957-ab58-4a06-8a5b-85df3d239f0b)
 
 ## Deliverables
