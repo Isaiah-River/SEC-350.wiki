@@ -26,6 +26,9 @@ adduser isaiah
 usermod -aG sudo isaiah
 ```
 
-After this I had to assign RW01 an IP address from our IP distribution:
+After this I had to assign RW01 an IP address from our IP distribution. I did this by going to my connection settings, and adding a new manual connection with an IP address of `10.0.17.42`, a subnet mask of `255.255.255.0`, and a default gateway of `10.0.17.2`. I then went into my terminal and ran the command `ip a` to display my active IP address.
+
+![{E9F729D2-0BF9-47F4-8F3D-811A85CB14CE}](https://github.com/user-attachments/assets/19d132a8-e4a4-47f9-8379-0cd4c0723838)
+
 
 ## Deliverables
