@@ -160,5 +160,9 @@ Finally I confirmed I had connectivity by entering the configuration terminal an
 
 ![{EEB1792E-16EA-455C-BB2C-7DE737D8787E}](https://github.com/user-attachments/assets/d5acc5d4-de7d-4b2d-8818-a8492d3c285c)
 
+This wrapped up my configuration on the firewall. I moved on and started configuring web01.
+
+### Part 03 - Configuring web01
+
 
 ## Deliverables
