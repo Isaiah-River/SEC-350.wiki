@@ -1,4 +1,5 @@
-Course Description
+## Course Description:
+
 Students will examine network-based threats whether originating from the Internet or the local LAN, and learn about ways to protect, detect, and defend the enterprise network from such attacks. The relationship between user network policy and securing the network will also be explored. Students will participate in hands-on experiments and demonstrate their understanding of subject matter via projects and presentations
 
 * Introduction to Information Security, Security Policies and Standards
@@ -10,7 +11,7 @@ Students will examine network-based threats whether originating from the Interne
 * Working with Proxy Servers and Application ­Level Firewalls
 * Encryption – The Foundation for the Virtual Private Network
 
-Upon completion of this course, the student will be able to:
+## Upon completion of this course, the student will be able to:
 
 * The student will be able to segment, defend and establish visibility over an enterprise network.
 * The student will be able to configure network security devices such as network firewalls in order to segment a network and enforce network security policies.
