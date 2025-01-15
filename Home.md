@@ -21,3 +21,8 @@ Students will examine network-based threats whether originating from the Interne
 * The student will be able to research, integrate and deploy network intrusion detection tools to complement a logging infrastructure
 * The student will be able to research, duplicate and mitigate common network security vulnerabilities.
 * The student will be able to design and deploy secure remote access solutions to include site-to-site and remote access use cases.
+
+|         fw01,edge01        |             |              | web01,nginx |    log01    |     jump    |        rw01,traveler       |     wks01     |    fw-mgmt   |              | mgmt01(linux) |  wazuh(mgmt)  | mgmt02(windows) |       ca      |
+|:--------------------------:|:-----------:|:------------:|:-----------:|:-----------:|:-----------:|:--------------------------:|:-------------:|:------------:|:------------:|:-------------:|:-------------:|:---------------:|:-------------:|
+| WAN/24(Different for each) |    DMZ/29   |    LAN/24    |    DMZ/29   |    DMZ/29   |    DMZ/29   | WAN/24(Different for each) |     LAN/24    |    LAN/24    |    MGMT/28   |     LAN/24    |    MGMT/28    |     MGMT/28     |    MGMT/28    |
+|         10.0.17.142        | 172.16.50.2 | 172.16.150.2 | 172.16.50.3 | 172.16.50.5 | 172.16.50.4 |         10.0.17.42         | 172.16.150.50 | 172.16.150.3 | 172.16.200.2 | 172.16.150.10 | 172.16.200.10 |  172.16.200.11  | 172.16.200.12 |
