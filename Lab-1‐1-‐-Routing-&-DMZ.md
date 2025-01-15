@@ -228,7 +228,7 @@ save
 
 With this DNS forwarding configured, I was then able to ping google.com from web01. I took a screenshot of this for my fourth deliverable.
 
-![{18F1CDBF-53F4-4FEF-8881-A89AC325843F}](https://github.com/user-attachments/assets/8fd1b7cb-26ee-4d57-976a-deca81ee8f2e)
+![{F86ACF9D-B5FB-4CAD-84F8-C7472D16ADF0}](https://github.com/user-attachments/assets/2f65ae25-2b1d-4cca-b591-3d56509a4543)
 
 I was then able to move on, and I started to configure log01
 
