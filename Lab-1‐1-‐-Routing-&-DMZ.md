@@ -105,4 +105,31 @@ save
 exit
 ```
 
+After this I ran the `show interfaces` command again to show my connections with my newly added descriptions:
+
+![{CEC3F2D1-405F-4FF2-A711-90320ADBC9F3}](https://github.com/user-attachments/assets/5ba53b74-dc94-4bd0-87f7-b391270c1eb3)
+
+I then added the corresponding IP addresses to these connections using the following commands:
+
+```
+# Enter the configuration terminal
+configure
+
+# Set the IP address for the WAN
+set interfaces ethernet eth0 address 10.0.17.142/255.255.255.0
+
+# Set the IP address for the DMZ
+set interfaces ethernet eth1 address 172.16.50.2/255.255.255.254
+
+# Set the IP address for the LAN
+set interfaces ethernet eth2 address 172.16.150.2/255.255.255.0
+
+# Commit and save the changes
+commit
+save
+
+# Exit the configuration terminal
+exit
+```
+
 ## Deliverables
