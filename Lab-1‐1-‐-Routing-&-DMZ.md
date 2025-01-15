@@ -116,14 +116,13 @@ I then added the corresponding IP addresses to these connections using the follo
 configure
 
 # Set the IP address for the WAN
-set interfaces ethernet eth0 address 10.0.17.142/255.255.255.0
+set interfaces ethernet eth0 address 10.0.17.142/24
 
 # Set the IP address for the DMZ
-set interfaces ethernet eth1 address 172.16.50.2/255.255.255.254
+set interfaces ethernet eth1 address 172.16.50.2/29
 
 # Set the IP address for the LAN
-set interfaces ethernet eth2 address 172.16.150.2/255.255.255.0
-
+set interfaces ethernet eth2 address 172.16.150.2/24
 # Commit and save the changes
 commit
 save
@@ -131,5 +130,10 @@ save
 # Exit the configuration terminal
 exit
 ```
+
+After this I once again ran the `show interfaces` command to show my configuration:
+
+![{E7CCF03D-0CC3-4B5D-BCE9-2CC871EF96DB}](https://github.com/user-attachments/assets/47ce9df8-9e60-4e21-a297-c00d6e055933)
+
 
 ## Deliverables
