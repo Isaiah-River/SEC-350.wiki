@@ -234,6 +234,6 @@ I was then able to move on, and I started to configure log01
 
 ### Part 05 - Configuring log01
 
-To start, I booted up log01, and ensured it was on the DMZ network for now. 
+To start, I booted up log01, and ensured it was on the DMZ network for now. I then used `nmtui` to configure the hostname as well as the IP address. I gave it a manual IPv4 address of `172.16.50.5/29`, and a default gateway and nameserver of `172.16.50.2`.
 
 ## Deliverables
