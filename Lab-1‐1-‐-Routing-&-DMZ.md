@@ -191,13 +191,26 @@ set nat source rule 10 translation address masquerade
 # Commit and save the changes
 commit
 save
-
-# Exit the configuration terminal
-exit
 ```
 
 I now should of been able to ping Google's default gateway on web01, but not resolve the DNS lookup for "google.com". I checked this by running the command `ping -c1 8.8.8.8` on web01, and then `ping google.com`. I took a screenshot of the outputs for my third deliverable:
 
 ![{9652AED3-0152-4F45-8057-A6D33B9C3A3E}](https://github.com/user-attachments/assets/4b1f7f44-f81d-47be-baa6-28e429cf24bb)
+
+I then had to configure DNS forwarding on FW01. I did this by running the following commands:
+
+```
+# Enter the configuration terminal
+configure
+
+# Configure DNS forwarding on the DMZ network
+set service dns forwarding listen-address 172.16.50.2
+set service dns forwarding forwarding allow-from 172.16.50.0/29
+set service dns forwarding system
+
+# Commit and save the changes
+commit
+save
+```
 
 ## Deliverables
