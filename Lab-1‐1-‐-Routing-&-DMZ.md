@@ -1,6 +1,7 @@
 # Navigation
 ## Overview
-![image](https://github.com/user-attachments/assets/36d724aa-70e1-4133-bcd6-710f9b5ed807)
+![lab 1-1 overview](https://github.com/user-attachments/assets/1acc3858-41cb-446c-b7f5-ebc7a467e0c5)
+
 
 ## Objectives
 ## Completing the lab
