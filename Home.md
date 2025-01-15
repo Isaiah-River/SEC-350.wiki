@@ -22,6 +22,8 @@ Students will examine network-based threats whether originating from the Interne
 * The student will be able to research, duplicate and mitigate common network security vulnerabilities.
 * The student will be able to design and deploy secure remote access solutions to include site-to-site and remote access use cases.
 
+
+## IP Address Assignments 
 |         fw01,edge01        |             |              | web01,nginx |    log01    |     jump    |        rw01,traveler       |     wks01     |    fw-mgmt   |              | mgmt01(linux) |  wazuh(mgmt)  | mgmt02(windows) |       ca      |
 |:--------------------------:|:-----------:|:------------:|:-----------:|:-----------:|:-----------:|:--------------------------:|:-------------:|:------------:|:------------:|:-------------:|:-------------:|:---------------:|:-------------:|
 | WAN/24(Different for each) |    DMZ/29   |    LAN/24    |    DMZ/29   |    DMZ/29   |    DMZ/29   | WAN/24(Different for each) |     LAN/24    |    LAN/24    |    MGMT/28   |     LAN/24    |    MGMT/28    |     MGMT/28     |    MGMT/28    |
