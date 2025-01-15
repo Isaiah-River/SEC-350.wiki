@@ -155,4 +155,10 @@ save
 # Exit the configuration terminal
 exit
 ```
+
+Finally I confirmed I had connectivity by entering the configuration terminal and pinging google.com. I took a screenshot of this for my second deliverable:
+
+![{EEB1792E-16EA-455C-BB2C-7DE737D8787E}](https://github.com/user-attachments/assets/d5acc5d4-de7d-4b2d-8818-a8492d3c285c)
+
+
 ## Deliverables
