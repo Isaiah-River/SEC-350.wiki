@@ -164,5 +164,40 @@ This wrapped up my configuration on the firewall. I moved on and started configu
 
 ### Part 03 - Configuring web01
 
+I started by confirming that web01 was on my DMZ network.
+
+![{E965DAEF-3ED9-4F47-A1B7-EAC92198A879}](https://github.com/user-attachments/assets/c7eda830-c5f6-4614-a3e7-2d4f34fe8302)
+
+After this, I ran the `nmtui` command, and configured my IP address and hostname. I set the hostname to `web01-isaiah`, and gave it a manual IPv4 address of `172.16.50.3/29`, and a default gateway and nameserver of `172.16.50.2`. I then ensured that I was able to ping the default gateway by running the command `ping -c1 172.16.50.2`:
+
+![{F905CEA7-ECA1-42EF-960E-B61BE5A66E6B}](https://github.com/user-attachments/assets/bc3d4a00-0147-4202-ba10-c398753af4f4)
+
+I then attempted to ping google.com, knowing it would fail because fw01 is not configured to translate IP addresses from the DMZ yet, nor is it configured to forward DNS from the DMZ Subnet. I then moved on to configuring fw01 for NAT and DNS forwarding.
+
+### Part 04 - Configuring fw01 for NAT and DNS Forwarding on fw01
+
+Remoting back into FW01, I ran the following commands to configure NAT and DNS forwarding:
+
+```
+# Enter the configuration terminal
+configure
+
+# Create a NAT rule for DMZ to WAN
+set nat source rule 10 description "NAT from DMZ to WAN"
+set nat source rule 10 outbound-interface eth0
+set nat source rule 10 source address 172.16.50.0/29
+set nat source rule 10 translation address masquerade
+
+# Commit and save the changes
+commit
+save
+
+# Exit the configuration terminal
+exit
+```
+
+I now should of been able to ping Google's default gateway on web01, but not resolve the DNS lookup for "google.com". I checked this by running the command `ping -c1 8.8.8.8` on web01, and then `ping google.com`. I took a screenshot of the outputs for my third deliverable:
+
+![{9652AED3-0152-4F45-8057-A6D33B9C3A3E}](https://github.com/user-attachments/assets/4b1f7f44-f81d-47be-baa6-28e429cf24bb)
 
 ## Deliverables
