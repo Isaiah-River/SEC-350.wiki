@@ -172,6 +172,19 @@ After this, I ran the `nmtui` command, and configured my IP address and hostname
 
 ![{F905CEA7-ECA1-42EF-960E-B61BE5A66E6B}](https://github.com/user-attachments/assets/bc3d4a00-0147-4202-ba10-c398753af4f4)
 
+I then created a new user, set its password, and added the user to the sudoers group through the following commands:
+
+```
+# Create the user named "isaiah"
+sudo useradd isaiah
+
+# Set the password for the account
+passwd isaiah
+
+# Set the user to the wheel group 
+usermod -aG wheel isaiah
+```
+
 I then attempted to ping google.com, knowing it would fail because fw01 is not configured to translate IP addresses from the DMZ yet, nor is it configured to forward DNS from the DMZ Subnet. I then moved on to configuring fw01 for NAT and DNS forwarding.
 
 ### Part 04 - Configuring fw01 for NAT and DNS Forwarding on fw01
@@ -205,12 +218,22 @@ configure
 
 # Configure DNS forwarding on the DMZ network
 set service dns forwarding listen-address 172.16.50.2
-set service dns forwarding forwarding allow-from 172.16.50.0/29
+set service dns forwarding allow-from 172.16.50.0/29
 set service dns forwarding system
 
 # Commit and save the changes
 commit
 save
 ```
+
+With this DNS forwarding configured, I was then able to ping google.com from web01. I took a screenshot of this for my fourth deliverable.
+
+![{18F1CDBF-53F4-4FEF-8881-A89AC325843F}](https://github.com/user-attachments/assets/8fd1b7cb-26ee-4d57-976a-deca81ee8f2e)
+
+I was then able to move on, and I started to configure log01
+
+### Part 05 - Configuring log01
+
+To start, I booted up log01, and ensured it was on the DMZ network for now. 
 
 ## Deliverables
