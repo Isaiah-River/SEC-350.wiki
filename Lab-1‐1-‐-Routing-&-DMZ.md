@@ -283,4 +283,8 @@ firewall-cmd --reload
 ```
 
 With my web server up, I went on to try to connect to the web server via rw01. To do this, I needed to tell rw01 to route any address within my DMZ to my firewall's WAN interface. I did this by editing my connection, going to my IPv4 settings, clicking routes, and adding the corresponding information:
+
+![image](https://github.com/user-attachments/assets/d75c0ee9-e389-435c-bd06-fb1a2394a6ff)
+
+I clicked "OK" and saved my changes.
 ## Deliverables
