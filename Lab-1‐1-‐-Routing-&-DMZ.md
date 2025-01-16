@@ -286,5 +286,8 @@ With my web server up, I went on to try to connect to the web server via rw01. T
 
 ![image](https://github.com/user-attachments/assets/d75c0ee9-e389-435c-bd06-fb1a2394a6ff)
 
-I clicked "OK" and saved my changes.
+I clicked "OK" and saved my changes. After this I ran the `sudo systemctl restart NetworkManager` command to restart networking, and tried to navigate to the webserver at `http://172.16.50.3`, but this did not work. I then added the IP route manually through the command `sudo ip route add 172.16.50.3/29 via 10.0.17.142`. After reloading the network manager once more, I was able to connect successfully. I took a screenshot of this for my sixth deliverable:
+
+![image](https://github.com/user-attachments/assets/3ca93675-ae7b-4dab-827d-19e1b67ff1f9)
+
 ## Deliverables
