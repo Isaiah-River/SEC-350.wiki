@@ -251,4 +251,32 @@ I also changed the password of the root account before swapping users to my new 
 
 ![image](https://github.com/user-attachments/assets/eec8dc61-0983-4f54-ab5b-b8fe977ca236)
 
+I then went on to host Apache on web01.
+
+### Part 06 - Further web01 configuration & installing Apache
+
+Before I installed Apache, I ran the `sudo yum update` command to update the yum package manager. After a lengthy update, I ran the commands to install and run Apache HTTPd services:
+
+```
+# Install HTTPd services
+sudo yum install httpd
+
+# Run the service
+sudo systemctl start httpd
+
+# Ensure the service is running
+sudo systemctl status httpd
+```
+
+After this, I needed to open up ports/services on my firewall on web01 to allow connections to my web server. To do this I ran either of the following commands:
+```
+# To enable via service:
+firewall-cmd --permanent --zone=public --add-service=http
+firewall-cmd --permanent --zone=public --add-service=https
+
+# To enable via port:
+firewall-cmd --permanent --zone=public --add-port=80/tcp
+firewall-cmd --permanent --zone=public --add-port=443/tcp 
+```
+
 ## Deliverables
