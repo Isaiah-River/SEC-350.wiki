@@ -336,6 +336,22 @@ To start I checked if rsyslog was installed on web01 by running the command `sud
 
 ![image](https://github.com/user-attachments/assets/e50196af-e8b8-4511-87f7-fd504b4af33c)
 
-I then restarted the rsyslog service with the `sudo systemctl restart rsyslog` command.
+I then restarted the rsyslog service with the `sudo systemctl restart rsyslog` command. I then had to test rsyslog messaging from web01 to log01. To do this I ran the command `sudo systemctl restart rsyslog` to restart the service, and the command`sudo tail -f /var/log/messages` from log101 to look at the most recent log messages. 
+
+![image](https://github.com/user-attachments/assets/108c95a2-a100-433b-8806-8411faeb919b)
+
+I then went to web01 and ran the commands to restart rsyslog, and send a syslog message using the local logger:
+
+```
+# Restart rsyslog service
+sudo systemctl restart rsyslog
+
+# Send a syslog message
+logger -t IsaiahTest TestFromWeb01ToLog01
+```
+
+I then went back to log01, and took a screenshot of the log showing up for my seventh deliverable:
+
+![image](https://github.com/user-attachments/assets/8a88867a-1e81-400d-a0bf-3bf7d2d2bc1b)
 
 ## Deliverables
