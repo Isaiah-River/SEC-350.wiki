@@ -136,7 +136,7 @@ After this I once again ran the `show interfaces` command to show my configurati
 
 ![{E7CCF03D-0CC3-4B5D-BCE9-2CC871EF96DB}](https://github.com/user-attachments/assets/47ce9df8-9e60-4e21-a297-c00d6e055933)
 
-Next up I needed to set both the default gateway and DNS server to the SEC350-Gateway Firewall at 10.0.17.2. I did this by running the following commands:
+Next up I needed to set both the default gateway and DNS server to the SEC350-Gateway Firewall at `10.0.17.2`. I did this by running the following commands:
 
 ```
 # Enter the configuration terminal
