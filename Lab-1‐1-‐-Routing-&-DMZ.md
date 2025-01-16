@@ -354,4 +354,13 @@ I then went back to log01, and took a screenshot of the log showing up for my se
 
 ![image](https://github.com/user-attachments/assets/8a88867a-1e81-400d-a0bf-3bf7d2d2bc1b)
 
+This finished my configuration for this lab. For the last task, I simply had to remote from rw01 into web01, and then from web01 into log01.
+
+### Part 09 - Layered SSH 
+
+This last section required me to just SSH from rw01 into web01, and then from web01 into log01. I did this and took a screenshot for eighth deliverable:
+
+![image](https://github.com/user-attachments/assets/f211c57d-c5c7-482a-b7a6-7e7752ae2a45)
+
+
 ## Deliverables
