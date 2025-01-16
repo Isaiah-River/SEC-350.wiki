@@ -326,6 +326,7 @@ sudo systemctl restart rsyslog
 sudo netstat -tupan | grep 514
 ```
 
-![image](https://github.com/user-attachments/assets/a650a95b-a3a7-4d32-ba04-11fa949b9bcb)
+![image](https://github.com/user-attachments/assets/61a25f8a-9f41-45d2-a5af-0ef358d79580)
+
 
 ## Deliverables
