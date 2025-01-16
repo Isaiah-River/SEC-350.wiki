@@ -5,8 +5,8 @@
 
 ## Objectives
 ## Completing the lab
-### Part 01 - Configuring FW01
-To start this lab, I first had to configure RW01. I began by double checking my VM settings to ensure that it was connected on the SEC-350 WAN.
+### Part 01 - Configuring rw01
+To start this lab, I first had to configure rw01. I began by double-checking my VM settings to ensure that it was connected on the SEC-350 WAN.
 
 ![{BAAF7B95-4901-42B2-821A-661577FB637B}](https://github.com/user-attachments/assets/64d2c886-35da-4b88-ae82-3d4661af1827)
 
@@ -29,7 +29,7 @@ usermod -aG sudo isaiah
 hostnamectl set-hostname rw01-isaiah
 ```
 
-After this I had to assign RW01 an IP address from our IP distribution. I did this by going to my connection settings, and adding a new manual connection with an IP address of `10.0.17.42`, a subnet mask of `255.255.255.0`, and a default gateway of `10.0.17.2`. I then went into my terminal and ran the command `ip a` to display my active IP address.
+After this I had to assign rw01 an IP address from our IP distribution. I did this by going to my connection settings, and adding a new manual connection with an IP address of `10.0.17.42`, a subnet mask of `255.255.255.0`, and a default gateway of `10.0.17.2`. I then went into my terminal and ran the command `ip a` to display my active IP address.
 
 ![{E9F729D2-0BF9-47F4-8F3D-811A85CB14CE}](https://github.com/user-attachments/assets/19d132a8-e4a4-47f9-8379-0cd4c0723838)
 
@@ -37,15 +37,15 @@ After this I opened up a web browser and navigated to Champlain's homepage. Here
 
 ![{0CF95335-1412-4738-A641-8C6D0A56DB91}](https://github.com/user-attachments/assets/9956f957-ab58-4a06-8a5b-85df3d239f0b)
 
-With this done, I moved onto configuring FW01.
+With this done, I moved onto configuring fw01.
 
-### Part 02 - Configuring FW01
+### Part 02 - Configuring fw01
 
-To start configuring FW01, I started by going into vCenter, and adjusting network adapter 2 to use my DMZ network, and then added a new connection with my LAN network.
+To start configuring fw01, I started by going into vCenter, and adjusting network adapter 2 to use my DMZ network, and then added a new connection with my LAN network.
 
 ![{756D27A4-C571-4683-BCCC-6CA7C40873CE}](https://github.com/user-attachments/assets/634d3be7-35ff-4a94-a416-242bf5b8776d)
 
-I then booted and logged into FW01, here I ran the following commands to change the hostname:
+I then booted and logged into fw01, here I ran the following commands to change the hostname:
 
 ```
 # Enter the configuration terminal
@@ -132,7 +132,7 @@ save
 exit
 ```
 
-After this I once again ran the `show interfaces` command to show my configuration:
+After this, I once again ran the `show interfaces` command to show my configuration:
 
 ![{E7CCF03D-0CC3-4B5D-BCE9-2CC871EF96DB}](https://github.com/user-attachments/assets/47ce9df8-9e60-4e21-a297-c00d6e055933)
 
@@ -156,7 +156,7 @@ save
 exit
 ```
 
-Finally I confirmed I had connectivity by entering the configuration terminal and pinging google.com. I took a screenshot of this for my second deliverable:
+Finally, I confirmed I had connectivity by entering the configuration terminal and pinging google.com. I took a screenshot of this for my second deliverable:
 
 ![{EEB1792E-16EA-455C-BB2C-7DE737D8787E}](https://github.com/user-attachments/assets/d5acc5d4-de7d-4b2d-8818-a8492d3c285c)
 
@@ -277,6 +277,10 @@ firewall-cmd --permanent --zone=public --add-service=https
 # To enable via port:
 firewall-cmd --permanent --zone=public --add-port=80/tcp
 firewall-cmd --permanent --zone=public --add-port=443/tcp 
+
+# Reload the firewall
+firewall-cmd --reload
 ```
 
+With my web server up, I went on to try to connect via rw01.
 ## Deliverables
