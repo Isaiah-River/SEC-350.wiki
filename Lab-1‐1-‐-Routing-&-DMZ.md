@@ -253,7 +253,7 @@ I also changed the password of the root account before swapping users to my new 
 
 I then went on to host Apache on web01.
 
-### Part 06 - Further web01 configuration & installing Apache
+### Part 06 - Further configuration & installing a web server on web01
 
 Before I installed Apache, I ran the `sudo yum update` command to update the yum package manager. After a lengthy update, I ran the commands to install and run Apache HTTPd services:
 
