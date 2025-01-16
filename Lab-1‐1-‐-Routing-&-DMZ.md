@@ -336,18 +336,6 @@ To start I checked if rsyslog was installed on web01 by running the command `sud
 
 ![image](https://github.com/user-attachments/assets/e50196af-e8b8-4511-87f7-fd504b4af33c)
 
+I then restarted the rsyslog service with the `sudo systemctl restart rsyslog` command.
 
-
-
-
-
- following commands to create a file within the rsyslog configuration folder, and then restart the service:
-
-```
-# Create the sec350.conf file within /etc/rsyslog.d/
-sudo touch /etc/rsyslog.d/sec350.conf
-
-# Restart rsyslog
-sudo systemctl restart rsyslog
-```
 ## Deliverables
