@@ -290,4 +290,42 @@ I clicked "OK" and saved my changes. After this I ran the `sudo systemctl restar
 
 ![image](https://github.com/user-attachments/assets/3ca93675-ae7b-4dab-827d-19e1b67ff1f9)
 
+With my web server, I was able to move to the next part, involving setting up rsyslog services on log01.
+
+### Part 07 - Configuring rsyslog services on log01
+
+For this part, I had to first open port 514 for TCP/UDP on log01. To do this I ran the following commands:
+
+```
+# Open port 514 TCP/UDP
+firewall-cmd --permanent --zone=public --add-port=514/tcp
+firewall-cmd --permanent --zone=public --add-port=514/udp
+
+# Reload the firewall
+firewall-cmd --reload
+
+# Check the firewall rules
+firewall-cmd --list-all
+```
+
+I ensured that ports 514 TCP and UDP were open:
+
+![image](https://github.com/user-attachments/assets/29de0fe8-6db4-4065-bf53-331cb322a227)
+
+I then had to adjust the rsyslog.conf file to receive logs over ports 514 TCP/UDP. To do this I ran the `sudo vi /etc/rsyslog.conf` command to open the configuration file within the vi editor. Here I uncomment the following lines:
+
+![image](https://github.com/user-attachments/assets/e38b8584-d053-4655-8a69-edea09df9dce)
+
+I saved the file and ran the following commands to restart rsyslog, and to ensure that it was listening to these ports appropriately:
+
+```
+# Restart rsyslog
+sudo systemctl restart rsyslog
+
+# Check if port 514 is being listened to
+sudo netstat -tupan | grep 514
+```
+
+![image](https://github.com/user-attachments/assets/a650a95b-a3a7-4d32-ba04-11fa949b9bcb)
+
 ## Deliverables
