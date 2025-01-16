@@ -1,7 +1,7 @@
 # Navigation
 ## Overview
 
-In this [lab](https://github.com/user-attachments/files/18445539/Lab.1.1.-.Routing.and.DMZ.pdf), we began setting up an infrastructure for an enterprise that we will be building throughout the semester.
+In this [lab](https://github.com/user-attachments/files/18445539/Lab.1.1.-.Routing.and.DMZ.pdf), we began setting up an infrastructure for an enterprise that we will be building throughout the semester. A brief overview of what our infrastructure will look like after this lab can be seen below:
 
 ![lab 1-1 overview](https://github.com/user-attachments/assets/1acc3858-41cb-446c-b7f5-ebc7a467e0c5)
 
