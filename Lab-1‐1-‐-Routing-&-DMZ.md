@@ -1,9 +1,41 @@
 # Navigation
 ## Overview
+
+In this [lab](https://github.com/user-attachments/files/18445539/Lab.1.1.-.Routing.and.DMZ.pdf), we began setting up an infrastructure for an enterprise that we will be building throughout the semester.
+
 ![lab 1-1 overview](https://github.com/user-attachments/assets/1acc3858-41cb-446c-b7f5-ebc7a467e0c5)
 
-
 ## Objectives
+
+Rw01: This is the “road warrior” linux laptop.  A computer that sits outside your organization's network
+* Add sudo user
+* Configure IP configuration (ip, mask, gateway etc.)
+* Configure IP route to direct certain traffic to the organization’s DMZ
+
+Fw01: This is a vyos router/firewall that connects the SEC-350 (ISP), DMZ, and LAN networks
+* Add and set adapters in VSphere
+* Configure hostname
+* Configure ip address configuration per the 3 interfaces
+* Set default routing rules
+* Set DNS forwarding and forwarding rules
+* Set NAT rules
+
+Web01: This is the organization's CENTOS web server in the DMZ
+* Add user, set password, add to sudo (wheel) group
+* Set hostname
+* Set ip configuration (static) including Gateway and DNS
+* Set firewall rules
+* Configure as a web server
+* Configure as rsyslog client
+
+Log01: This is the organization’s CentOS log server (in DMZ for now)
+* Add user, set password, add to sudo (wheel) group
+* Set hostname
+* Set ip configuration (static) including Gateway and DNS
+* Set firewall rules
+* Configure as rsyslog server
+
+
 ## Completing the lab
 ### Part 01 - Configuring rw01
 To start this lab, I first had to configure rw01. I began by double-checking my VM settings to ensure that it was connected on the SEC-350 WAN.
