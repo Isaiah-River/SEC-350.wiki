@@ -328,5 +328,26 @@ sudo netstat -tupan | grep 514
 
 ![image](https://github.com/user-attachments/assets/61a25f8a-9f41-45d2-a5af-0ef358d79580)
 
+After confirming that rsyslog was listening to port 514, I started configuring the rsyslog client on web01.
 
+### Part 08 - Configuring rsyslog client on web01
+
+To start I checked if rsyslog was installed on web01 by running the command `sudo systemctl status rsyslog`. After I confirmed it was not installed, I ran the command `sudo yum install rsyslog` to install it. I then ran the `sudo vi /etc/rsyslog.d/sec350.conf` to create a file within the rsyslog folder, and I added the following contents to send UDP logs to the remote server at `172.16.50.5`:
+
+![image](https://github.com/user-attachments/assets/e50196af-e8b8-4511-87f7-fd504b4af33c)
+
+
+
+
+
+
+ following commands to create a file within the rsyslog configuration folder, and then restart the service:
+
+```
+# Create the sec350.conf file within /etc/rsyslog.d/
+sudo touch /etc/rsyslog.d/sec350.conf
+
+# Restart rsyslog
+sudo systemctl restart rsyslog
+```
 ## Deliverables
