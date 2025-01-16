@@ -234,6 +234,21 @@ I was then able to move on, and I started to configure log01
 
 ### Part 05 - Configuring log01
 
-To start, I booted up log01, and ensured it was on the DMZ network for now. I then used `nmtui` to configure the hostname as well as the IP address. I gave it a manual IPv4 address of `172.16.50.5/29`, and a default gateway and nameserver of `172.16.50.2`.
+To start, I booted up log01, and ensured it was on the DMZ network for now. I then used `nmtui` to configure the hostname as well as the IP address. I gave it a manual IPv4 address of `172.16.50.5/29`, and a default gateway and nameserver of `172.16.50.2`. I then created a new user, set its password, and added the user to the sudoers group through the following commands:
+
+```
+# Create the user named "isaiah"
+sudo useradd isaiah
+
+# Set the password for the account
+passwd isaiah
+
+# Set the user to the wheel group 
+usermod -aG wheel Isaiah
+```
+
+I also changed the password of the root account before swapping users to my new account using the `passwd root` command. After this I ran the `ifconfig` command to show my network configuration, and ran the `ping -c1 google.com` command to successfully ping Google. I then took a screenshot of this for my fifth deliverable:
+
+![image](https://github.com/user-attachments/assets/eec8dc61-0983-4f54-ab5b-b8fe977ca236)
 
 ## Deliverables
