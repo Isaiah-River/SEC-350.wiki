@@ -1,4 +1,17 @@
 # Navigation
+* Overview
+* Objectives
+* Completing the lab
+    * Part 01 - Configuring rw01
+    * Part 02 - Configuring fw01
+    * Part 03 - Configuring web01
+    * Part 04 - Configuring fw01 for NAT and DNS Forwarding on fw01 
+    * Part 05 - Configuring log01
+    * Part 06 - Further configuration & installing a web server on web01
+    * Part 07 - Configuring rsyslog services on log01
+    * Part 08 - Configuring rsyslog client on web01
+    * 
+
 ## Overview
 
 In this [lab](https://github.com/user-attachments/files/18445539/Lab.1.1.-.Routing.and.DMZ.pdf), we began setting up an infrastructure for an enterprise that we will be building throughout the semester. A brief overview of what our infrastructure will look like after this lab can be seen below:
