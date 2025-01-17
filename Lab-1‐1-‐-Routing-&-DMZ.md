@@ -1,16 +1,17 @@
 # Navigation
-* Overview
-* Objectives
-* Completing the lab
-    * Part 01 - Configuring rw01
-    * Part 02 - Configuring fw01
-    * Part 03 - Configuring web01
-    * Part 04 - Configuring fw01 for NAT and DNS Forwarding on fw01 
-    * Part 05 - Configuring log01
-    * Part 06 - Further configuration & installing a web server on web01
-    * Part 07 - Configuring rsyslog services on log01
-    * Part 08 - Configuring rsyslog client on web01
-    * 
+* [Overview](https://github.com/Isaiah-River/SEC-350/wiki/Lab-1%E2%80%901-%E2%80%90-Routing-&-DMZ#overview)
+* [Objectives](https://github.com/Isaiah-River/SEC-350/wiki/Lab-1%E2%80%901-%E2%80%90-Routing-&-DMZ#objectives)
+* [Completing the lab](https://github.com/Isaiah-River/SEC-350/wiki/Lab-1%E2%80%901-%E2%80%90-Routing-&-DMZ#completing-the-lab)
+    * [Part 01 - Configuring rw01](https://github.com/Isaiah-River/SEC-350/wiki/Lab-1%E2%80%901-%E2%80%90-Routing-&-DMZ#part-01---configuring-rw01)
+    * [Part 02 - Configuring fw01](https://github.com/Isaiah-River/SEC-350/wiki/Lab-1%E2%80%901-%E2%80%90-Routing-&-DMZ#part-02---configuring-fw01)
+    * [Part 03 - Configuring web01](https://github.com/Isaiah-River/SEC-350/wiki/Lab-1%E2%80%901-%E2%80%90-Routing-&-DMZ#part-03---configuring-web01)
+    * [Part 04 - Configuring fw01 for NAT and DNS Forwarding on fw01 ](https://github.com/Isaiah-River/SEC-350/wiki/Lab-1%E2%80%901-%E2%80%90-Routing-&-DMZ#part-04---configuring-fw01-for-nat-and-dns-forwarding-on-fw01)
+    * [Part 05 - Configuring log01](https://github.com/Isaiah-River/SEC-350/wiki/Lab-1%E2%80%901-%E2%80%90-Routing-&-DMZ#part-05---configuring-log01)
+    * [Part 06 - Further configuration & installing a web server on web01](https://github.com/Isaiah-River/SEC-350/wiki/Lab-1%E2%80%901-%E2%80%90-Routing-&-DMZ#part-06---further-configuration--installing-a-web-server-on-web01)
+    * [Part 07 - Configuring rsyslog services on log01](https://github.com/Isaiah-River/SEC-350/wiki/Lab-1%E2%80%901-%E2%80%90-Routing-&-DMZ#part-07---configuring-rsyslog-services-on-log01)
+    * [Part 08 - Configuring rsyslog client on web01](https://github.com/Isaiah-River/SEC-350/wiki/Lab-1%E2%80%901-%E2%80%90-Routing-&-DMZ#part-08---configuring-rsyslog-client-on-web01)
+    * [Part 09 - Layered SSH](https://github.com/Isaiah-River/SEC-350/wiki/Lab-1%E2%80%901-%E2%80%90-Routing-&-DMZ#part-09---layered-ssh)
+* [Deliverables](https://github.com/Isaiah-River/SEC-350/wiki/Lab-1%E2%80%901-%E2%80%90-Routing-&-DMZ#deliverables)
 
 ## Overview
 
