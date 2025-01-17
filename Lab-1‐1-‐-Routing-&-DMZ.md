@@ -410,3 +410,43 @@ This last section required me to just SSH from rw01 into web01, and then from we
 
 
 ## Deliverables
+
+#### Deliverable 1: Using rw01's web browser, go to champlain.edu.  Take a screenshot that shows your vsphere console name and your browser window:
+
+This screenshot shows rw01 successfully connected to the Champlain College webpage after configuring my networking.
+
+#### Deliverable 2: Successfully ping google.com from fw01:
+
+This screenshot shows a successful ping from fw01 to google.com after configuring it.
+
+#### Deliverable 3: Provide a screenshot of a successful ping from web01 to 8.8.8.8 followed by a failed DNS lookup for google.com:
+
+This screenshot shows a successful ping to Google’s public DNS at 8.8.8.8, but failing to resolve google.com.
+
+#### Deliverable 4: Submit a successful ping to google.com from web01, and make sure your hostname is correct as well:
+
+This screenshot shows web01 now successfully resolving google.com after configuring DNS forwarding.
+
+#### Deliverable 5: Submit a screenshot of your ifconfig followed by a successful ping to google.com from log01:
+
+This screenshot shows me running the ifconfig command on log01 to show my network configuration, and then a successful ping to google.com.
+
+#### Deliverable 6: Submit a screenshot showing rw01 successfully browsing the test page on your httpd server:
+
+This screenshot shows rw01 successfully accessing my web server's test page after configuring an IPv4 route to the DMZ network.
+
+#### Deliverable 7: Take a screenshot that shows the test message arriving in log01’s /var/log/messages file from web01:
+
+This screenshot shows my test message sent from web01 appearing on log01’s /var/log/messages file.
+
+#### Deliverable 8: Provide a screenshot that shows this layered ssh session:
+
+This screenshot shows me using the ssh command to remote from rw01 into web01, and then from web01 into log01.
+
+#### Deliverable 9: VYOS Tech Journal Entry. Create a standalone article on vyos. Make sure you document those commands used during this course of this lab like setting the hostname, interfaces, gateway,dns, nat and dns forwarding:
+
+Below is a link to my Github entry where I cover working with vyos, and configuring fw01:
+
+#### Deliverable 10: syslog Tech Journal Entry. Take notes on the configuration steps necessary to create a syslog server and a syslog client:
+
+Below is a link to tech journal entry where I cover creating a syslog server and client:
