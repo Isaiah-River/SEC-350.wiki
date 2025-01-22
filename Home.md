@@ -1,3 +1,11 @@
+# Navigation
+* Course Description
+* Course Outcomes
+* IP Address Assignments 
+* Course Progression
+    * Week 1
+         * Lab 1-1 - Routing & DMZ
+
 ## Course Description:
 
 Students will examine network-based threats whether originating from the Internet or the local LAN, and learn about ways to protect, detect, and defend the enterprise network from such attacks. The relationship between user network policy and securing the network will also be explored. Students will participate in hands-on experiments and demonstrate their understanding of subject matter via projects and presentations
@@ -11,8 +19,8 @@ Students will examine network-based threats whether originating from the Interne
 * Working with Proxy Servers and Application ­Level Firewalls
 * Encryption – The Foundation for the Virtual Private Network
 
-## Upon completion of this course, the student will be able to:
-
+## Course Outcomes:
+Upon completion of this course, the student will be able to
 * The student will be able to segment, defend and establish visibility over an enterprise network.
 * The student will be able to configure network security devices such as network firewalls in order to segment a network and enforce network security policies.
 * The student will be able to research, design and deploy a logging infrastructure in order to gain visibility into enterprise security events.
@@ -28,3 +36,5 @@ Students will examine network-based threats whether originating from the Interne
 |:--------------------------:|:-----------:|:------------:|:-----------:|:-----------:|:-----------:|:--------------------------:|:-------------:|:------------:|:------------:|:-------------:|:-------------:|:---------------:|:-------------:|
 | WAN/24(Different for each) |    DMZ/29   |    LAN/24    |    DMZ/29   |    DMZ/29   |    DMZ/29   | WAN/24(Different for each) |     LAN/24    |    LAN/24    |    MGMT/28   |     LAN/24    |    MGMT/28    |     MGMT/28     |    MGMT/28    |
 |         10.0.17.142        | 172.16.50.2 | 172.16.150.2 | 172.16.50.3 | 172.16.50.5 | 172.16.50.4 |         10.0.17.42         | 172.16.150.50 | 172.16.150.3 | 172.16.200.2 | 172.16.150.10 | 172.16.200.10 |  172.16.200.11  | 172.16.200.12 |
+
+## Course Progression
