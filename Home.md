@@ -40,7 +40,7 @@ Upon completion of this course, the student will be able to
 ## Course Progression
 
 ### Week 1:
-* Lecture
+* #### [Lecture- Introduction to Network and Security Controls](https://github.com/user-attachments/files/18507198/MOD01-Introduction.to.Network.and.Security.Controls.pptx.pdf)
 * #### Lab 1-1 - Routing & DMZ
 > Overview:
 >
