@@ -3,7 +3,7 @@
 In this lab, 
 ## Objectives
 ## Completing the lab
-### Part 01 - 
+### Part 01 - Resolving log discrepancies on rw01 
 
 To start this lab, I went to resolve discrepancies in the time recorded in logs. I began by testing my current syslogs by running the following commands:
 
@@ -39,5 +39,8 @@ I then took a screenshot of this for my first deliverable:
 
 ![{2D3BA8F8-E8F1-40C4-BAB1-28296BB6B9E6}](https://github.com/user-attachments/assets/b8809231-0fc8-4a2a-83b6-c98ed5520b60)
 
+### Part 02 - Resolving log discrepancies on web01 
 
+After finishing this up on rw01, I went to repeat this steps on web01. 
+### Part 02 - Resolving log discrepancies on log01 
 ## Deliverables
