@@ -413,40 +413,61 @@ This last section required me to just SSH from rw01 into web01, and then from we
 
 #### Deliverable 1: Using rw01's web browser, go to champlain.edu.  Take a screenshot that shows your vsphere console name and your browser window:
 
-This screenshot shows rw01 successfully connected to the Champlain College webpage after configuring my networking.
+> This screenshot shows rw01 successfully connected to the Champlain College webpage after configuring my networking.
+> 
+> ![image](https://github.com/user-attachments/assets/fa813a99-6340-4c62-b71a-06c06c628aab)
 
 #### Deliverable 2: Successfully ping google.com from fw01:
 
-This screenshot shows a successful ping from fw01 to google.com after configuring it.
+> This screenshot shows a successful ping from fw01 to google.com after configuring it.
+> 
+> ![image](https://github.com/user-attachments/assets/0e4288bc-3649-4ed4-be03-9d9a10b6854e)
+
 
 #### Deliverable 3: Provide a screenshot of a successful ping from web01 to 8.8.8.8 followed by a failed DNS lookup for google.com:
 
-This screenshot shows a successful ping to Google’s public DNS at 8.8.8.8, but failing to resolve google.com.
+> This screenshot shows a successful ping to Google’s public DNS at 8.8.8.8, but failing to resolve google.com.
+> 
+> ![image](https://github.com/user-attachments/assets/f7cc18d1-c617-4cec-ba02-43933df74b0f)
 
 #### Deliverable 4: Submit a successful ping to google.com from web01, and make sure your hostname is correct as well:
 
-This screenshot shows web01 now successfully resolving google.com after configuring DNS forwarding.
+> This screenshot shows web01 now successfully resolving google.com after configuring DNS forwarding.
+> 
+> ![image](https://github.com/user-attachments/assets/c4ea22d7-4841-43ed-b689-d3e7f32d85eb)
 
 #### Deliverable 5: Submit a screenshot of your ifconfig followed by a successful ping to google.com from log01:
 
-This screenshot shows me running the ifconfig command on log01 to show my network configuration, and then a successful ping to google.com.
+> This screenshot shows me running the ifconfig command on log01 to show my network configuration, and then a successful ping to google.com.
+> 
+> ![image](https://github.com/user-attachments/assets/308481a8-08a0-47db-a332-5ac828280c5a)
 
 #### Deliverable 6: Submit a screenshot showing rw01 successfully browsing the test page on your httpd server:
 
-This screenshot shows rw01 successfully accessing my web server's test page after configuring an IPv4 route to the DMZ network.
+> This screenshot shows rw01 successfully accessing my web server's test page after configuring an IPv4 route to the DMZ network.
+> 
+> ![image](https://github.com/user-attachments/assets/71b49616-f96e-47d2-8202-7cbb73e961ef)
 
 #### Deliverable 7: Take a screenshot that shows the test message arriving in log01’s /var/log/messages file from web01:
 
-This screenshot shows my test message sent from web01 appearing on log01’s /var/log/messages file.
+> This screenshot shows my test message sent from web01 appearing on log01’s /var/log/messages file.
+>
+> ![image](https://github.com/user-attachments/assets/33992b93-fa96-4335-9e13-0763f3daf104)
 
 #### Deliverable 8: Provide a screenshot that shows this layered ssh session:
 
-This screenshot shows me using the ssh command to remote from rw01 into web01, and then from web01 into log01.
+> This screenshot shows me using the ssh command to remote from rw01 into web01, and then from web01 into log01.
+> 
+> ![image](https://github.com/user-attachments/assets/c3ffdd57-caa0-4044-979f-443fddb00f67)
 
 #### Deliverable 9: VYOS Tech Journal Entry. Create a standalone article on vyos. Make sure you document those commands used during this course of this lab like setting the hostname, interfaces, gateway,dns, nat and dns forwarding:
 
-Below is a link to my Github entry where I cover working with vyos, and configuring fw01:
+> Below is a link to my Github entry where I cover working with vyos, and configuring fw01:
+> 
+> https://github.com/Isaiah-River/SEC-350/wiki/Lab-1%E2%80%901-%E2%80%90-Routing-&-DMZ#part-02---configuring-fw01
 
 #### Deliverable 10: syslog Tech Journal Entry. Take notes on the configuration steps necessary to create a syslog server and a syslog client:
 
-Below is a link to tech journal entry where I cover creating a syslog server and client:
+> Below is a link to tech journal entry where I cover creating a syslog server and client:
+>
+> https://github.com/Isaiah-River/SEC-350/wiki/Lab-1%E2%80%901-%E2%80%90-Routing-&-DMZ#part-07---configuring-rsyslog-services-on-log01
