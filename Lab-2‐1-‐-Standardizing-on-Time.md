@@ -18,8 +18,10 @@ logger -t test whattimeisit
 sudo cat /var/log/rsyslog | grep whattimeisit
 ```
 
-In my case, this was already configured properly. In the off chance it wasn't it could be fixed by running the command `sudo vi /etc/rsyslog.conf` to pull up the syslog configuration file in the Vi editor, and ensuring that the following line was not commented out:
+In my case, the time was correct. In the off chance it wasn't it could be resolved by enabling high precision timestamps. I enabled this by running the command `sudo vi /etc/rsyslog.conf` to pull up the syslog configuration file in the Vi editor, and ensuring commenting out the following line:
 
 ![{5F0DBDF6-B36B-46CB-8A0E-01723B82554E}](https://github.com/user-attachments/assets/6c1075ef-1aa6-44f9-aae6-04112cecac3e)
+
+I then
 
 ## Deliverables
