@@ -1,8 +1,8 @@
 # Navigation
-* Course Description
-* Course Outcomes
-* IP Address Assignments 
-* Course Progression
+* [Course Description](https://github.com/Isaiah-River/SEC-350/wiki#course-description)
+* [Course Outcomes](https://github.com/Isaiah-River/SEC-350/wiki#course-outcomes)
+* [IP Address Assignments ](https://github.com/Isaiah-River/SEC-350/wiki#ip-address-assignments)
+* [Course Progression](https://github.com/Isaiah-River/SEC-350/wiki#course-progression)
     * Week 1
          * Lab 1-1 - Routing & DMZ
 
@@ -38,3 +38,7 @@ Upon completion of this course, the student will be able to
 |         10.0.17.142        | 172.16.50.2 | 172.16.150.2 | 172.16.50.3 | 172.16.50.5 | 172.16.50.4 |         10.0.17.42         | 172.16.150.50 | 172.16.150.3 | 172.16.200.2 | 172.16.150.10 | 172.16.200.10 |  172.16.200.11  | 172.16.200.12 |
 
 ## Course Progression
+
+### Week 1:
+* Lecture
+* #### Lab 1-1 - Routing & DMZ
