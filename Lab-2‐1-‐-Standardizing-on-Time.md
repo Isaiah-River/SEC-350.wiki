@@ -22,14 +22,22 @@ In my case, the time was correct. In the off chance it wasn't it could be resolv
 
 ![{76586B58-6038-4E68-98D0-E08A1F86A004}](https://github.com/user-attachments/assets/8cf4a6b0-ca28-4f0b-adb1-cc8403519236)
 
-I then ran the following commands to capture a new log:
+I then ran the following commands to restart rsyslog and capture a new log:
 
 ```
+# Restart rsyslog
+sudo systemctl restart rsyslog
+
 # Create a rsyslog entry to show the date and time in the logs 
 logger -t test whattimeisit2
 
 # Grep for those logs
 sudo cat /var/log/rsyslog | grep whattimeisit
 ```
+
+I then took a screenshot of this for my first deliverable:
+
+![{2D3BA8F8-E8F1-40C4-BAB1-28296BB6B9E6}](https://github.com/user-attachments/assets/b8809231-0fc8-4a2a-83b6-c98ed5520b60)
+
 
 ## Deliverables
