@@ -1,7 +1,11 @@
 # Navigation
 ## Overview
-In this lab, 
+In this lab, I made adjustments to my rsyslog configuration files so that it would capture precise time, so there would be better consistency among my logs. 
+
 ## Objectives
+* Creating logs to display information about the date and time
+* Configuring rsyslog's configuration file to enable high precision timestamps
+
 ## Completing the lab
 ### Part 01 - Resolving log discrepancies on rw01 
 
