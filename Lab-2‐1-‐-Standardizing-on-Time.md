@@ -20,8 +20,16 @@ sudo cat /var/log/rsyslog | grep whattimeisit
 
 In my case, the time was correct. In the off chance it wasn't it could be resolved by enabling high precision timestamps. I enabled this by running the command `sudo vi /etc/rsyslog.conf` to pull up the syslog configuration file in the Vi editor, and ensuring commenting out the following line:
 
-![{5F0DBDF6-B36B-46CB-8A0E-01723B82554E}](https://github.com/user-attachments/assets/6c1075ef-1aa6-44f9-aae6-04112cecac3e)
+![{76586B58-6038-4E68-98D0-E08A1F86A004}](https://github.com/user-attachments/assets/8cf4a6b0-ca28-4f0b-adb1-cc8403519236)
 
-I then
+I then ran the following commands to capture a new log:
+
+```
+# Create a rsyslog entry to show the date and time in the logs 
+logger -t test whattimeisit2
+
+# Grep for those logs
+sudo cat /var/log/rsyslog | grep whattimeisit
+```
 
 ## Deliverables
