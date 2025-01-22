@@ -77,5 +77,44 @@ I took a screenshot of this for my second deliverable:
 
 ![{7E278F5A-C479-44F7-B56E-187ABCF5F946}](https://github.com/user-attachments/assets/d351cf3d-f480-4de2-a2dd-cf87ee93ca13)
 
-### Part 02 - Resolving log discrepancies on log01 
+I went on repeating this steps one final time on log01. 
+
+### Part 03 - Resolving log discrepancies on log01 
+
+I used the `ssh 172.16.50.5` command to remote into log01. I then ran the following commands to check the date & time once more:
+
+```
+# Display date & time
+date
+
+# Create a rsyslog entry to show the date and time in the logs 
+logger -t test log01whattimeisit
+
+# Grep for those logs
+sudo cat /var/log/messages| grep log01whattimeisit
+```
+
+![{61913F78-DE50-42AA-8DDD-B469FEAFEB0F}](https://github.com/user-attachments/assets/b617d8c7-a0bd-49fa-a415-8c5f949e711b)
+
+I then had to adjust the log settings once more. I did this by running the `sudo vi /etc/rsyslog.conf` to pull up the rsyslog configuration file. Once again I commented out a similar line as before:
+
+![{96D6AB23-AA1B-4A0E-914E-51EF4E497A0E}](https://github.com/user-attachments/assets/ff1c6f16-b7c4-45aa-a5a4-2f837483a746)
+
+I then ran the following commands to create a new log instance:
+
+```
+# Restart rsyslog
+sudo systemctl restart rsyslog
+
+# Create a rsyslog entry to show the date and time in the logs 
+logger -t test whattimeisit2
+
+# Grep for those logs
+sudo cat /var/log/rsyslog | grep whattimeisit
+```
+
+I took a screenshot of this for my third deliverable:
+
+![{EC87E691-186B-463E-B4DB-C592CAA901B0}](https://github.com/user-attachments/assets/86c3d9f1-1ac4-46eb-ba42-179bbf31190e)
+
 ## Deliverables
