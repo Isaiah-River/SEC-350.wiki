@@ -56,10 +56,26 @@ sudo cat /var/log/messages| grep whattimeisit
 
 ![{F6FF9898-F151-4372-93B9-6CFF3554010B}](https://github.com/user-attachments/assets/1c78cadd-4bbe-4fc6-b85d-29c3db6ddcbb)
 
-I then had to adjust the log settings once more. I did this by running the `sudo vi /etc/rsyslog.conf` to pull up the rsyslog configuration file. Once again I commented out the 
+I then had to adjust the log settings once more. I did this by running the `sudo vi /etc/rsyslog.conf` to pull up the rsyslog configuration file. Once again I commented out a similar line as before:
 
 ![{C559DD91-DAB2-4966-A051-455033F8B1AE}](https://github.com/user-attachments/assets/d85b36d1-6174-4170-8de6-5a9c06a27d73)
 
+I then ran the following commands to create a new log instance:
+
+```
+# Restart rsyslog
+sudo systemctl restart rsyslog
+
+# Create a rsyslog entry to show the date and time in the logs 
+logger -t test whattimeisit2
+
+# Grep for those logs
+sudo cat /var/log/rsyslog | grep whattimeisit
+```
+
+I took a screenshot of this for my second deliverable:
+
+![{7E278F5A-C479-44F7-B56E-187ABCF5F946}](https://github.com/user-attachments/assets/d351cf3d-f480-4de2-a2dd-cf87ee93ca13)
 
 ### Part 02 - Resolving log discrepancies on log01 
 ## Deliverables
