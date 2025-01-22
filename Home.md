@@ -3,8 +3,8 @@
 * [Course Outcomes](https://github.com/Isaiah-River/SEC-350/wiki#course-outcomes)
 * [IP Address Assignments ](https://github.com/Isaiah-River/SEC-350/wiki#ip-address-assignments)
 * [Course Progression](https://github.com/Isaiah-River/SEC-350/wiki#course-progression)
-    * Week 1
-         * Lab 1-1 - Routing & DMZ
+    * [Week 1](https://github.com/Isaiah-River/SEC-350/wiki#week-1)
+         * [Lab 1-1 - Routing & DMZ](https://github.com/Isaiah-River/SEC-350/wiki#lab-1-1---routing--dmz)
 
 ## Course Description:
 
