@@ -411,6 +411,8 @@ This last section required me to just SSH from rw01 into web01, and then from we
 
 ## Deliverables
 
+My submission for this lab can be viewed [here](https://github.com/user-attachments/files/18507079/Lab.1-1.-.Routing.DMZ.pdf).
+
 #### Deliverable 1: Using rw01's web browser, go to champlain.edu.  Take a screenshot that shows your vsphere console name and your browser window:
 
 > This screenshot shows rw01 successfully connected to the Champlain College webpage after configuring my networking.
