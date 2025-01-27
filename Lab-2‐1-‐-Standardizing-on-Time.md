@@ -1,4 +1,12 @@
 # Navigation
+* Overview
+* Objectives
+* Completing the lab
+    * Part 01 - Resolving log discrepancies on rw01
+    * Part 02 - Resolving log discrepancies on web01
+    * Part 03 - Resolving log discrepancies on log01
+* Deliverables
+    * 
 ## Overview
 In this lab, I made adjustments to my rsyslog configuration files so that it would capture precise time, so there would be better consistency among my logs. 
 
