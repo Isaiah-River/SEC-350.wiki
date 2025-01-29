@@ -72,9 +72,9 @@ With my NAT and DNS forwarding set up, I was able to now navigate to champlain.e
 
 ### Part 03 - Installing Chrome Remote Desktop
 
-I then had to install Chrome's remote desktop on mgmt01. To do this, I went to remotedesktop.google.com on mgmt01, and signed in with my account. Here I went under set up via SSH, and downloaded the Debian distribution. I then navigated to the folder it was downloaded to and ran the command `sudo apt install ./chrome-remote-desktop_current_amd64.deb` to install the package. After this I tried remoting into mgmt01 from my workstation. This gave me issues until I found that I needed to log out of my session within vCenter (only one account can be logged in at a time). I took a screenshot of my successful connection for my first deliverable:
+I then had to install Chrome's remote desktop on mgmt01. To do this, I went to remotedesktop.google.com on mgmt01, and signed in with my account. Here I went under set up via SSH, and downloaded the Debian distribution. I then navigated to the folder it was downloaded to and ran the command `sudo apt install ./chrome-remote-desktop_current_amd64.deb` to install the package. After this I tried remoting into mgmt01 from my workstation. This gave me issues until I found that I needed to log out of my session within vCenter (only one account can be logged in at a time). I then just ran the command `ssh 172.16.50.5` to remote into log01, and took a screenshot of my successful connection for my first deliverable:
 
-![{77FB197C-87A1-42BD-9DBE-B3A60B52838D}](https://github.com/user-attachments/assets/d5340e87-c483-4391-976e-efa68e87b14b)
+![{84BB630F-60AF-448A-9BB8-0FF3DF9B676C}](https://github.com/user-attachments/assets/85e88400-b613-4ee7-bcdb-d2d9c596cfc9)
 
 ### Part 04 - Log organization
 
