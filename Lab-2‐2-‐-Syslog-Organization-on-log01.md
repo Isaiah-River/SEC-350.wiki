@@ -78,4 +78,6 @@ I then had to install Chrome's remote desktop on mgmt01. To do this, I went to r
 
 ### Part 04 - Log organization
 
+
+
 ## Deliverables
