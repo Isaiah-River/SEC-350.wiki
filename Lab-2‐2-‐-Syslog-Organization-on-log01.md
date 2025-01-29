@@ -27,7 +27,7 @@ usermod -aG sudo isaiah
 hostnamectl set-hostname mgmt01-isaiah
 ```
 
-I then swapped to my new account. Here I adjusted my internet settings by running the `sudo nano /etc/netplan/01-network-manager-all.yaml` to edit my netplan.
+I then swapped to my new account. Here I adjusted my internet settings by running the `sudo nano /etc/netplan/01-network-manager-all.yaml` to edit my netplan, giving mgmt01 an address of `172.16.150.10/24`, and a default gateway of `172.16.150.2`. 
 
 ![{D8C11151-7F15-40AE-84A6-727693901286}](https://github.com/user-attachments/assets/3333b186-c24c-4681-b3a0-cc5e319f524d)
 
@@ -39,6 +39,31 @@ sudo netplan apply
 
 # Restart network manager
 sudo systemctl restart NetworkManager
+```
+
+After this I confirmed I could ping my default gateway at the address `172.16.150.2`.
+
+### Part 02 - Configuring fw01 for NAT and DNS forwarding from the LAN to the WAN
+
+In this next part I had to configure fw01 so that mgmt01 would be able to access the internet. In order to do this I used the command to `ssh vyos@172.16.150.2` to remote into fw01. Here I ran the following commands to create a new translation rule:
+
+```
+# Enter the configuration terminal
+configure
+
+# Create a NAT rule for LAN to WAN
+set nat source rule 20 description "NAT from LAN to WAN"
+set nat source rule 20 outbound-interface eth0
+set nat source rule 20 source address 172.16.150.0/24
+set nat source rule 20 translation address masquerade
+
+# Configure DNS forwarding on the DMZ network
+set service dns forwarding listen-address 172.16.150.2
+set service dns forwarding allow-from 172.16.150.0/24
+
+# Commit and save the changes
+commit
+save
 ```
 
 
