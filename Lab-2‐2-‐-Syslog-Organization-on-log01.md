@@ -66,5 +66,9 @@ commit
 save
 ```
 
+With my NAT and DNS forwarding set up, I was able to now navigate to champlain.edu from MGMT01:
+
+![{2E80BAD2-9CB7-448B-BAC4-05968C6366B0}](https://github.com/user-attachments/assets/4ae36cf4-7fe4-46f1-b5f8-74da85b19985)
+
 
 ## Deliverables
