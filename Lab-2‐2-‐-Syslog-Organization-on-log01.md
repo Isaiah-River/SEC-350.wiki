@@ -78,6 +78,21 @@ I then had to install Chrome's remote desktop on mgmt01. To do this, I went to r
 
 ### Part 04 - Log organization
 
+Now that I was remoted into log01, I went into my rsyslog.conf file by running the command `sudo vi /etc/rsyslog.conf`. Here I then commented in the lines I had changed from last lab:
 
+![{9CC34327-E0DF-4B4B-B44B-56004396E492}](https://github.com/user-attachments/assets/be3332cc-c46d-4b5b-a9e7-3dc32a098d12)
+
+After saving, I created a new configuration file by running the command `sudo vi /etc/rsyslog.d/03-sec350.conf` and filling it with the following content:
+
+```
+module(load="imudp")
+input(type="imudp" port="514" ruleset="RemoteDevice")
+template(name="DynFile" type="string"
+	string="/var/log/remote-syslog/%HOSTNAME%/%$YEAR%.%$MONTH%.%$DAY%.%PROGRAMNAME%.log"
+)
+ruleset(name="RemoteDevice"){
+	action(type="omfile" dynaFile="DynFile")
+}
+```
 
 ## Deliverables
