@@ -5,7 +5,7 @@
     * [Part 01 - Configuring rw01](https://github.com/Isaiah-River/SEC-350/wiki/Lab-1%E2%80%901-%E2%80%90-Routing-&-DMZ#part-01---configuring-rw01)
     * [Part 02 - Configuring fw01](https://github.com/Isaiah-River/SEC-350/wiki/Lab-1%E2%80%901-%E2%80%90-Routing-&-DMZ#part-02---configuring-fw01)
     * [Part 03 - Configuring web01](https://github.com/Isaiah-River/SEC-350/wiki/Lab-1%E2%80%901-%E2%80%90-Routing-&-DMZ#part-03---configuring-web01)
-    * [Part 04 - Configuring fw01 for NAT and DNS Forwarding on fw01 ](https://github.com/Isaiah-River/SEC-350/wiki/Lab-1%E2%80%901-%E2%80%90-Routing-&-DMZ#part-04---configuring-fw01-for-nat-and-dns-forwarding-on-fw01)
+    * [Part 04 - Configuring fw01 for NAT and DNS Forwarding](https://github.com/Isaiah-River/SEC-350/wiki/Lab-1%E2%80%901-%E2%80%90-Routing-&-DMZ#part-04---configuring-fw01-for-nat-and-dns-forwarding)
     * [Part 05 - Configuring log01](https://github.com/Isaiah-River/SEC-350/wiki/Lab-1%E2%80%901-%E2%80%90-Routing-&-DMZ#part-05---configuring-log01)
     * [Part 06 - Further configuration & installing a web server on web01](https://github.com/Isaiah-River/SEC-350/wiki/Lab-1%E2%80%901-%E2%80%90-Routing-&-DMZ#part-06---further-configuration--installing-a-web-server-on-web01)
     * [Part 07 - Configuring rsyslog services on log01](https://github.com/Isaiah-River/SEC-350/wiki/Lab-1%E2%80%901-%E2%80%90-Routing-&-DMZ#part-07---configuring-rsyslog-services-on-log01)
@@ -233,7 +233,7 @@ usermod -aG wheel isaiah
 
 I then attempted to ping google.com, knowing it would fail because fw01 is not configured to translate IP addresses from the DMZ yet, nor is it configured to forward DNS from the DMZ Subnet. I then moved on to configuring fw01 for NAT and DNS forwarding.
 
-### Part 04 - Configuring fw01 for NAT and DNS Forwarding on fw01
+### Part 04 - Configuring fw01 for NAT and DNS Forwarding
 
 Remoting back into FW01, I ran the following commands to configure NAT and DNS forwarding:
 
