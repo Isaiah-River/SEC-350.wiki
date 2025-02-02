@@ -98,15 +98,36 @@ ruleset(name="RemoteDevice"){
 After this I ran the command `sudo systemctl restart rsyslog` to restart rsyslog. I then went to web01, and ran the command `logger -t SEC350 Testing web01->log01 custom rsyslog configuration` to send another log. I then went back to log01, and ran the following commands:
 
 ```
+# Show the contents of the custom /var/log/remote-syslog directory
 ls -lR --color /var/log/remote-syslog
 
-cat /var/log/remote-syslog/web01-isaiah/
-
-
-
-
+# Read the contents of the log I created
+cat /var/log/remote-syslog/web01-isaiah/2025.02.02.SEC350-log
 ```
 
+I then took a screenshot of these for my second deliverable:
+
 ![image](https://github.com/user-attachments/assets/c22d5e21-fdec-40f9-b6d7-ef16d5e7c97e)
+
+### Part 04 - Logging authorization events
+
+I then went to modify the rsyslog client configuration on web01 so that authentication events are forwarded to my log server. To do this I ran the command `sudo I /etc/rsyslog.d/sec350-client.conf`. I then adjusted the file accordingly:
+
+![image](https://github.com/user-attachments/assets/0a1bd8e5-e15c-404b-9ef1-b874e2394a62)
+
+I then restarted rsyslog with the command `sudo systemctl restart rsyslog` I then exited out of my SSH connection into web01, and reconnected, making sure to put some failed login attempts to generate logs. I then remoted into log01 from mgmt01, and ran the following commands to view the SSH log:
+
+```
+# Elevate to root
+sudo -i 
+
+# Read the SSH log
+cat /var/log/remote-syslog/web01-isaiah/2025.02.02.sshd.log
+```
+
+I took a screenshot of my failed attempts for my third deliverable:
+
+![image](https://github.com/user-attachments/assets/73babac5-6dae-4ea1-9189-b329cdf05a1c)
+
 
 ## Deliverables
