@@ -95,4 +95,18 @@ ruleset(name="RemoteDevice"){
 }
 ```
 
+After this I ran the command `sudo systemctl restart rsyslog` to restart rsyslog. I then went to web01, and ran the command `logger -t SEC350 Testing web01->log01 custom rsyslog configuration` to send another log. I then went back to log01, and ran the following commands:
+
+```
+ls -lR --color /var/log/remote-syslog
+
+cat /var/log/remote-syslog/web01-isaiah/
+
+
+
+
+```
+
+![image](https://github.com/user-attachments/assets/c22d5e21-fdec-40f9-b6d7-ef16d5e7c97e)
+
 ## Deliverables
