@@ -129,5 +129,102 @@ I took a screenshot of my failed attempts for my third deliverable:
 
 ![image](https://github.com/user-attachments/assets/73babac5-6dae-4ea1-9189-b329cdf05a1c)
 
+### Part 05 - Logging Authorization Events on fw01
 
+For this next part I started by changing my vyos password, to do this first SSH'd into fw01 from mgmt01. I then used the following format within the configuration terminal:
+
+```
+# Enter the configuration terminal
+configuration
+
+# Change a user's password
+set system login user [username] authentication plaintext-password [password]`
+
+# Commit the changes
+commit
+
+# Save the configuration
+save
+```
+
+After this I went to adjust the vyos configuration to send authentication messages from fw01 to log01. To do this I ran the following commands:
+
+```
+# Enter the configuration terminal
+configuration
+
+# Configure fw01 to send authentication messages to log01
+set system syslog host 172.16.50.5 facility authpriv level info
+
+# Commit the changes
+commit
+
+# Save the configuration
+save
+```
+
+I then logged out of my vyos account and made sure to create some failed attempts before logging back in. This should of sent some logs over to log01. 
+
+Next up I just needed to show the file tree from remote-syslog on log01, and the contents of my failed login attempts. To do this I had to resolve an issue caused by centOS reaching its EOL. As per [this guide](https://www.tecmint.com/fix-cannot-find-a-valid-baseurl-for-repo/), I ran the command `vi /etc/yum.repos.d/CentOS-Base.repo` to open the yum base settings for centOS. I then looked for the [base] section and uncommented the lines starting with baseurl by removing the leading # from the baseurl line. I then updated all instances of `http://mirrorlist.centos.org` to `http://vault.centos.org`, and updated `http://mirror.centos.org` to `http://vault.centos.org`
+
+The file should look as follows:
+
+```
+# CentOS-Base.repo
+#
+# The mirror system uses the connecting IP address of the client and the
+# update status of each mirror to pick mirrors that are updated to and
+# geographically close to the client.  You should use this for CentOS updates
+# unless you are manually picking other mirrors.
+#
+# If the mirrorlist= does not work for you, as a fall back you can try the 
+# remarked out baseurl= line instead.
+#
+#
+
+[base]
+name=CentOS-$releasever - Base
+mirrorlist=http://vault.centos.org/?release=$releasever&arch=$basearch&repo=os&infra=$infra
+baseurl=http://vault.centos.org/centos/$releasever/os/$basearch/
+gpgcheck=1
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-CentOS-7
+
+#released updates 
+[updates]
+name=CentOS-$releasever - Updates
+mirrorlist=http://vault.centos.org/?release=$releasever&arch=$basearch&repo=updates&infra=$infra
+baseurl=http://vault.centos.org/centos/$releasever/updates/$basearch/
+gpgcheck=1
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-CentOS-7
+
+#additional packages that may be useful
+[extras]
+name=CentOS-$releasever - Extras
+mirrorlist=http://vault.centos.org/?release=$releasever&arch=$basearch&repo=extras&infra=$infra
+baseurl=http://vault.centos.org/centos/$releasever/extras/$basearch/
+gpgcheck=1
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-CentOS-7
+
+#additional packages that extend functionality of existing packages
+[centosplus]
+name=CentOS-$releasever - Plus
+mirrorlist=http://vault.centos.org/?release=$releasever&arch=$basearch&repo=centosplus&infra=$infra
+baseurl=http://vault.centos.org/centos/$releasever/centosplus/$basearch/
+gpgcheck=1
+enabled=0
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-CentOS-7
+```
+
+I then ran the command `sudo yum install tree` to install the service, and then ran the following commands:
+
+```
+# Elevate to root
+sudo -i 
+
+# Navigate to the remote-syslog folder
+cd /var/log/remote-syslog
+
+# View the file tree
+tree
+```
 ## Deliverables
