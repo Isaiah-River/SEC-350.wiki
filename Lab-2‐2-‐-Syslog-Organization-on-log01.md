@@ -235,4 +235,19 @@ I took a screenshot of these for my fourth deliverable:
 
 ![image](https://github.com/user-attachments/assets/834de1ef-1367-47b0-9e8c-a53f81b8a923)
 
+### Part 06 - Setting up key-based authentication between mgmt01 and rw01
+
+This last bit was just setting up a key pair between mgmt01 and rw01. I went to mgmt01, and ran the following commands:
+
+```
+
+Setting up key-based SSH authentication between two Ubuntu hosts involves generating an SSH key pair on the source machine and copying the public key to the destination machine. Here’s how you can do it:
+
+Step 1: Generate SSH Key Pair (on the source machine)
+Run the following command on the machine you will connect from:
+
+```
+ssh-keygen -t ed25519 -C "web01-isaiah
+ssh-copy-id -i ~/.ssh/id_ed25519.pub 172.16.50.5
+```
 ## Deliverables
