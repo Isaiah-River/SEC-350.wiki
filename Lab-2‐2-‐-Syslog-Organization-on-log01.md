@@ -127,7 +127,7 @@ cat /var/log/remote-syslog/web01-isaiah/2025.02.02.sshd.log
 
 I took a screenshot of my failed attempts for my third deliverable:
 
-![image](https://github.com/user-attachments/assets/73babac5-6dae-4ea1-9189-b329cdf05a1c)
+![image](https://github.com/user-attachments/assets/d45250a2-ce85-4e86-8ab0-a5ec3c858c0b)
 
 ### Part 05 - Logging Authorization Events on fw01
 
