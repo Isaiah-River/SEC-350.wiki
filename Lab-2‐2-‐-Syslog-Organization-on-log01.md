@@ -226,5 +226,13 @@ cd /var/log/remote-syslog
 
 # View the file tree
 tree
+
+# Read the contents of the SSH log
+cat /var/log/remote-syslog/fw01-isaiah/2025.02.02.sshd.log
 ```
+
+I took a screenshot of these for my fourth deliverable:
+
+![image](https://github.com/user-attachments/assets/834de1ef-1367-47b0-9e8c-a53f81b8a923)
+
 ## Deliverables
