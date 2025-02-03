@@ -237,17 +237,20 @@ I took a screenshot of these for my fourth deliverable:
 
 ### Part 06 - Setting up key-based authentication between mgmt01 and rw01
 
-This last bit was just setting up a key pair between mgmt01 and rw01. I went to mgmt01, and ran the following commands:
+This last bit was just setting up a key pair between mgmt01 and rw01. I went to mgmt01, and ran the following commands to create and copy over my key before remoting into it without a password:
 
 ```
+# Generate a key
+ssh-keygen -t ed25519 -C "web01-isaiah"
 
-Setting up key-based SSH authentication between two Ubuntu hosts involves generating an SSH key pair on the source machine and copying the public key to the destination machine. Here’s how you can do it:
-
-Step 1: Generate SSH Key Pair (on the source machine)
-Run the following command on the machine you will connect from:
-
-```
-ssh-keygen -t ed25519 -C "web01-isaiah
+# Copy the key to web01
 ssh-copy-id -i ~/.ssh/id_ed25519.pub 172.16.50.5
+
+# Remote into web01 without a password
+ssh 172.16.50.5
 ```
+
+![image](https://github.com/user-attachments/assets/9fc210c4-bf1f-4369-91c3-3cfc949b9cf3)
+
+
 ## Deliverables
