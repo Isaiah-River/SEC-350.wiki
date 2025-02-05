@@ -14,7 +14,9 @@
 * [Course Progression](https://github.com/Isaiah-River/SEC-350/wiki#course-progression)
     * [Week 1](https://github.com/Isaiah-River/SEC-350/wiki#week-1)
          * [Lab 1-1 - Routing & DMZ](https://github.com/Isaiah-River/SEC-350/wiki#lab-1-1---routing--dmz)
-
+    * [Week 2](#Week2)
+        * [Lab 2-1 - Standardizing on time](https://github.com/Isaiah-River/SEC-350/wiki#lab-2-1---standardizing-on-time)
+        * [Lab 2-2 Syslog Organization on log01](https://github.com/Isaiah-River/SEC-350/wiki#lab-2-2-syslog-organization-on-log01)
 ## Course Description:
 
 Students will examine network-based threats whether originating from the Internet or the local LAN, and learn about ways to protect, detect, and defend the enterprise network from such attacks. The relationship between user network policy and securing the network will also be explored. Students will participate in hands-on experiments and demonstrate their understanding of subject matter via projects and presentations
