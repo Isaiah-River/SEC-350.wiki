@@ -8,7 +8,7 @@
 * Deliverables
 
 ## Overview
-In this [Lab 2-1 - Standardizing on Timezone.docx](https://github.com/user-attachments/files/18673225/Lab.2-1.-.Standardizing.on.Timezone.docx), I made adjustments to my rsyslog configuration files so that it would capture precise time, so there would be better consistency among my logs. 
+In this [lab](https://github.com/user-attachments/files/18673225/Lab.2-1.-.Standardizing.on.Timezone.docx), I made adjustments to my rsyslog configuration files so that it would capture precise time, so there would be better consistency among my logs. 
 
 ## Objectives
 * Creating logs to display information about the date and time
