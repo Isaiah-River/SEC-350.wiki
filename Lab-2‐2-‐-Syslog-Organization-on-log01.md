@@ -2,6 +2,10 @@
 * [Overview](#overview)
 * [Objectives](#objectives)
 * [Completing the lab](#completing-the-lab)
+    * Part 01 - Configuring mgmt01
+    * Part 02 - Configuring fw01 for NAT and DNS forwarding from the LAN to the WAN
+    * Part 03 - Installing Chrome Remote Desktop
+    * Part 04 - Log organization
     * 
     * 
     * 
