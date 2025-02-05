@@ -136,6 +136,9 @@ DNS: 172.16.200.2
 ```
 
 ### Part 05 - Configure RIP on fw01 and fw-mgmt
+
+In order to set up RIP between fw01 and fw-mgmt, I ran the following commands:
+
 On fw01:
 ```
 set protocols rip interface eth2
@@ -157,3 +160,23 @@ set protocols rip network 172.16.200.0/28
 commit
 save
 ```
+
+After this I went to mgmt02, and I ran the following commands
+
+```
+# View user
+whoami
+
+# View hostname
+hostname
+
+# Ping champlain.edu
+ping -n 1 champlain.edu
+```
+
+I took a screenshot of this for my third deliverable. 
+
+![{258AD288-3EAF-4FE7-B996-917D25B0A69E}](https://github.com/user-attachments/assets/cd4e5547-37fc-42d2-92a6-704eacb1711e)
+
+
+
