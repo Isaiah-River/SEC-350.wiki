@@ -66,5 +66,31 @@ I began by cabling fw-mgmt, ensuring that network adapter 1 was on the LAN netwo
 I then booted up the VM. After a brief bootup, I ran the following commands to configure my interfaces:
 
 ```
+# Enter the configuration terminal
+configure
 
+# Set the hostname
+set system host-name fw-mgmt-isaiah
+
+# Set the description for eth0
+set interfaces ethernet eth0 description SEC350-LAN
+
+# Set the description for eth1
+set interfaces ethernet eth1 description SEC350-MGMT
+
+# Set the IP address for the LAN
+set interfaces ethernet eth0 address 172.16.150.2/24
+
+# Set the IP address for the MGMT
+set interfaces ethernet eth1 address 172.16.200.2/29
+
+# Change a user's password
+set system login user [username] authentication plaintext-password [password]
+
+# Commit and save the changes
+commit
+save
+
+# Exit the configuration terminal
+exit
 ```
