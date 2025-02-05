@@ -104,7 +104,7 @@ I backed out, and logged back in and ran the `show interfaces` command to make s
 configure
 
 # Set the default gateway
-set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
+set protocols static route 0.0.0.0/0 next-hop 172.16.150.3
 
 # Set the name server
 set system name-server 172.16.150.2
@@ -120,4 +120,17 @@ save
 
 # Exit the configuration terminal
 exit
+```
+
+With this done I started on setting up mgmt02.
+
+### Part 04 - Configuring mgmt02
+
+To start I went to mgmt02, and ensured it was wired to the MGMT network. After this I booted up mgmt02. I then changed the hostname, added a user, and adjusted the IPv4 settings with the following content:
+
+```
+IP Address: 172.16.200.11
+Netmask: 255.255.255.240
+Gateway: 172.16.200.2
+DNS: 172.16.200.2
 ```
