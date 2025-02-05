@@ -54,3 +54,17 @@ I took a screenshot of this for my first deliverable.
 I then opened a web browser, and navigated to `http://172.16.50.3` to view my web server's homepage. I took a screenshot of this for my second deliverable.
 
 ![{BD38AF42-C3AC-4C7F-A16A-8D636DD536D0}](https://github.com/user-attachments/assets/8fd93884-9885-4a4f-813c-87e8b0d3fe51)
+
+I then could move on and start configuring my MGMT firewall.
+
+### Part 03 - Configure fw-mgmt
+
+I began by cabling fw-mgmt, ensuring that network adapter 1 was on the LAN network, and that network adapter 2 was on the MGMT network.
+
+![{79F1CF49-A0B8-455B-AE09-BCDF23CE1781}](https://github.com/user-attachments/assets/26a85526-f489-403c-b630-e45719f0f151)
+
+I then booted up the VM. After a brief bootup, I ran the following commands to configure my interfaces:
+
+```
+
+```
