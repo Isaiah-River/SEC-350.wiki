@@ -135,4 +135,25 @@ Gateway: 172.16.200.2
 DNS: 172.16.200.2
 ```
 
-### Part 05 - Configure RIP on FW1 and FW-MGMT
+### Part 05 - Configure RIP on fw01 and fw-mgmt
+On fw01:
+```
+set protocols rip interface eth2
+#share routes to the DMZ
+set protocols rip network 172.16.50.0/29
+
+# Commit and save the changes
+commit
+save
+```
+
+On fw-mgmt:
+```
+set protocols rip interface eth0
+#share routes to the management network
+set protocols rip network 172.16.200.0/28
+
+# Commit and save the changes
+commit
+save
+```
