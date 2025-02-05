@@ -13,3 +13,12 @@ DNS: 172.16.150.2
 
 ![{D0899902-90B3-4154-BB82-CCB9D8694118}](https://github.com/user-attachments/assets/5e25e3e2-68cd-4d4f-a349-b0ccc2e9e02c)
 
+After this I moved on to adjusting the LAN configuration on fw01.
+
+### Part 02 - Update fw01 - LAN Configuration
+
+At this point I needed to create a NAT rule on fw01 for a NAT between the MGMT to the WAN network. To do this I ran the following commands:
+
+```
+
+``` 
