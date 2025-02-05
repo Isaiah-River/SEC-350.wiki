@@ -58,11 +58,11 @@ Upon completion of this course, the student will be able to
 ### Week 2:
 * [Lecture - Logging](https://github.com/user-attachments/files/18673434/SEC-350-Module.02.-.Logging.pdf)
 * [Lecture - Observations and Discussion](https://github.com/user-attachments/files/18673421/SEC-350.Week.2.-.Observations.and.Discussion.pdf)
-#### Lab 2-1 - Standardizing on time
+#### [Lab 2-1 - Standardizing on time](https://github.com/Isaiah-River/SEC-350/wiki/Lab-2%E2%80%901-%E2%80%90-Standardizing-on-Time)
 > Overview:
 > 
 > In this [lab](https://github.com/user-attachments/files/18673243/SEC-350.Lab.2.1.Standardizing.on.Time.1.pdf), I made adjustments to my rsyslog configuration files so that it would capture precise time, so there would be better consistency among my logs. 
-#### Lab 2-2 Syslog Organization on log01
+#### [Lab 2-2 Syslog Organization on log01](https://github.com/Isaiah-River/SEC-350/wiki/Lab-2%E2%80%902-%E2%80%90-Syslog-Organization-on-log01)
 > Overview:
 >
 > In this [lab](https://github.com/user-attachments/files/18673251/SEC-350.Lab.2.2.-.Syslog.Organization.on.log01.pdf), I worked to set up better log organization on log01, so that I would be able to view various types of logs in separate folders for each individual VM. 
