@@ -12,7 +12,7 @@ In this [lab](https://github.com/user-attachments/files/18673251/SEC-350.Lab.2.2
 * Set Up Key-Based Authentication
 
 ## Completing the lab
-### Part 01 - Configuring MGMT01
+### Part 01 - Configuring mgmt01
 To start this lab, I began by setting mgmt01's network to use the LAN interface:
 
 ![{A0F76C6E-36EC-4AB0-B652-EBAF0CB8166C}](https://github.com/user-attachments/assets/50294418-97a8-4fcf-9c5a-ea15a65225d4)
