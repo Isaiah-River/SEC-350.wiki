@@ -1,11 +1,11 @@
 # Navigation
-* Overview
-* Objectives
-* Completing the lab
-    * Part 01 - Resolving log discrepancies on rw01
-    * Part 02 - Resolving log discrepancies on web01
-    * Part 03 - Resolving log discrepancies on log01
-* Deliverables
+* [Overview](#overview)
+* [Objectives](#objectives)
+* [Completing the lab](#completing-the-lab)
+    * [Part 01 - Resolving log discrepancies on rw01](#part-01---resolving-log-discrepancies-on-rw01)
+    * [Part 02 - Resolving log discrepancies on web01](#part-02---resolving-log-discrepancies-on-web01)
+    * [Part 03 - Resolving log discrepancies on log01](#part-03---resolving-log-discrepancies-on-log01)
+* [Deliverables](#deliverables)
 
 ## Overview
 In this [lab](https://github.com/user-attachments/files/18673243/SEC-350.Lab.2.1.Standardizing.on.Time.1.pdf), I made adjustments to my rsyslog configuration files so that it would capture precise time, so there would be better consistency among my logs. 
