@@ -1,7 +1,9 @@
 # Navigation
 ## Overview
-In this lab, 
+In this lab, I worked to set up better log organization on log01, so that I would be able to view various types of logs in separate folders for each individual VM. 
+
 ## Objectives
+
 ## Completing the lab
 ### Part 01 - Configuring MGMT01
 To start this lab, I began by setting mgmt01's network to use the LAN interface:
