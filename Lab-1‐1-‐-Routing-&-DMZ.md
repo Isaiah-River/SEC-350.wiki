@@ -473,3 +473,8 @@ My submission for this lab can be viewed [here](https://github.com/user-attachme
 > Below is a link to tech journal entry where I cover creating a syslog server and client:
 >
 > https://github.com/Isaiah-River/SEC-350/wiki/Lab-1%E2%80%901-%E2%80%90-Routing-&-DMZ#part-07---configuring-rsyslog-services-on-log01
+
+<!--Back to Top button-->
+<p align="center";>
+<a href="#"><img alt="Static Badge" src="https://img.shields.io/badge/Back%20to%20Top%20-%20Back%20to%20Top?style=flat&color=%23555"></a>
+</p>
