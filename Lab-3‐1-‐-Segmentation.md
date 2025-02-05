@@ -99,3 +99,25 @@ I backed out, and logged back in and ran the `show interfaces` command to make s
 
 ![{3E8FD0AF-A7F2-4CF5-A925-176911D7CD14}](https://github.com/user-attachments/assets/ab5654b7-38c8-4e7f-a817-fbbbaa36a00e)
 
+```
+# Enter the configuration terminal
+configure
+
+# Set the default gateway
+set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
+
+# Set the name server
+set system name-server 172.16.150.2
+
+# Configure DNS forwarding on the MGMT network
+set service dns forwarding listen-address 172.16.200.2
+set service dns forwarding allow-from 172.16.200.0/28
+set service dns forwarding system
+
+# Commit and save the changes
+commit
+save
+
+# Exit the configuration terminal
+exit
+```
