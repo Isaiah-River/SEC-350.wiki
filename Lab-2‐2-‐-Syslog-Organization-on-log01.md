@@ -3,6 +3,13 @@
 In this lab, I worked to set up better log organization on log01, so that I would be able to view various types of logs in separate folders for each individual VM. 
 
 ## Objectives
+* Configure Network on mgmt01
+* Set Up NAT and DNS Forwarding on fw01
+* Install Chrome Remote Desktop
+* Organize Logs on log01
+* Configure Logging for Authorization Events
+* Troubleshoot and Resolve Yum Repository Issues
+* Set Up Key-Based Authentication
 
 ## Completing the lab
 ### Part 01 - Configuring MGMT01
