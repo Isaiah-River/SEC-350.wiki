@@ -82,7 +82,7 @@ set interfaces ethernet eth1 description SEC350-MGMT
 set interfaces ethernet eth0 address 172.16.150.3/24
 
 # Set the IP address for the MGMT
-set interfaces ethernet eth1 address 172.16.200.2/29
+set interfaces ethernet eth1 address 172.16.200.2/28
 
 # Change a user's password
 set system login user [username] authentication plaintext-password [password]
