@@ -1,6 +1,6 @@
 # Navigation
 ## Overview
-In this lab, I worked to set up better log organization on log01, so that I would be able to view various types of logs in separate folders for each individual VM. 
+In this [lab](https://github.com/user-attachments/files/18673251/SEC-350.Lab.2.2.-.Syslog.Organization.on.log01.pdf), I worked to set up better log organization on log01, so that I would be able to view various types of logs in separate folders for each individual VM. 
 
 ## Objectives
 * Configure Network on mgmt01
