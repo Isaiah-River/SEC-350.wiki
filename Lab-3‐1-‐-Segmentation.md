@@ -104,7 +104,7 @@ I backed out, and logged back in and ran the `show interfaces` command to make s
 configure
 
 # Set the default gateway
-set protocols static route 0.0.0.0/0 next-hop 172.16.150.3
+set protocols static route 0.0.0.0/0 next-hop 172.16.150.2
 
 # Set the name server
 set system name-server 172.16.150.2
