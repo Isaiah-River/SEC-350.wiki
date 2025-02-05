@@ -2,13 +2,13 @@
 * [Overview](#overview)
 * [Objectives](#objectives)
 * [Completing the lab](#completing-the-lab)
-    * Part 01 - Configuring mgmt01
-    * Part 02 - Configuring fw01 for NAT and DNS forwarding from the LAN to the WAN
-    * Part 03 - Installing Chrome Remote Desktop
-    * Part 04 - Log organization
-    * 
-    * 
-    * 
+    * [Part 01 - Configuring mgmt01](#part-01---configuring-mgmt01)
+    * [Part 02 - Configuring fw01 for NAT and DNS forwarding from the LAN to the WAN](#part-02---configuring-fw01-for-nat-and-dns-forwarding-from-the-lan-to-the-wan)
+    * [Part 03 - Installing Chrome Remote Desktop](#part-03---installing-chrome-remote-desktop)
+    * [Part 04 - Log organization](#part-04---log-organization)
+    * [Part 05 - Logging authorization events](#part-05---logging-authorization-events)
+    * [Part 06 - Logging Authorization Events on fw01](#part-06---logging-authorization-events-on-fw01)
+    * [Part 07 - Setting up key-based authentication between mgmt01 and rw01](#part-07---setting-up-key-based-authentication-between-mgmt01-and-rw01)
 * [Deliverables](#deliverables)
 
 ## Overview
