@@ -94,3 +94,8 @@ save
 # Exit the configuration terminal
 exit
 ```
+
+I backed out, and logged back in and ran the `show interfaces` command to make sure my configuration looked right.
+
+![{3E8FD0AF-A7F2-4CF5-A925-176911D7CD14}](https://github.com/user-attachments/assets/ab5654b7-38c8-4e7f-a817-fbbbaa36a00e)
+
