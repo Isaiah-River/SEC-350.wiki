@@ -126,7 +126,7 @@ I then took a screenshot of these for my second deliverable:
 
 ![image](https://github.com/user-attachments/assets/c22d5e21-fdec-40f9-b6d7-ef16d5e7c97e)
 
-### Part 04 - Logging authorization events
+### Part 05 - Logging authorization events
 
 I then went to modify the rsyslog client configuration on web01 so that authentication events are forwarded to my log server. To do this I ran the command `sudo I /etc/rsyslog.d/sec350-client.conf`. I then adjusted the file accordingly:
 
@@ -146,7 +146,7 @@ I took a screenshot of my failed attempts for my third deliverable:
 
 ![image](https://github.com/user-attachments/assets/d45250a2-ce85-4e86-8ab0-a5ec3c858c0b)
 
-### Part 05 - Logging Authorization Events on fw01
+### Part 06 - Logging Authorization Events on fw01
 
 For this next part I started by changing my vyos password, to do this first SSH'd into fw01 from mgmt01. I then used the following format within the configuration terminal:
 
@@ -252,7 +252,7 @@ I took a screenshot of these for my fourth deliverable:
 
 ![image](https://github.com/user-attachments/assets/834de1ef-1367-47b0-9e8c-a53f81b8a923)
 
-### Part 06 - Setting up key-based authentication between mgmt01 and rw01
+### Part 07 - Setting up key-based authentication between mgmt01 and rw01
 
 This last bit was just setting up a key pair between mgmt01 and rw01. I went to mgmt01, and ran the following commands to create and copy over my key before remoting into it without a password:
 
