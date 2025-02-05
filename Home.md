@@ -50,7 +50,7 @@ Upon completion of this course, the student will be able to
 
 ### Week 1:
 * #### [Lecture - Introduction to Network and Security Controls](https://github.com/user-attachments/files/18507198/MOD01-Introduction.to.Network.and.Security.Controls.pptx.pdf)
-* #### [Lab 1-1 - Routing & DMZ](https://github.com/Isaiah-River/SEC-350/wiki/Lab-1%E2%80%901-%E2%80%90-Routing-&-DMZ)
+#### [Lab 1-1 - Routing & DMZ](https://github.com/Isaiah-River/SEC-350/wiki/Lab-1%E2%80%901-%E2%80%90-Routing-&-DMZ)
 > Overview:
 >
 > In this [lab](https://github.com/user-attachments/files/18445539/Lab.1.1.-.Routing.and.DMZ.pdf), we began setting up an infrastructure for an enterprise that we will be building throughout the semester.
