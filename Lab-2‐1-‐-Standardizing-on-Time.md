@@ -6,9 +6,9 @@
     * Part 02 - Resolving log discrepancies on web01
     * Part 03 - Resolving log discrepancies on log01
 * Deliverables
-    * 
+
 ## Overview
-In this lab, I made adjustments to my rsyslog configuration files so that it would capture precise time, so there would be better consistency among my logs. 
+In this [Lab 2-1 - Standardizing on Timezone.docx](https://github.com/user-attachments/files/18673225/Lab.2-1.-.Standardizing.on.Timezone.docx), I made adjustments to my rsyslog configuration files so that it would capture precise time, so there would be better consistency among my logs. 
 
 ## Objectives
 * Creating logs to display information about the date and time
