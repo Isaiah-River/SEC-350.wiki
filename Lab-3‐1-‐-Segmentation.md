@@ -134,3 +134,5 @@ Netmask: 255.255.255.240
 Gateway: 172.16.200.2
 DNS: 172.16.200.2
 ```
+
+### Part 05 - Configure RIP on FW1 and FW-MGMT
