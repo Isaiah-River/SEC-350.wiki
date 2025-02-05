@@ -49,7 +49,7 @@ ping -n 1 champlain.edu
 
 I took a screenshot of this for my first deliverable. 
 
-![{BE2B3E70-6BC8-40AB-9566-50F4E6793528}](https://github.com/user-attachments/assets/0fa4d5ba-34e3-4e71-8657-ea8fcfed89a3)
+![{ADDD0EE5-8853-4CF2-B957-9997E24433D2}](https://github.com/user-attachments/assets/70d28ba0-fcf1-43e7-b518-ccdde76685f3)
 
 I then opened a web browser, and navigated to `http://172.16.50.3` to view my web server's homepage. I took a screenshot of this for my second deliverable.
 
