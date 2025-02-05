@@ -56,6 +56,7 @@ Upon completion of this course, the student will be able to
 > In this [lab](https://github.com/user-attachments/files/18445539/Lab.1.1.-.Routing.and.DMZ.pdf), we began setting up an infrastructure for an enterprise that we will be building throughout the semester.
 
 ### Week 2:
-* Lecture -
+* [Lecture - Logging](https://github.com/user-attachments/files/18673434/SEC-350-Module.02.-.Logging.pdf)
+* [Lecture - Observations and Discussion](https://github.com/user-attachments/files/18673421/SEC-350.Week.2.-.Observations.and.Discussion.pdf)
 #### Lab 2-1 - Standardizing on time
 #### Lab 2-2 Syslog Organization on log01
