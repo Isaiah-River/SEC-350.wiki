@@ -261,5 +261,34 @@ save
 I then went to mgmt01, opened up a terminal, and ran the following commands:
 
 ```
+# Remote into wazuh
+ssh 172.16.200.10
+
+# Ping google.com
+ping -c 1 google.com
+
+# Trace the route to champlain.edu
+tracepath -m4 champlain.edu
+```
+
+I took a screenshot of this for my fifth deliverable:
+
+![image](https://github.com/user-attachments/assets/eb956c36-3135-49cb-acf5-1d37ed6d5795)
+
+I then remoted into web01, and pinged wazuh with the following commands:
 
 ```
+# ssh into web01
+ssh 172.16.50.3
+
+# Ping wazuh
+ping 172.16.200.10
+```
+
+I took a screenshot of this for my sixth deliverable:
+
+![image](https://github.com/user-attachments/assets/36224aa6-fb95-4a2d-ba67-18ae0bcfe28c)
+
+### Part 08 - Uploading FW configs to GitHub
+
+For this final part, I just needed to upload my configs to GitHub. To do so, I remoted into fw-mgmt, and ran the command `show configuration commands | grep -v "syslog global\|ntp\|login\|console\|config\|hw-id\|loopback\|conntrack"`, copied the content, and pasted into my GitHub (I would have done this through installing Git, but I am sick and my head is hazy).
