@@ -178,5 +178,11 @@ I took a screenshot of this for my third deliverable.
 
 ![{258AD288-3EAF-4FE7-B996-917D25B0A69E}](https://github.com/user-attachments/assets/cd4e5547-37fc-42d2-92a6-704eacb1711e)
 
+### Part 06 - Configuring a Wuzah server on jump01.
 
+I started by booting up my jump01 VM, ensuring it was wired to the MGMT network. I started by running through the basic steps for setting up a new VM with the following commands:
+
+```
+
+```
 
