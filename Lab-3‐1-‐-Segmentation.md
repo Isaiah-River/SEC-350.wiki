@@ -183,6 +183,17 @@ I took a screenshot of this for my third deliverable.
 I started by booting up my jump01 VM, ensuring it was wired to the MGMT network. I started by running through the basic steps for setting up a new VM with the following commands:
 
 ```
+# Create the user named "isaiah"
+sudo useradd isaiah
 
+# Set the password for the account
+passwd isaiah
+
+# Set the user to the sudoers
+sudo adduser Isaiah sudo
+
+# Set hostname
+hostnamectl set-hostname wazuh-isaiah
 ```
 
+I then exited and logged in with my new account. I then went to adjust my netplan. To do so I ran the command `sudo vi /etc/netplan/00-installer-config.yaml`
