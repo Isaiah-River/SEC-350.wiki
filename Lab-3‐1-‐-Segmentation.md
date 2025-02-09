@@ -228,3 +228,18 @@ curl http://172.16.50.3 | head -n 10
 I took a screenshot for my fourth deliverable:
 
 ![image](https://github.com/user-attachments/assets/71fa3fda-7670-44ce-b48c-1e24ee50d658)
+
+### Part 07 - Update client logging configurations
+
+Going back to web01, I went to remove the rsyslog drop-in configuration from /etc/rsyslog.d. I did this by running the following commands:
+
+```
+# Navigate to the /etc/rsyslog.d directory
+cd /etc/rsyslog.d
+
+# Move the files with an ".old" extension so they won't be used.
+sudo mv sec350.conf sec350.conf.old
+sudo mv sec350-client.conf sec350-client.conf.old
+```
+
+I then booted up fw01, and went to remove the logging configuration 
