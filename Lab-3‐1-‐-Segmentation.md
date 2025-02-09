@@ -295,3 +295,4 @@ For this final part, I just needed to upload my configs to GitHub. To do so, I r
 
 ![image](https://github.com/user-attachments/assets/0982fc15-c4a1-4c90-9a52-bb002f551538)
 
+![image](https://github.com/user-attachments/assets/dcbdfc53-b67c-4217-bf22-0de170b44928)
