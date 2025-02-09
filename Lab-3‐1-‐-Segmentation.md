@@ -196,4 +196,22 @@ sudo adduser Isaiah sudo
 hostnamectl set-hostname wazuh-isaiah
 ```
 
-I then exited and logged in with my new account. I then went to adjust my netplan. To do so I ran the command `sudo vi /etc/netplan/00-installer-config.yaml`
+I then exited and logged in with my new account. I then went to adjust my netplan. To do so I ran the command `sudo vi /etc/netplan/00-installer-config.yaml`, and edited it as follows:
+
+```
+network:
+  ethernets:
+    ens160:
+     dhcp4: false
+     addresses:
+     - 172.16.200.10/28
+     nameservers:
+       addresses: [172.16.200.2]
+     routes:
+       - to: default
+       - via: 172.16.200.2
+  version: 2
+```
+
+![image](https://github.com/user-attachments/assets/c9d9906c-bfad-4d0e-9fe0-19d49d559107)
+
