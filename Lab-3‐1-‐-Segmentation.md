@@ -213,6 +213,16 @@ network:
   version: 2
 ```
 
-![image](https://github.com/user-attachments/assets/c9d9906c-bfad-4d0e-9fe0-19d49d559107)
+![image](https://github.com/user-attachments/assets/85317eef-1db2-46b0-9a05-8390eaf013ce)
 
-I then save and quit the Vi editor, and ran the command `sudo netplan apply` to apply my netplan.
+I then save and quit the Vi editor, and ran the command `sudo netplan apply` to apply my netplan. I then ran the following commands:
+
+```
+# Ping google.com
+ping -c 1 google.com
+
+# Curl the webserver and pull the first 10 lines 
+curl http://172.16.50.3 | head -n 10
+```
+
+![image](https://github.com/user-attachments/assets/71fa3fda-7670-44ce-b48c-1e24ee50d658)
