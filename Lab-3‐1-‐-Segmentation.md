@@ -242,4 +242,24 @@ sudo mv sec350.conf sec350.conf.old
 sudo mv sec350-client.conf sec350-client.conf.old
 ```
 
-I then booted up fw01, and went to remove the logging configuration 
+I then booted up fw01, and went to remove the logging configuration by running the following commands:
+
+```
+# Enter the configuration terminal
+configuration
+
+# Delete log01 from being the syslog host
+delete system syslog host 172.16.50.5 facility authpriv level info
+
+# Commit the changes
+commit
+
+# Save the configuration
+save
+```
+
+I then went to mgmt01, opened up a terminal, and ran the following commands:
+
+```
+
+```
