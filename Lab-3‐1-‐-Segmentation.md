@@ -184,7 +184,7 @@ I started by booting up my jump01 VM, ensuring it was wired to the MGMT network.
 
 ```
 # Create the user named "isaiah"
-sudo useradd isaiah
+sudo adduser Isaiah sudo
 
 # Set the password for the account
 passwd isaiah
@@ -215,3 +215,4 @@ network:
 
 ![image](https://github.com/user-attachments/assets/c9d9906c-bfad-4d0e-9fe0-19d49d559107)
 
+I then save and quit the Vi editor, and ran the command `sudo netplan apply` to apply my netplan.
