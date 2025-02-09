@@ -178,7 +178,7 @@ I took a screenshot of this for my third deliverable.
 
 ![{258AD288-3EAF-4FE7-B996-917D25B0A69E}](https://github.com/user-attachments/assets/cd4e5547-37fc-42d2-92a6-704eacb1711e)
 
-### Part 06 - Configuring a Wuzah server on jump01.
+### Part 06 - Configuring wazuh.
 
 I started by booting up my jump01 VM, ensuring it was wired to the MGMT network. I started by running through the basic steps for setting up a new VM with the following commands:
 
@@ -224,5 +224,7 @@ ping -c 1 google.com
 # Curl the webserver and pull the first 10 lines 
 curl http://172.16.50.3 | head -n 10
 ```
+
+I took a screenshot for my fourth deliverable:
 
 ![image](https://github.com/user-attachments/assets/71fa3fda-7670-44ce-b48c-1e24ee50d658)
