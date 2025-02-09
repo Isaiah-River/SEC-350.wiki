@@ -291,4 +291,7 @@ I took a screenshot of this for my sixth deliverable:
 
 ### Part 08 - Uploading FW configs to GitHub
 
-For this final part, I just needed to upload my configs to GitHub. To do so, I remoted into fw-mgmt, and ran the command `show configuration commands | grep -v "syslog global\|ntp\|login\|console\|config\|hw-id\|loopback\|conntrack"`, copied the content, and pasted into my GitHub (I would have done this through installing Git, but I am sick and my head is hazy).
+For this final part, I just needed to upload my configs to GitHub. To do so, I remoted into fw-mgmt, and ran the command `show configuration commands | grep -v "syslog global\|ntp\|login\|console\|config\|hw-id\|loopback\|conntrack"`, copied the content, and pasted into my GitHub (I would have done this through installing Git, but I am sick and my head is hazy). I took screenshots of these for my seventh deliverable:
+
+![image](https://github.com/user-attachments/assets/0982fc15-c4a1-4c90-9a52-bb002f551538)
+
