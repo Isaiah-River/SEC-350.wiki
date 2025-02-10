@@ -1,5 +1,8 @@
 # Navigation
 ## Overview
+
+![image](https://github.com/user-attachments/assets/5fbc7c9d-42dd-4c69-a314-d9e1f85b9f0e)
+
 ## Objectives
 ## Completing the lab
 ### Part 01 - Configure wks01
