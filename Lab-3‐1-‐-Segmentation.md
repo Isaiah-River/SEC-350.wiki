@@ -1,8 +1,16 @@
 # Navigation
-* Overview
-* Objectives
-* Completing the lab
-    * Part 01 - Configure wks01
+* [Overview]()
+* [Objectives]()
+* [Completing the lab]()
+    * [Part 01 - Configure wks01]()
+    * [Part 02 - Update fw01 - LAN Configuration]()
+    * [Part 03 - Configure fw-mgmt]()
+    * [Part 04 - Configuring mgmt02]()
+    * [Part 05 - Configure RIP on fw01 and fw-mgmt]()
+    * [Part 06 - Configuring wazuh]()
+    * [Part 07 - Update client logging configurations]()
+    * [Part 08 - Uploading FW configs to GitHub]()
+* [Deliverables]
 ## Overview
 In this lab, I worked to set up the MGMT segmentation on my LAN network. This involved setting up a new firewall that will be used between the LAN and MGMT segments. Below is a brief diagram displaying what my infrastructure will look like at this point:
 ![image](https://github.com/user-attachments/assets/9e1b440d-605c-43e6-8a69-97a5a19a2791)
@@ -185,7 +193,7 @@ I took a screenshot of this for my third deliverable.
 
 ![{258AD288-3EAF-4FE7-B996-917D25B0A69E}](https://github.com/user-attachments/assets/cd4e5547-37fc-42d2-92a6-704eacb1711e)
 
-### Part 06 - Configuring wazuh.
+### Part 06 - Configuring wazuh
 
 I started by booting up my jump01 VM, ensuring it was wired to the MGMT network. I started by running through the basic steps for setting up a new VM with the following commands:
 
