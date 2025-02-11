@@ -4,7 +4,7 @@
 * Completing the lab
     * Part 01 - Configure wks01
 ## Overview
-In this lab, I worked
+In this lab, I worked to set up the MGMT segmentation on my LAN network. This involved setting up a new firewall that will be used between the LAN and MGMT segments. Below is a brief diagram displaying what my infrastructure will look like at this point:
 ![image](https://github.com/user-attachments/assets/9e1b440d-605c-43e6-8a69-97a5a19a2791)
 
 ## Objectives
