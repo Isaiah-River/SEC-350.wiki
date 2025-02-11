@@ -16,6 +16,14 @@ In this lab, I worked to set up the MGMT segmentation on my LAN network. This in
 ![image](https://github.com/user-attachments/assets/9e1b440d-605c-43e6-8a69-97a5a19a2791)
 
 ## Objectives
+* Set Up LAN Workstation
+* Configure LAN Firewall (fw01)
+* Deploy Management Firewall (fw-mgmt)
+* Set Up Management Workstation (mgmt02)
+* Implement RIP Routing
+* Configuring wazuh VM 
+
+Upload Firewall Configurations
 ## Completing the lab
 ### Part 01 - Configure wks01
 To start this lab, I booted up wks01, and ensured it was wired to the LAN network. I then needed to create a new local user, and add them to the administrator group. I did this by going to Windows settings, and then accounts. After this I went to "This PC", and right-clicked, and selected properties. I then changed the hostname to "wks01-isaiah". Finally I went to my network settings, and adjusted my ethernet connection's IPv4 settings as follows:
