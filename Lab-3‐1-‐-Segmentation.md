@@ -1,6 +1,10 @@
 # Navigation
+* Overview
+* Objectives
+* Completing the lab
+    * Part 01 - Configure wks01
 ## Overview
-
+In this lab, I worked
 ![image](https://github.com/user-attachments/assets/9e1b440d-605c-43e6-8a69-97a5a19a2791)
 
 ## Objectives
@@ -145,7 +149,7 @@ In order to set up RIP between fw01 and fw-mgmt, I ran the following commands:
 On fw01:
 ```
 set protocols rip interface eth2
-#share routes to the DMZ
+# Share routes to the DMZ
 set protocols rip network 172.16.50.0/29
 
 # Commit and save the changes
@@ -156,7 +160,7 @@ save
 On fw-mgmt:
 ```
 set protocols rip interface eth0
-#share routes to the management network
+# Share routes to the management network
 set protocols rip network 172.16.200.0/28
 
 # Commit and save the changes
