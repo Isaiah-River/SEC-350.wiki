@@ -40,6 +40,19 @@ curl -o wazuh-agent-4.7.5-1.x86_64.rpm https://packages.wazuh.com/4.x/yum/wazuh-
 sudo systemctl daemon-reload
 sudo systemctl enable wazuh-agent
 sudo systemctl start wazuh-agent
+
+# Ensure the Wazuh agent is running
 ```
+
+![image](https://github.com/user-attachments/assets/f7d916aa-9e48-4ef4-b3e1-be2dff676e2a)
+
+After this, I went back to my Wazuh dashboard and went underneath "Agents" to find my registered agent. I took a screenshot for my second deliverable:
+
+![image](https://github.com/user-attachments/assets/78ab50ce-4a2f-4bf6-ba83-f7ed1743c56f)
+
+I then attempted to remote into web01 via an invalid account. After doing so, I went back to my Wazuh dashboard and went to my web01 agent. Here I went to "Security Events", and then found my recent log in failure. I took a screenshot for my third deliverable:
+
+![image](https://github.com/user-attachments/assets/e8ed4def-b579-4c12-a19c-17cd8fa5e03b)
+
 
 ## Navigation
