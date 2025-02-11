@@ -1,16 +1,16 @@
 # Navigation
-* [Overview]()
-* [Objectives]()
-* [Completing the lab]()
-    * [Part 01 - Configure wks01]()
-    * [Part 02 - Update fw01 - LAN Configuration]()
-    * [Part 03 - Configure fw-mgmt]()
-    * [Part 04 - Configuring mgmt02]()
-    * [Part 05 - Configure RIP on fw01 and fw-mgmt]()
-    * [Part 06 - Configuring wazuh]()
-    * [Part 07 - Update client logging configurations]()
-    * [Part 08 - Uploading FW configs to GitHub]()
-* [Deliverables]
+* [Overview](#overview)
+* [Objectives](#objectives)
+* [Completing the lab](#completing-the-lab)
+    * [Part 01 - Configure wks01](#part-01---configure-wks01)
+    * [Part 02 - Update fw01 - LAN Configuration](#part-02---update-fw01---lan-configuration)
+    * [Part 03 - Configure fw-mgmt](#part-03---configure-fw-mgmt)
+    * [Part 04 - Configuring mgmt02](#part-04---configuring-mgmt02)
+    * [Part 05 - Configure RIP on fw01 and fw-mgmt](#part-05---configure-rip-on-fw01-and-fw-mgmt)
+    * [Part 06 - Configuring wazuh](#part-06---configuring-wazuh)
+    * [Part 07 - Update client logging configurations](#part-07---update-client-logging-configurations)
+    * [Part 08 - Uploading FW configs to GitHub](#part-08---uploading-fw-configs-to-github)
+* [Deliverables](#deliverables)
 ## Overview
 In this lab, I worked to set up the MGMT segmentation on my LAN network. This involved setting up a new firewall that will be used between the LAN and MGMT segments. Below is a brief diagram displaying what my infrastructure will look like at this point:
 ![image](https://github.com/user-attachments/assets/9e1b440d-605c-43e6-8a69-97a5a19a2791)
@@ -311,3 +311,6 @@ For this final part, I just needed to upload my configs to GitHub. To do so, I r
 ![image](https://github.com/user-attachments/assets/0982fc15-c4a1-4c90-9a52-bb002f551538)
 
 ![image](https://github.com/user-attachments/assets/dcbdfc53-b67c-4217-bf22-0de170b44928)
+
+
+## Deliverables
