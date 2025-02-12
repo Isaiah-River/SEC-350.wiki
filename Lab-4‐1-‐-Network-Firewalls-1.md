@@ -55,7 +55,9 @@ Going back to fw01, I ran the command `tail -f /var/log/messages | grep WAN` to 
 
 ![{4A60BFA9-B4FE-4E61-9998-35980097D875}](https://github.com/user-attachments/assets/9e139734-e3fd-4374-8753-347a6ea29a8c)
 
-### Part 04 -
+### Part 04 - Allowing inbound HTTP
+
+For this next part, I created a rule that would allow for inbound http within the WAN to DMZ network.
 ### Part 05 -
 ### Part 06 -
 ### Part 07 -
