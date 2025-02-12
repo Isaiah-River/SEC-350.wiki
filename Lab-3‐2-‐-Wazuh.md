@@ -2,7 +2,7 @@
 * [Overview](#overview)
 * [Objectives](#objectives)
 * [Completing the lab](#completing-the-lab)
-    * [Part 01 - Installing Wazuh(#part-01---installing-wazuh)
+    * [Part 01 - Installing Wazuh](#part-01---installing-wazuh)
     * [Part 02 - Wazuh/OSSEC Agent on web01](#part-02---wazuhossec-agent-on-web01)
 * [Deliverables](#deliverables)
 
