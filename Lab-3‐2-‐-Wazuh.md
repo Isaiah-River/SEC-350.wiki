@@ -7,7 +7,14 @@
 * [Deliverables](#deliverables)
 
 ## Overview
+
+In this lab, I installed a Wazuh server on my wazuh box, connected to it via the mgmt01 box, and installed a Wazuh agent on web01.
+
 ## Objectives
+* Installing Wazuh
+* Installing a Wazuh agent on web01
+* Viewing a failed login attempt through Wazuh's logs
+
 ## Completing the lab
 ### Part 01 - Installing Wazuh
 
