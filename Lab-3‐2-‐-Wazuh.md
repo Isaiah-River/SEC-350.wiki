@@ -1,4 +1,8 @@
 # Navigation
+* [Overview](#overview)
+* [Objectives](#objectives)
+* [Completing the lab](#completing-the-lab)
+    * 
 ## Overview
 ## Objectives
 ## Completing the lab
@@ -55,4 +59,4 @@ I then attempted to remote into web01 via an invalid account. After doing so, I 
 ![image](https://github.com/user-attachments/assets/e8ed4def-b579-4c12-a19c-17cd8fa5e03b)
 
 
-## Navigation
+## Deliverables
