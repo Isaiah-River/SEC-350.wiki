@@ -47,6 +47,13 @@ commit
 save
 ```
 
+After this I attempted to ping web01 from rw01, which resulted in a failure due to my newly set rules:
+
+![{DAB069B8-2D4E-41AE-B076-1178C4EA824C}](https://github.com/user-attachments/assets/14cde00d-cd1f-411e-b936-6e89ffbd85f3)
+
+Going back to fw01, I ran the command `tail -f /var/log/messages | grep WAN` to monitor my logs. I then attempted another ping. This showed me a log on fw01, I took a screenshot for my first deliverable:
+
+![{4A60BFA9-B4FE-4E61-9998-35980097D875}](https://github.com/user-attachments/assets/9e139734-e3fd-4374-8753-347a6ea29a8c)
 
 ### Part 04 -
 ### Part 05 -
