@@ -61,6 +61,7 @@ For this next part, I created a rule that would allow for inbound http within th
 
 ```
 # Create a 
+set service https rule 10 description "Allow HTTP from WAN to DMZ"
 
 ```
 ### Part 05 -
