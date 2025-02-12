@@ -70,6 +70,8 @@ Upon completion of this course, the student will be able to
 > In this [lab](https://github.com/user-attachments/files/18673251/SEC-350.Lab.2.2.-.Syslog.Organization.on.log01.pdf), I worked to set up better log organization on log01, so that I would be able to view various types of logs in separate folders for each individual VM. 
 
 ### Week 3:
+* [Lecture - Segmentation](https://github.com/user-attachments/files/18769257/SEC-350.Mod.3.Notes-Segmentation.pptx.pdf)
+
 #### [Lab 3‐1 ‐ Segmentation](https://github.com/Isaiah-River/SEC-350/wiki/Lab-3%E2%80%901-%E2%80%90-Segmentation)
 > Overview:
 > 
