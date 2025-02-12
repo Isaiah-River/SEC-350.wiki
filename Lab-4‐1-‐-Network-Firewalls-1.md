@@ -57,7 +57,12 @@ Going back to fw01, I ran the command `tail -f /var/log/messages | grep WAN` to 
 
 ### Part 04 - Allowing inbound HTTP
 
-For this next part, I created a rule that would allow for inbound http within the WAN to DMZ network.
+For this next part, I created a rule that would allow for inbound http within the WAN to DMZ network. To do so I ran the following commands:
+
+```
+# Create a 
+
+```
 ### Part 05 -
 ### Part 06 -
 ### Part 07 -
