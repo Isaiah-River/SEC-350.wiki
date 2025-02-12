@@ -6,4 +6,4 @@
 * [Lab 2-2 Syslog Organization on log01](https://github.com/Isaiah-River/SEC-350/wiki/Lab-2%E2%80%902-%E2%80%90-Syslog-Organization-on-log01)
 ### Week 3
 * [Lab 3-1 - Segmentation](https://github.com/Isaiah-River/SEC-350/wiki/Lab-3%E2%80%901-%E2%80%90-Segmentation)
-* [Lab 3-2 Wazuh](https://github.com/Isaiah-River/SEC-350/wiki/Lab-3%E2%80%902-%E2%80%90-Wazuh)
+* [Lab 3-2 - Wazuh](https://github.com/Isaiah-River/SEC-350/wiki/Lab-3%E2%80%902-%E2%80%90-Wazuh)
