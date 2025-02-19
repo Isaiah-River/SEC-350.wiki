@@ -88,7 +88,7 @@ Upon completion of this course, the student will be able to
 #### [Lab 3‐2 ‐ Wazuh](https://github.com/Isaiah-River/SEC-350/wiki/Lab-3%E2%80%902-%E2%80%90-Wazuh)
 > **Overview:**
 > 
-> In this lab, I installed a Wazuh server on my wazuh box, connected to it via the mgmt01 box, and installed a Wazuh agent on web01.
+> In this [lab](https://github.com/user-attachments/files/18869724/SEC-350.Lab.3.2.-.Wazuh.pdf), I installed a Wazuh server on my wazuh box, connected to it via the mgmt01 box, and installed a Wazuh agent on web01.
 
 ### Week 4:
 * [Lecture - VyOS Network Firewalls](https://github.com/user-attachments/files/18869652/SEC-350.Module.4.VyOS.Network.Firewalls.pdf)
