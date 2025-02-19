@@ -59,19 +59,21 @@ Upon completion of this course, the student will be able to
 ### Week 1:
 * [Lecture - Introduction to Network and Security Controls](https://github.com/user-attachments/files/18507198/MOD01-Introduction.to.Network.and.Security.Controls.pptx.pdf)
 #### [Lab 1-1 - Routing & DMZ](https://github.com/Isaiah-River/SEC-350/wiki/Lab-1%E2%80%901-%E2%80%90-Routing-&-DMZ)
-> Overview:
+> **Overview:**
 >
 > In this [lab](https://github.com/user-attachments/files/18445539/Lab.1.1.-.Routing.and.DMZ.pdf), we began setting up an infrastructure for an enterprise that we will be building throughout the semester.
 
 ### Week 2:
 * [Lecture - Logging](https://github.com/user-attachments/files/18673434/SEC-350-Module.02.-.Logging.pdf)
 * [Lecture - Observations and Discussion](https://github.com/user-attachments/files/18673421/SEC-350.Week.2.-.Observations.and.Discussion.pdf)
+
 #### [Lab 2-1 - Standardizing on time](https://github.com/Isaiah-River/SEC-350/wiki/Lab-2%E2%80%901-%E2%80%90-Standardizing-on-Time)
-> Overview:
+> **Overview:**
 > 
 > In this [lab](https://github.com/user-attachments/files/18673243/SEC-350.Lab.2.1.Standardizing.on.Time.1.pdf), I made adjustments to my rsyslog configuration files so that it would capture precise time, so there would be better consistency among my logs. 
+
 #### [Lab 2-2 Syslog Organization on log01](https://github.com/Isaiah-River/SEC-350/wiki/Lab-2%E2%80%902-%E2%80%90-Syslog-Organization-on-log01)
-> Overview:
+> **Overview:**
 >
 > In this [lab](https://github.com/user-attachments/files/18673251/SEC-350.Lab.2.2.-.Syslog.Organization.on.log01.pdf), I worked to set up better log organization on log01, so that I would be able to view various types of logs in separate folders for each individual VM. 
 
@@ -79,12 +81,12 @@ Upon completion of this course, the student will be able to
 * [Lecture - Segmentation](https://github.com/user-attachments/files/18769257/SEC-350.Mod.3.Notes-Segmentation.pptx.pdf)
 
 #### [Lab 3‐1 ‐ Segmentation](https://github.com/Isaiah-River/SEC-350/wiki/Lab-3%E2%80%901-%E2%80%90-Segmentation)
-> Overview:
+> **Overview:**
 > 
 > In this lab, I worked to set up the MGMT segmentation on my LAN network. This involved setting up a new firewall that will be used between the LAN and MGMT segments.
 
 #### [Lab 3‐2 ‐ Wazuh](https://github.com/Isaiah-River/SEC-350/wiki/Lab-3%E2%80%902-%E2%80%90-Wazuh)
-> Overview:
+> **Overview:**
 > 
 > In this lab, I installed a Wazuh server on my wazuh box, connected to it via the mgmt01 box, and installed a Wazuh agent on web01.
 
@@ -92,7 +94,7 @@ Upon completion of this course, the student will be able to
 * [Lecture - VyOS Network Firewalls](https://github.com/user-attachments/files/18869652/SEC-350.Module.4.VyOS.Network.Firewalls.pdf)
 
 #### [Lab 4-1 - Network Firewalls 1](https://github.com/Isaiah-River/SEC-350/wiki/Lab-4%E2%80%901-%E2%80%90-Network-Firewalls-1)
-> Overview:
+> **Overview:**
 >
 >
 
