@@ -130,6 +130,8 @@ I took a screenshot of this for my third deliverable:
 ![{EC87E691-186B-463E-B4DB-C592CAA901B0}](https://github.com/user-attachments/assets/86c3d9f1-1ac4-46eb-ba42-179bbf31190e)
 
 ## Deliverables
+My submission for this lab can be viewed [here](https://github.com/user-attachments/files/18870983/Lab.2-1.-.Standardizing.on.Timezone.pdf).
+
 #### Deliverable 01: Provide a screenshot that shows increased fidelity as well as timezone/offset information on rw01.
 > This screenshot shows my adjusted logs after adjusting my configurations to use increased fidelity on rw01.
 > 
