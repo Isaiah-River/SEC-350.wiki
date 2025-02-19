@@ -328,35 +328,45 @@ For this final part, I just needed to upload my configs to GitHub. To do so, I r
 * **ping champlain.edu**
 > Below is a screenshot of me running the ping and whoami commands from WKS01 before a successful ping to champlain.edu.
 > 
-> 
+> ![image](https://github.com/user-attachments/assets/7d840e86-d446-4647-b119-333b80b4a404)
+
 #### Deliverable 2:  Provide a screenshot of access to your DMZ based web server from WKS01.
 > This screenshot shows wks01 successfully accessing the DMZ based web server.
 > 
-> 
+> ![image](https://github.com/user-attachments/assets/521f27ce-5257-43e0-b8a8-dd3528e1ffef)
+
 #### Deliverable 3:  On mgmt02, provide a screenshot show its connectivity as well as your user and hostname.
 > This screenshot shows me running the hostname and whoami command on mgmt02 before successfully pinging champlain.edu.
 > 
-> 
+> ![image](https://github.com/user-attachments/assets/264c9c15-efe1-4df9-802f-68591e3e2a58)
+
 #### Deliverable 4:  On Wazuh, provide a screenshot that shows your correct hostname, named administrative (sudo) user logged in and able to ping google.com and curl your web server.
 > This screenshot shows my wazuh server, which has a correct sudo account name and hostname, successfully pinging google.com, and curling my webserver.
 > 
-> 
+> ![image](https://github.com/user-attachments/assets/b2d64661-accb-402a-be0d-e7e8a7d4429d)
+
 #### Deliverable 5:  On mgmt1, provide a screenshot similar to the one below showing:
 * **ssh from mgmt1 on LAN to wazuh on MGMT**
 * **another ping to google**
 * **traceroute to champlain.edu with 4 hops**
 > This screenshot shows me successfully remoting into wazuh from mgmt01, and then successfully pinging google.com. I then run a traceroute to champlain.edu, only following for four hops.
 > 
-> 
+> ![image](https://github.com/user-attachments/assets/c1b2fe5c-ac56-4905-8abc-a36d11398f57)
+
 #### Deliverable 6:  A screenshot that shows a ping from web01 to wazuh.
 > This screenshot shows me successfully SSHing into web01 from mgmt01, and then successfully pinging wazuh.
 > 
-> 
+> ![image](https://github.com/user-attachments/assets/07d1b4a3-904c-4d8c-b824-5e032a584ed4)
+
 #### Deliverable 7:  export the firewall configurations at the end of week 3 for fw-mgmt and fw1. Provide screenshots or links to your firewall configurations in GitHub.
 > Below are links and screenshots of my firewall configuration files which I have pushed to my GitHub repository for the course:
 >
 > * https://github.com/Isaiah-River/SEC-350/blob/main/VM%20Configs/fw-mgmt/Config
 > * https://github.com/Isaiah-River/SEC-350/blob/main/VM%20Configs/fw01/config
+> 
+> ![image](https://github.com/user-attachments/assets/1d2504c0-2f54-4f40-add8-5537a264786c)
+> ![image](https://github.com/user-attachments/assets/98659da3-4fc9-4a58-9c3b-63bcc055b38d)
+
 
 <!--Back to Top button-->
 <p align="center";>
