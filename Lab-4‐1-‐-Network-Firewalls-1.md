@@ -1,4 +1,9 @@
 # Navigation
+* [Overview](#overview)
+* [Objectives](#objectives)
+* [Completing the lab](#completing-the-lab)
+    * [Part 01 - Ensuring connectivity](#part-01---ensuring-connectivity)
+* [Deliverables](#deliverables)
 ## Overview
 ## Objectives
 ## Completing the lab
