@@ -133,15 +133,17 @@ I took a screenshot of this for my third deliverable:
 #### Deliverable 01: Provide a screenshot that shows increased fidelity as well as timezone/offset information on rw01.
 > This screenshot shows my adjusted logs after adjusting my configurations to use increased fidelity on rw01.
 > 
->
+> ![image](https://github.com/user-attachments/assets/1d756e16-7244-49e5-b222-4c91e12a1ad2)
+
 #### Deliverable 02: Provide a screenshot that shows increased fidelity as well as timezone/offset information for web01.
 > This screenshot shows my adjusted logs after adjusting my configurations to use increased fidelity on web01.
 > 
-> 
+> ![image](https://github.com/user-attachments/assets/c9d2c94e-8f66-4bf2-809e-f082f17a91f8)
+
 #### Deliverable 03: Provide a screenshot that shows increased fidelity as well as timezone/offset information for log01.
 > This screenshot shows my adjusted logs after adjusting my configurations to use increased fidelity on log01.
 >
->
+> ![image](https://github.com/user-attachments/assets/8b02ead3-0f78-441a-a9a9-e2956f89ff6a)
 
 <!--Back to Top button-->
 <p align="center";>
