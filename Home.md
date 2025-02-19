@@ -21,7 +21,7 @@
         * [Lab 3‐1 ‐ Segmentation](https://github.com/Isaiah-River/SEC-350/wiki#lab-31--segmentation)
         * [Lab 3‐2 ‐ Wazuh](https://github.com/Isaiah-River/SEC-350/wiki#lab-32--wazuh)
     * [Week 4](#week-4)
-        * Lab 4-1
+        * [Lab 4-1 - Network Firewalls 1](#lab-4-1---network-firewalls-1)
 
 ## Course Description:
 
@@ -89,7 +89,7 @@ Upon completion of this course, the student will be able to
 > 
 ### Week 4:
 * Lecture
-#### [Lab 4-1 - Network Firewalls 1](#lab-4-1---network-firewalls-1)
+#### 
 > Overview:
 >
 >
