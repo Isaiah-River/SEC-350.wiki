@@ -7,5 +7,5 @@
 ### [Week 3](https://github.com/Isaiah-River/SEC-350/wiki#week-3)
 * [Lab 3-1 - Segmentation](https://github.com/Isaiah-River/SEC-350/wiki/Lab-3%E2%80%901-%E2%80%90-Segmentation)
 * [Lab 3-2 - Wazuh](https://github.com/Isaiah-River/SEC-350/wiki/Lab-3%E2%80%902-%E2%80%90-Wazuh)
-### Week 4
+### [Week 4](https://github.com/Isaiah-River/SEC-350/wiki#week-4)
 * [Lab 4-1 - Network Firewalls 1](https://github.com/Isaiah-River/SEC-350/wiki/Lab-4%E2%80%901-%E2%80%90-Network-Firewalls-1)
