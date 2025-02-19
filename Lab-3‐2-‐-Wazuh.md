@@ -70,7 +70,9 @@ I then attempted to remote into web01 via an invalid account. After doing so, I 
 
 
 ## Deliverables
-
+#### Deliverable 1: A screenshot that clearly shows your wazuh server as accessed via mgmt01 similar to the one below
+#### 
+#### 
 <!--Back to Top button-->
 <p align="center";>
 <a href="#"><img alt="Static Badge" src="https://img.shields.io/badge/Back%20to%20Top%20-%20Back%20to%20Top?style=flat&color=%23555"></a>
