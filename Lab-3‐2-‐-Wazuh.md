@@ -71,8 +71,20 @@ I then attempted to remote into web01 via an invalid account. After doing so, I 
 
 ## Deliverables
 #### Deliverable 1: A screenshot that clearly shows your wazuh server as accessed via mgmt01 similar to the one below
-#### 
-#### 
+> This screenshot shows mgmt01 successfully being able to access my Wazuh dashboard after installing and starting the server on my wazuh VM.
+> 
+> ![image](https://github.com/user-attachments/assets/86ec7101-c032-4cca-aab2-aba5047cd18e)
+
+#### Deliverable 2.  Provide a wazuh screenshot that shows the registered agent on web01
+> This screenshot shows my web01-isaiah agent showing up in my dashboard after setting up the agent on web01.
+> 
+> ![image](https://github.com/user-attachments/assets/61ff5460-5217-4d01-b98d-902413f64754)
+
+#### Deliverable 3.  Attempt an ssh login using an invalid user on web01 similar to the screenshot below.  Search web01's wazuh security events until you find the associated event.
+> This screenshot shows the logs of my failed login attempts from trying to SSH into web01 with a fake user named “invaliduser”.
+> 
+> ![image](https://github.com/user-attachments/assets/16634717-c53d-41f0-b7e9-d2d51312ee5a)
+
 <!--Back to Top button-->
 <p align="center";>
 <a href="#"><img alt="Static Badge" src="https://img.shields.io/badge/Back%20to%20Top%20-%20Back%20to%20Top?style=flat&color=%23555"></a>
