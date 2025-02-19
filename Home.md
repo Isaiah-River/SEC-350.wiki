@@ -89,7 +89,7 @@ Upon completion of this course, the student will be able to
 > 
 ### Week 4:
 * Lecture
-#### 
+#### [Lab 4-1 - Network Firewalls 1](https://github.com/Isaiah-River/SEC-350/wiki/Lab-4%E2%80%901-%E2%80%90-Network-Firewalls-1)
 > Overview:
 >
 >
