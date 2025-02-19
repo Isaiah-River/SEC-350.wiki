@@ -70,6 +70,8 @@ I then attempted to remote into web01 via an invalid account. After doing so, I 
 
 
 ## Deliverables
+My submission for this lab can be viewed [here](https://github.com/user-attachments/files/18871050/Lab.3-2.-.Wazuh.pdf).
+
 #### Deliverable 1: A screenshot that clearly shows your wazuh server as accessed via mgmt01 similar to the one below
 > This screenshot shows mgmt01 successfully being able to access my Wazuh dashboard after installing and starting the server on my wazuh VM.
 > 
