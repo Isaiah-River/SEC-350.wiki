@@ -277,19 +277,22 @@ ssh 172.16.50.5
 #### Deliverable 01: Using a Chrome remote desktop session on mgmt01, ssh into your log01's named user account.
 > Below is a screenshot of me using Chrome remote desktop to access mgmt01, and then SSHing into log01.
 > 
-> 
+> ![image](https://github.com/user-attachments/assets/34d79499-30c3-457a-976e-539254b69eac)
+
 #### Deliverable 02:  Provide a screenshot that shows steps 3 and 4 from above.
 > This screenshot shows me viewing the contents of the /var/log/remote-syslog/ directory to show that the web01-isaiah folder exists, as well as viewing the contents of the SEC350 log within that folder.
 > 
-> 
+> ![image](https://github.com/user-attachments/assets/122c6820-ad18-4618-9c73-0d4753598103)
+
 #### Deliverable 03: Login to log01 via mgmt01, Take a screenshot showing the failed login from your mgmt01 linux system.
 > This screenshot shows me remoting into log01 via mgmt01, and reading the log file showing my failed SSH attempts.
 > 
-> 
+> ![image](https://github.com/user-attachments/assets/6a4f2ecf-789a-4185-b40f-c4a1a906a426)
+
 #### Deliverable 04: Submit a screenshot showing the tree structure of log01 /var/log/remote-syslog directory as well as the contents of a failed login message from fw01.
 > This screenshot shows the tree structure of the log01 /var/log/remote-syslog directory after setting up the logging of authorization events on fw01, as well as me viewing the content of fw01’s SSH log to show my failed/successful SSH attempts.
 > 
-> 
+> ![image](https://github.com/user-attachments/assets/6d2822cb-6e5f-4ed9-a556-47c74a3decb5)
 
 <!--Back to Top button-->
 <p align="center";>
