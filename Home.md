@@ -89,7 +89,7 @@ Upon completion of this course, the student will be able to
 > 
 ### Week 4:
 * Lecture
-#### Lab 4-1
+#### [Lab 4-1 - Network Firewalls 1](#lab-4-1---network-firewalls-1)
 > Overview:
 >
 >
