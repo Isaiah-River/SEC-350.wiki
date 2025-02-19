@@ -322,6 +322,41 @@ For this final part, I just needed to upload my configs to GitHub. To do so, I r
 
 
 ## Deliverables
+#### Deliverable 1:  Validate LAN access (you will test MGMT later) from WKS01:
+* **show results of the whoami command**
+* **hostname command**
+* **ping champlain.edu**
+> Below is a screenshot of me running the ping and whoami commands from WKS01 before a successful ping to champlain.edu.
+> 
+> 
+#### Deliverable 2:  Provide a screenshot of access to your DMZ based web server from WKS01.
+> This screenshot shows wks01 successfully accessing the DMZ based web server.
+> 
+> 
+#### Deliverable 3:  On mgmt02, provide a screenshot show its connectivity as well as your user and hostname.
+> This screenshot shows me running the hostname and whoami command on mgmt02 before successfully pinging champlain.edu.
+> 
+> 
+#### Deliverable 4:  On Wazuh, provide a screenshot that shows your correct hostname, named administrative (sudo) user logged in and able to ping google.com and curl your web server.
+> This screenshot shows my wazuh server, which has a correct sudo account name and hostname, successfully pinging google.com, and curling my webserver.
+> 
+> 
+#### Deliverable 5:  On mgmt1, provide a screenshot similar to the one below showing:
+* **ssh from mgmt1 on LAN to wazuh on MGMT**
+* **another ping to google**
+* **traceroute to champlain.edu with 4 hops**
+> This screenshot shows me successfully remoting into wazuh from mgmt01, and then successfully pinging google.com. I then run a traceroute to champlain.edu, only following for four hops.
+> 
+> 
+#### Deliverable 6:  A screenshot that shows a ping from web01 to wazuh.
+> This screenshot shows me successfully SSHing into web01 from mgmt01, and then successfully pinging wazuh.
+> 
+> 
+#### Deliverable 7:  export the firewall configurations at the end of week 3 for fw-mgmt and fw1. Provide screenshots or links to your firewall configurations in GitHub.
+> Below are links and screenshots of my firewall configuration files which I have pushed to my GitHub repository for the course:
+>
+> * https://github.com/Isaiah-River/SEC-350/blob/main/VM%20Configs/fw-mgmt/Config
+> * https://github.com/Isaiah-River/SEC-350/blob/main/VM%20Configs/fw01/config
 
 <!--Back to Top button-->
 <p align="center";>
