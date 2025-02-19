@@ -20,6 +20,8 @@
     * [Week 3](https://github.com/Isaiah-River/SEC-350/wiki#week-3)
         * [Lab 3‐1 ‐ Segmentation](https://github.com/Isaiah-River/SEC-350/wiki#lab-31--segmentation)
         * [Lab 3‐2 ‐ Wazuh](https://github.com/Isaiah-River/SEC-350/wiki#lab-32--wazuh)
+    * [Week 4](#week-4)
+        * Lab 4-1
 
 ## Course Description:
 
