@@ -322,6 +322,8 @@ For this final part, I just needed to upload my configs to GitHub. To do so, I r
 
 
 ## Deliverables
+My submission for this lab can be viewed [here](https://github.com/user-attachments/files/18871020/_Lab.3-1.-.Segmentation.pdf).
+
 #### Deliverable 1:  Validate LAN access (you will test MGMT later) from WKS01:
 * **show results of the whoami command**
 * **hostname command**
