@@ -85,6 +85,12 @@ Upon completion of this course, the student will be able to
 > Overview:
 > 
 > 
+### Week 4:
+* Lecture
+#### Lab 4-1
+> Overview:
+>
+>
 
 <!--Back to Top button-->
 <p align="center";>
