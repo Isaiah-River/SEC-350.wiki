@@ -83,7 +83,7 @@ Upon completion of this course, the student will be able to
 #### [Lab 3‐1 ‐ Segmentation](https://github.com/Isaiah-River/SEC-350/wiki/Lab-3%E2%80%901-%E2%80%90-Segmentation)
 > **Overview:**
 > 
-> In this lab, I worked to set up the MGMT segmentation on my LAN network. This involved setting up a new firewall that will be used between the LAN and MGMT segments.
+> In this [lab](https://github.com/user-attachments/files/18869693/SEC-350.Lab.3.1.Segmentation.pdf), I worked to set up the MGMT segmentation on my LAN network. This involved setting up a new firewall that will be used between the LAN and MGMT segments.
 
 #### [Lab 3‐2 ‐ Wazuh](https://github.com/Isaiah-River/SEC-350/wiki/Lab-3%E2%80%902-%E2%80%90-Wazuh)
 > **Overview:**
