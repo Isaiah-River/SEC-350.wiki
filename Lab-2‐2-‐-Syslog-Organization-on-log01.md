@@ -274,6 +274,8 @@ ssh 172.16.50.5
 ![image](https://github.com/user-attachments/assets/9fc210c4-bf1f-4369-91c3-3cfc949b9cf3)
 
 ## Deliverables
+My submission for this lab can be viewed [here](https://github.com/user-attachments/files/18871002/Lab.2-2.-.Syslog.Organization.on.log01.pdf).
+
 #### Deliverable 01: Using a Chrome remote desktop session on mgmt01, ssh into your log01's named user account.
 > Below is a screenshot of me using Chrome remote desktop to access mgmt01, and then SSHing into log01.
 > 
