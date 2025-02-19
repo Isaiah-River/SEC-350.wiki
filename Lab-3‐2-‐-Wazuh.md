@@ -8,7 +8,7 @@
 
 ## Overview
 
-In this lab, I installed a Wazuh server on my wazuh box, connected to it via the mgmt01 box, and installed a Wazuh agent on web01.
+In this [lab](https://github.com/user-attachments/files/18869724/SEC-350.Lab.3.2.-.Wazuh.pdf), I installed a Wazuh server on my wazuh box, connected to it via the mgmt01 box, and installed a Wazuh agent on web01.
 
 ## Objectives
 * Installing Wazuh
