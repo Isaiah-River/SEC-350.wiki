@@ -274,7 +274,10 @@ ssh 172.16.50.5
 ![image](https://github.com/user-attachments/assets/9fc210c4-bf1f-4369-91c3-3cfc949b9cf3)
 
 ## Deliverables
-
+#### Deliverable 01: Using a Chrome remote desktop session on mgmt01, ssh into your log01's named user account.
+#### Deliverable 02:  Provide a screenshot that shows steps 3 and 4 from above.
+#### Deliverable 03: Login to log01 via mgmt01, Take a screenshot showing the failed login from your mgmt01 linux system.
+#### Deliverable 04: Submit a screenshot showing the tree structure of log01 /var/log/remote-syslog directory as well as the contents of a failed login message from fw01.
 <!--Back to Top button-->
 <p align="center";>
 <a href="#"><img alt="Static Badge" src="https://img.shields.io/badge/Back%20to%20Top%20-%20Back%20to%20Top?style=flat&color=%23555"></a>
