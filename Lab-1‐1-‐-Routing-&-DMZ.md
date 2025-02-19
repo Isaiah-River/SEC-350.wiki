@@ -1,4 +1,3 @@
-<h1 style="color:red;">test</h1>
 # Navigation
 * [Overview](#overview)
 * [Objectives](#objectives)
