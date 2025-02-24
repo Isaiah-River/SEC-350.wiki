@@ -62,13 +62,26 @@ Going back to fw01, I ran the command `tail -f /var/log/messages | grep WAN` to 
 
 ### Part 04 - Allowing inbound HTTP
 
-For this next part, I created a rule that would allow for inbound http within the WAN to DMZ network. To do so I ran the following commands:
+For this next part, I created a rule that would allow for inbound HTTP within the WAN to DMZ network. To do so I ran the following commands:
 
 ```
-# Create a 
-set service https rule 10 description "Allow HTTP from WAN to DMZ"
+# Create a rule allowing HTTP to the DMZ from the WAN network
+set firewall name WAN-to-DMZ rule 10 action 'accept'
+set firewall name WAN-to-DMZ rule 10 destination address '172.16.50.3'
+set firewall name WAN-to-DMZ rule 10 destination port 80
+set firewall name WAN-to-DMZ rule 10 protocol tcp
+set firewall name WAN-to-DMZ rule 10 description "Allow HTTP from WAN to DMZ"
+```
+
+![image](https://github.com/user-attachments/assets/99ba641c-3597-4799-9398-a7e22ca70651)
+
+I then went to rw01, and ran the command `wget http://172.16.50.3`. This failed, in order to resolve this I had to go back to fw01, and I ran the following commands:
 
 ```
+set firewall name DMZ-to-WAN rule 1 action accept
+set firewall name DMZ-to-WAN rule 1 state establish 'enable'
+```
+
 ### Part 05 -
 ### Part 06 -
 ### Part 07 -
