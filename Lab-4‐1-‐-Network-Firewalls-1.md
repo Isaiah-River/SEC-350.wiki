@@ -71,6 +71,10 @@ set firewall name WAN-to-DMZ rule 10 destination address '172.16.50.3'
 set firewall name WAN-to-DMZ rule 10 destination port 80
 set firewall name WAN-to-DMZ rule 10 protocol tcp
 set firewall name WAN-to-DMZ rule 10 description "Allow HTTP from WAN to DMZ"
+
+# Commit and save
+commit
+save
 ```
 
 ![image](https://github.com/user-attachments/assets/99ba641c-3597-4799-9398-a7e22ca70651)
@@ -80,7 +84,13 @@ I then went to rw01, and ran the command `wget http://172.16.50.3`. This failed,
 ```
 set firewall name DMZ-to-WAN rule 1 action accept
 set firewall name DMZ-to-WAN rule 1 state establish 'enable'
+
+# Commit and save
+commit
+save
 ```
+
+I then navigated to web01, and setup a basic index.html file in my Apache directory.
 
 ### Part 05 -
 ### Part 06 -
