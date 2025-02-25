@@ -195,13 +195,16 @@ I then attempted to SSH into web01 with an invalid user, pulled up Wazuh, and fo
 ### Part 10 - Configuring fw-mgmt
 
 ```
+# Set zones
+set zone-policy zone LAN interface eth0
+set zone-policy zone MGMT interface eth1
+
 # Configure LAN to MGMT
 set firewall name LAN-to-MGMT default-action drop
 set firewall name LAN-to-MGMT enable-default-log
 set firewall name LAN-to-MGMT rule 1 action accept
 set firewall name LAN-to-MGMT rule 1 state established enable
 set firewall name LAN-to-MGMT rule 10 action accept
-set firewall name LAN-to-MGMT rule 10 destination address 172.16.200.10
 set firewall name LAN-to-MGMT rule 10 destination address 172.16.200.10
 set firewall name LAN-to-MGMT rule 10 protocol tcp
 set firewall name LAN-to-MGMT rule 20 action accept
@@ -214,7 +217,7 @@ set zone-policy zone MGMT from LAN firewall name LAN-to-MGMT
 set firewall name MGMT-to-LAN default-action drop
 set firewall name MGMT-to-LAN enable-default-log
 set firewall name MGMT-to-LAN rule 1 action accept
-set firewall name MGMT-to-LAN rule 1 established enable
+set firewall name MGMT-to-LAN rule 1 state established enable
 set firewall name MGMT-to-LAN rule 10 action accept
 set firewall name MGMT-to-LAN rule 10 destination address 172.16.150.0/24
 set firewall name MGMT-to-LAN rule 20 action accept
