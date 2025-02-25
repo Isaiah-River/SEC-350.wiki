@@ -182,6 +182,11 @@ set firewall name DMZ-to-LAN rule 1 state related enable
 commit
 save
 ```
+
+I then connected to my web server from wks01, and took a screenshot for my sixth deliverable.
+
+![image](https://github.com/user-attachments/assets/9f1d7973-e60a-4f4a-a8f0-f0ebd42b56a1)
+
 ### Part 10 -
 ## Deliverables
 
