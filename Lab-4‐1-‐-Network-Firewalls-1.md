@@ -138,7 +138,7 @@ set firewall name LAN-to-DMZ rule 1 state establish enable
 
 I took a screenshot of this for my fourth deliverable
 
-![image](https://github.com/user-attachments/assets/005cb8de-6a82-45dd-800e-86f576decf62)
+![image](https://github.com/user-attachments/assets/a8f864b3-20b4-49ff-af1e-a6ba93a2d2ee)
 
 
 ### Part 07 -
