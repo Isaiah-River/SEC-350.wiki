@@ -90,7 +90,10 @@ commit
 save
 ```
 
-I then navigated to web01, and setup a basic index.html file in my Apache directory.
+I then navigated to web01, and setup a basic index.html file in my Apache directory. Going back to rw01, I connected to my webpage and ran the command `wget http://172.16.50.3` to successfully download my webpage this time. I took a screenshot of these for my second deliverable:
+
+![image](https://github.com/user-attachments/assets/6d823dbf-9f7f-489f-94af-addaf635c0df)
+
 
 ### Part 05 -
 ### Part 06 -
