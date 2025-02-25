@@ -95,7 +95,21 @@ I then navigated to web01, and setup a basic index.html file in my Apache direct
 ![image](https://github.com/user-attachments/assets/6d823dbf-9f7f-489f-94af-addaf635c0df)
 
 
-### Part 05 -
+### Part 05 - DMZ and LAN Traffic Firewalls
+
+For this next part, I went to configure the connections between the DMZ and LAN network. I began by defining a default policy to drop packets for these networks by running the following commands:
+
+```
+set firewall name LAN-to-DMZ default-action drop
+set firewall name DMZ-to-LAN default-action drop
+set firewall name LAN-to-DMZ enable-default-log
+set firewall name DMZ-to-LAN enable-default-log
+set zone-policy zone LAN from DMZ firewall name DMZ-to-LAN
+set zone-policy zone DMZ from LAN firewall name LAN-to-DMZ
+```
+
+I then attempted to ping 
+
 ### Part 06 -
 ### Part 07 -
 ### Part 08 -
