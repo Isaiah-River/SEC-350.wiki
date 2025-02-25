@@ -187,6 +187,11 @@ I then connected to my web server from wks01, and took a screenshot for my sixth
 
 ![image](https://github.com/user-attachments/assets/9f1d7973-e60a-4f4a-a8f0-f0ebd42b56a1)
 
+
+I then attempted to SSH into web01 with an invalid user, pulled up Wazuh, and found the log for my seventh deliverable:
+
+![image](https://github.com/user-attachments/assets/7baf07aa-95be-4903-b7e1-62cba02a1567)
+
 ### Part 10 -
 ## Deliverables
 
