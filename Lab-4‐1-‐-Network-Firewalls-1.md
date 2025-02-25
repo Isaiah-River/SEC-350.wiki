@@ -112,9 +112,35 @@ commit
 save
 ```
 
-I then attempted to ping 
+With my drop rule defined, I went on to examine my drop logs. I started by accessing mgmt01, and pinging web01 (172.16.50.3). Going back to fw01, I then ran the following commands:
 
-### Part 06 -
+```
+cat /var/log/messages | grep 1514 | head -1
+cat /var/log/messages | grep 1515 | head -1
+```
+
+I took a screenshot for my third deliverable: 
+
+![image](https://github.com/user-attachments/assets/86754bbd-82af-491f-831e-1422b279ab34)
+
+### Part 06 - Allow Wazuh agent communications
+
+At this point, I went to allow Wazuh agent communications. To do so I ran the following commands on fw01:
+
+```
+set firewall name DMZ-to-LAN rule 10 action accept
+set firewall name DMZ-to-LAN rule 10 destination address 172.16.200.10
+set firewall name DMZ-to-LAN rule 10 destination port 1514,1515
+set firewall name DMZ-to-LAN rule 10 protocol tcp
+set firewall name LAN-to-DMZ rule 1 action accept
+set firewall name LAN-to-DMZ rule 1 state establish enable
+```
+
+I took a screenshot of this for my fourth deliverable
+
+![image](https://github.com/user-attachments/assets/005cb8de-6a82-45dd-800e-86f576decf62)
+
+
 ### Part 07 -
 ### Part 08 -
 ### Part 09 -
