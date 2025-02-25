@@ -260,6 +260,7 @@ show zone
 show firewall name LAN-TO-MGMT
 ```
 ![image](https://github.com/user-attachments/assets/e131a65a-a3aa-4640-befd-7413f17ab878)
+![image](https://github.com/user-attachments/assets/74ec48e3-43c8-471d-9348-4d4f29af2fcc)
 
 
 
@@ -267,6 +268,14 @@ show firewall name LAN-TO-MGMT
 # Deliverable 11 - On fw01 & fw-mgmt
 show firewall name MGMT-TO-LAN
 ```
+
+![image](https://github.com/user-attachments/assets/4604fc68-a2be-4fdd-81ca-018ebe551ad3)
+
+
+After this, I went to mgmt01 and tried to ssh into web01 using a fake account. I then once again pulled up the log in Wazuh and took a screenshot for my 12th deliverable:
+
+![image](https://github.com/user-attachments/assets/31790e9b-d4e4-418f-90ab-5a3cd77a98e6)
+
 
 ## Deliverables
 
