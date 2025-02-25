@@ -229,6 +229,45 @@ set zone-policy zone LAN from MGMT firewall name MGMT-to-LAN
 commit
 save
 ```
+
+I then went to mgmt02, and ran the following commands:
+
+```
+wget http://172.16.50.3
+ping 172.16.150.10 -n 1
+ping champlain.edu -n 1
+```
+
+I took a screenshot for my eighth deliverable:
+
+![image](https://github.com/user-attachments/assets/dfa00a55-9d9e-4880-9008-34707460168d)
+![image](https://github.com/user-attachments/assets/964addf7-8a47-4de8-bb87-0c57c3e459f2)
+
+
+### Part 11 - Capturing the rest of the deliverables
+For this next part I ran the following commands fw-mgmt:
+
+```
+# Deliverable 9 - On fw-mgmt
+show zone 
+```
+
+![image](https://github.com/user-attachments/assets/322e86c4-e500-40d0-bf33-da2b7772995c)
+
+
+```
+# Deliverable 10 - On fw01 & fw-mgmt
+show firewall name LAN-TO-MGMT
+```
+![image](https://github.com/user-attachments/assets/e131a65a-a3aa-4640-befd-7413f17ab878)
+
+
+
+```
+# Deliverable 11 - On fw01 & fw-mgmt
+show firewall name MGMT-TO-LAN
+```
+
 ## Deliverables
 
 <!--Back to Top button-->
