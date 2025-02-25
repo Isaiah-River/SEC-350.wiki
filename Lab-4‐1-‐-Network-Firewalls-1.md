@@ -106,6 +106,10 @@ set firewall name LAN-to-DMZ enable-default-log
 set firewall name DMZ-to-LAN enable-default-log
 set zone-policy zone LAN from DMZ firewall name DMZ-to-LAN
 set zone-policy zone DMZ from LAN firewall name LAN-to-DMZ
+
+# Commit and save
+commit
+save
 ```
 
 I then attempted to ping 
