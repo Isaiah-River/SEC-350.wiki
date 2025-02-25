@@ -159,7 +159,29 @@ set firewall name WAN-to-LAN rule 10 state related enable
 set zone-policy zone LAN from WAN firewall name WAN-to-LAN
 ```
 
-### Part 09 -
+I then booted up wks01, and tested my connectivity to champlain.edu. I took a screenshot for my fifth deliverable:
+
+![image](https://github.com/user-attachments/assets/ae2cbcef-9947-41f6-be69-019bcd7eec12)
+
+### Part 09 - Configure LAN to DMZ Firewall
+
+```
+set firewall name LAN-to-DMZ rule 10 action accept
+set firewall name LAN-to-DMZ rule 10 source address 172.16.150.0/24
+set firewall name LAN-to-DMZ rule 10 destination address 172.16.50.3
+set firewall name LAN-to-DMZ rule 10 protocol TCP
+set firewall name LAN-to-DMZ rule 10 destination port 80,443
+set firewall name LAN-to-DMZ rule 20 action accept
+set firewall name LAN-to-DMZ rule 20 source address 172.16.150.10
+set firewall name LAN-to-DMZ rule 20 destination address 172.16.50.0/29
+set firewall name LAN-to-DMZ rule 20 destination port 22
+set firewall name LAN-to-DMZ rule 20 protocol TCP
+set firewall name DMZ-to-LAN rule 1 action accept
+set firewall name DMZ-to-LAN rule 1 state establish enable
+set firewall name DMZ-to-LAN rule 1 state related enable
+commit
+save
+```
 ### Part 10 -
 ## Deliverables
 
