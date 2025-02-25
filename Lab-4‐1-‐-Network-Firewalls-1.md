@@ -192,7 +192,39 @@ I then attempted to SSH into web01 with an invalid user, pulled up Wazuh, and fo
 
 ![image](https://github.com/user-attachments/assets/7baf07aa-95be-4903-b7e1-62cba02a1567)
 
-### Part 10 -
+### Part 10 - Configuring fw-mgmt
+
+```
+# Configure LAN to MGMT
+set firewall name LAN-to-MGMT default-action drop
+set firewall name LAN-to-MGMT enable-default-log
+set firewall name LAN-to-MGMT rule 1 action accept
+set firewall name LAN-to-MGMT rule 1 state established enable
+set firewall name LAN-to-MGMT rule 10 action accept
+set firewall name LAN-to-MGMT rule 10 destination address 172.16.200.10
+set firewall name LAN-to-MGMT rule 10 destination address 172.16.200.10
+set firewall name LAN-to-MGMT rule 10 protocol tcp
+set firewall name LAN-to-MGMT rule 20 action accept
+set firewall name LAN-to-MGMT rule 20 destination address 172.16.200.10
+set firewall name LAN-to-MGMT rule 20 destination port 443
+set firewall name LAN-to-MGMT rule 20 protocol tcp
+set zone-policy zone MGMT from LAN firewall name LAN-to-MGMT
+
+# Configure MGMT to LAN
+set firewall name MGMT-to-LAN default-action drop
+set firewall name MGMT-to-LAN enable-default-log
+set firewall name MGMT-to-LAN rule 1 action accept
+set firewall name MGMT-to-LAN rule 1 established enable
+set firewall name MGMT-to-LAN rule 10 action accept
+set firewall name MGMT-to-LAN rule 10 destination address 172.16.150.0/24
+set firewall name MGMT-to-LAN rule 20 action accept
+set firewall name MGMT-to-LAN rule 20 destination address 172.16.50.0/29
+set zone-policy zone LAN from MGMT firewall name MGMT-to-LAN
+
+# Commit and save
+commit
+save
+```
 ## Deliverables
 
 <!--Back to Top button-->
