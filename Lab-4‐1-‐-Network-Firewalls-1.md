@@ -141,8 +141,24 @@ I took a screenshot of this for my fourth deliverable
 ![image](https://github.com/user-attachments/assets/a8f864b3-20b4-49ff-af1e-a6ba93a2d2ee)
 
 
-### Part 07 -
-### Part 08 -
+### Part 07 - Configure LAN-TO-WAN Firewall
+
+```
+set firewall name LAN-to-WAN enable-default-log
+set firewall name LAN-to-WAN rule 1 action accept
+set zone-policy zone WAN from LAN firewall name LAN-to-WAN
+```
+### Part 08 - Configure WAN-TO-LAN Firewall
+
+```
+set firewall name WAN-to-LAN default-action drop
+set firewall name WAN-to-LAN enable-default-log
+set firewall name WAN-to-LAN rule 10 state established enable
+set firewall name WAN-to-LAN rule 10 action accept
+set firewall name WAN-to-LAN rule 10 state related enable
+set zone-policy zone LAN from WAN firewall name WAN-to-LAN
+```
+
 ### Part 09 -
 ### Part 10 -
 ## Deliverables
