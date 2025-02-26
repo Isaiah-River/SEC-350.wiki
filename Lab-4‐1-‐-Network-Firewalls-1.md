@@ -15,7 +15,14 @@
     * [Part 11 - Capturing the rest of the deliverables](#part-11---capturing-the-rest-of-the-deliverables)
 * [Deliverables](#deliverables)
 ## Overview
+In this lab, I worked to configure my firewalls with much stricter policies. This involved setting up a rule to drop packets by default, and then allowing only the relevant traffic through each segment of my network.
+
 ## Objectives
+* Configuring fw01 & fw-mgmt
+* Setting up default logging
+* Setting up drop packet policies
+* Configuring zones to allow specific traffic through
+
 ## Completing the lab
 ### Part 01 - Ensuring connectivity
 To start this lab I had to make sure that each of these following criteria was met:
