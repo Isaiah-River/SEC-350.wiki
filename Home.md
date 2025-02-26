@@ -96,7 +96,7 @@ Upon completion of this course, the student will be able to
 #### [Lab 4-1 - Network Firewalls 1](https://github.com/Isaiah-River/SEC-350/wiki/Lab-4%E2%80%901-%E2%80%90-Network-Firewalls-1)
 > **Overview:**
 >
->
+> In this [lab](https://github.com/user-attachments/files/18985472/SEC-350.Lab.4.1.-.Network.Firewalls.1.pdf), I worked to configure my firewalls with much stricter policies. This involved setting up a rule to drop packets by default, and then allowing only the relevant traffic through each segment of my network.
 
 <!--Back to Top button-->
 <p align="center";>
