@@ -324,6 +324,9 @@ After this, I went to mgmt01 and tried to ssh into web01 using a fake account. I
 
 
 ## Deliverables
+My submission for this lab can be viewed [here](https://github.com/user-attachments/files/18985740/Lab.4.1.-.Network.Firewalls.1.pdf).
+
+
 
 <!--Back to Top button-->
 <p align="center";>
