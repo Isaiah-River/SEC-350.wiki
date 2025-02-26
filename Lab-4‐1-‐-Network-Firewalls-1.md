@@ -15,7 +15,7 @@
     * [Part 11 - Capturing the rest of the deliverables](#part-11---capturing-the-rest-of-the-deliverables)
 * [Deliverables](#deliverables)
 ## Overview
-In this lab, I worked to configure my firewalls with much stricter policies. This involved setting up a rule to drop packets by default, and then allowing only the relevant traffic through each segment of my network.
+In this [lab](https://github.com/user-attachments/files/18985472/SEC-350.Lab.4.1.-.Network.Firewalls.1.pdf), I worked to configure my firewalls with much stricter policies. This involved setting up a rule to drop packets by default, and then allowing only the relevant traffic through each segment of my network.
 
 ## Objectives
 * Configuring fw01 & fw-mgmt
