@@ -110,6 +110,7 @@ I then navigated to web01, and setup a basic index.html file in my Apache direct
 For this next part, I went to configure the connections between the DMZ and LAN network. I began by defining a default policy to drop packets for these networks by running the following commands:
 
 ```
+# Set the default policy to drop packets, and enable logs
 set firewall name LAN-to-DMZ default-action drop
 set firewall name DMZ-to-LAN default-action drop
 set firewall name LAN-to-DMZ enable-default-log
@@ -138,12 +139,17 @@ I took a screenshot for my third deliverable:
 At this point, I went to allow Wazuh agent communications. To do so I ran the following commands on fw01:
 
 ```
+# Allow packets to reach the Wazuh server througgh ports 1514 & 1515/TCP
 set firewall name DMZ-to-LAN rule 10 action accept
 set firewall name DMZ-to-LAN rule 10 destination address 172.16.200.10
 set firewall name DMZ-to-LAN rule 10 destination port 1514,1515
 set firewall name DMZ-to-LAN rule 10 protocol tcp
 set firewall name LAN-to-DMZ rule 1 action accept
 set firewall name LAN-to-DMZ rule 1 state establish enable
+
+# Commit and save changes
+commit
+save
 ```
 
 I took a screenshot of this for my fourth deliverable
@@ -153,20 +159,33 @@ I took a screenshot of this for my fourth deliverable
 
 ### Part 07 - Configure LAN-TO-WAN Firewall
 
+At this point I went on to configure the LAN-to-WAN firewall to allow for my LAN network to reach the internet. To do so I configured fw01 by running the following commands:
+
 ```
+# Set logging and allow policies for the LAN-to-WAN network
 set firewall name LAN-to-WAN enable-default-log
 set firewall name LAN-to-WAN rule 1 action accept
 set zone-policy zone WAN from LAN firewall name LAN-to-WAN
+
+# Commit and save changes
+commit
+save
 ```
 ### Part 08 - Configure WAN-TO-LAN Firewall
 
+Continuing, I then did the WAN-to-LAN side of the network.
 ```
+# Set up logging, default drop policy, and allow policies for the WAN-to-LAN network
 set firewall name WAN-to-LAN default-action drop
 set firewall name WAN-to-LAN enable-default-log
 set firewall name WAN-to-LAN rule 10 state established enable
 set firewall name WAN-to-LAN rule 10 action accept
 set firewall name WAN-to-LAN rule 10 state related enable
 set zone-policy zone LAN from WAN firewall name WAN-to-LAN
+
+# Commit and save changes
+commit
+save
 ```
 
 I then booted up wks01, and tested my connectivity to champlain.edu. I took a screenshot for my fifth deliverable:
@@ -175,20 +194,28 @@ I then booted up wks01, and tested my connectivity to champlain.edu. I took a sc
 
 ### Part 09 - Configure LAN to DMZ Firewall
 
+I moved on and configured the firewall between the LAN and the DMZ by running the following commands to allow my LAN network to reach my webserver:
 ```
+# Open access to the webserver from the LAN network
 set firewall name LAN-to-DMZ rule 10 action accept
 set firewall name LAN-to-DMZ rule 10 source address 172.16.150.0/24
 set firewall name LAN-to-DMZ rule 10 destination address 172.16.50.3
 set firewall name LAN-to-DMZ rule 10 protocol TCP
 set firewall name LAN-to-DMZ rule 10 destination port 80,443
+
+# Open up port 22 over TCP
 set firewall name LAN-to-DMZ rule 20 action accept
 set firewall name LAN-to-DMZ rule 20 source address 172.16.150.10
 set firewall name LAN-to-DMZ rule 20 destination address 172.16.50.0/29
 set firewall name LAN-to-DMZ rule 20 destination port 22
 set firewall name LAN-to-DMZ rule 20 protocol TCP
+
+# Open up DMZ to LAN 
 set firewall name DMZ-to-LAN rule 1 action accept
 set firewall name DMZ-to-LAN rule 1 state establish enable
 set firewall name DMZ-to-LAN rule 1 state related enable
+
+# Commit and save changes
 commit
 save
 ```
@@ -203,6 +230,8 @@ I then attempted to SSH into web01 with an invalid user, pulled up Wazuh, and fo
 ![image](https://github.com/user-attachments/assets/7baf07aa-95be-4903-b7e1-62cba02a1567)
 
 ### Part 10 - Configuring fw-mgmt
+
+At this point I had finished my configuration on fw01, and I went on to now configure the fw-mgmt side. To do so I had to do a lot of similar configuration, to do so I ran the following commands:
 
 ```
 # Set zones
@@ -240,7 +269,7 @@ commit
 save
 ```
 
-I then went to mgmt02, and ran the following commands:
+With this finished, I then went to mgmt02, and ran the following commands:
 
 ```
 wget http://172.16.50.3
