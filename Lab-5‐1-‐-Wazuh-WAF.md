@@ -55,6 +55,8 @@ I took a screenshot of this for my second deliverable:
 
 ![image](https://github.com/user-attachments/assets/4ab520ac-0599-43aa-a9bc-1389a1a4104d)
 
+### Part 02 - Testing malicious HTTP requests against web01
+
 I then went back to web01, and created an index.php file with the following content:
 
 
@@ -85,7 +87,7 @@ I then tried to run the command `cat /etc/passwd`, and took a screenshot for my 
 
 ![image](https://github.com/user-attachments/assets/8f481cc4-9f2e-4e99-841f-c60a14656b24)
 
-I then went to web01, and found the log by running the command 
+I then went to web01, made sure to navigate to my `/var/log/httpd` directory, and found the log for deliverable 04 by running the command `cat error_log | grep /etc/passwd`. I took a screenshot for my fifth deliverable.
 
 ![image](https://github.com/user-attachments/assets/63f48bfc-6c36-4573-b45e-0b0adfb81d67)
 
