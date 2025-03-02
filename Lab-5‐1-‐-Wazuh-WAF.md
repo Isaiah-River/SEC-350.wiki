@@ -34,9 +34,14 @@ sudo systemctl restart httpd
 
 sudo httpd | grep security2
 
-cd /etc/httpd
-cat error_log | grep ModSecurity
+sudo -i 
+cd /var/log/httpd
+head -n20 error_log | grep ModSecurity
 ```
+
+I took a screenshot of the output for my first deliverable:
+
+![image](https://github.com/user-attachments/assets/ad2f3dd9-37a2-412d-ba87-abd105325c95)
 
 ```
 sudo apt upgrade
@@ -81,4 +86,7 @@ I then tried to run the command `cat /etc/passwd`, and took a screenshot for my 
 ![image](https://github.com/user-attachments/assets/8f481cc4-9f2e-4e99-841f-c60a14656b24)
 
 I then went to web01, and found the log by running the command 
+
+![image](https://github.com/user-attachments/assets/63f48bfc-6c36-4573-b45e-0b0adfb81d67)
+
 
