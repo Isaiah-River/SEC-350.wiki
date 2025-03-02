@@ -42,4 +42,12 @@ cat error_log | grep ModSecurity
 sudo apt upgrade
 sudo apt update
 sudo apt install curl -y
+
+curl http://172.16.50.3
 ```
+
+I took a screenshot of this for my second deliverable:
+
+![image](https://github.com/user-attachments/assets/4ab520ac-0599-43aa-a9bc-1389a1a4104d)
+
+
