@@ -76,4 +76,9 @@ After changing the extension of index.html, I rebooted Apache, and then connecte
 
 ![image](https://github.com/user-attachments/assets/15601992-0236-4796-85b7-0ce2a9c60466)
 
+I then tried to run the command `cat /etc/passwd`, and took a screenshot for my fourth deliverable:
+
+![image](https://github.com/user-attachments/assets/8f481cc4-9f2e-4e99-841f-c60a14656b24)
+
+I then went to web01, and found the log by running the command 
 
