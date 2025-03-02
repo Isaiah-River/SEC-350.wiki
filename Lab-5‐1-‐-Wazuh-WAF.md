@@ -13,6 +13,16 @@ set firewall name WAN-to-DMZ rule 1 action accept
 set firewall name WAN-to-DMZ rule 1 state establish enabled
 set firewall name DMZ-to-WAN rule 999 action accept
 set firewall name DMZ-to-WAN rule 999 source address 172.16.50.3
+
+commit
+save
 ```
 
-From here I went and installed mod_security on web01, and the various other dependencies by running the command `sudo yum install mod_security mod_security_crs php php-common php-opcache php-cli php-gd php-curl php-mysqlnd -y`. With these installed, I went back to fw01 and ran the command `set firewall rule name WAN-to-DMZ rule 999 disable` to disable the temporarily rule I set up.
+From here I went and installed mod_security on web01, and the various other dependencies by running the command `sudo yum install mod_security mod_security_crs php php-common php-opcache php-cli php-gd php-curl php-mysqlnd -y`. With these installed, I went back to fw01 and ran the commands to delete the temporary rule I set up:
+
+```
+delete firewall rule name WAN-to-DMZ rule 999
+
+commit
+save
+```
