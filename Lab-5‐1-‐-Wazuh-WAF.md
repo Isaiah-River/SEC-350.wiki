@@ -26,3 +26,20 @@ delete firewall rule name WAN-to-DMZ rule 999
 commit
 save
 ```
+
+I then went back to web01, and ran the following commands to ensure that I had installed mod_security:
+
+```
+sudo systemctl restart httpd
+
+sudo httpd | grep security2
+
+cd /etc/httpd
+cat error_log | grep ModSecurity
+```
+
+```
+sudo apt upgrade
+sudo apt update
+sudo apt install curl -y
+```
