@@ -72,3 +72,8 @@ I then went back to web01, and created an index.php file with the following cont
 </html>
 ```
 
+After changing the extension of index.html, I rebooted Apache, and then connected to my webpage. Here I typed in `/sbin/ifconfig` and hit execute. I took a screenshot for my third deliverable:
+
+![image](https://github.com/user-attachments/assets/15601992-0236-4796-85b7-0ce2a9c60466)
+
+
