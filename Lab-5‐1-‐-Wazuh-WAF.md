@@ -2,7 +2,8 @@
 * [Overview](#overview)
 * [Objectives](#objectives)
 * [Completing the lab](#completing-the-lab)
-    * 
+    * [Part 01 - Adding mod_security, the core rule set and php to web01](#part-01---adding-mod_security-the-core-rule-set-and-php-to-web01)
+    * [Part 02 - Testing malicious HTTP requests against web01](#part-02---testing-malicious-http-requests-against-web01)
 * [Deliverables](#deliverables)
 ## Overview
 In this lab, I modified web01 by adding a web application firewall (WAF).  The Wazuh agent should currently be able to forward Apache error logs so a good deal of the work is already done. After configuring the WAF, I then ran malicious HTTP requests against web01 to see how our WAF performs.
