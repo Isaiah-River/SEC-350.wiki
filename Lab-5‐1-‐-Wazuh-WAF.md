@@ -4,4 +4,15 @@ In this lab, I modified web01 by adding a web application firewall (WAF).  The W
 
 ## Objectives
 ## Completing the lab
-### Part 01 - Configuring the WAF
+### Part 01 - Adding mod_security, the core rule set and php to web01
+
+To start this lab, I went to fw01, and configured a connection between the WAN and DMZ networks for completing some software updates. I did this by running the following commands:
+
+```
+set firewall name WAN-to-DMZ rule 1 action accept
+set firewall name WAN-to-DMZ rule 1 state establish enabled
+set firewall name DMZ-to-WAN rule 999 action accept
+set firewall name DMZ-to-WAN rule 999 source address 172.16.50.3
+```
+
+From here I went and installed mod_security on web01, and the various other dependencies by running the command `sudo yum install mod_security mod_security_crs php php-common php-opcache php-cli php-gd php-curl php-mysqlnd -y`. With these installed, I went back to fw01 and ran the command `set firewall rule name WAN-to-DMZ rule 999 disable` to disable the temporarily rule I set up.
