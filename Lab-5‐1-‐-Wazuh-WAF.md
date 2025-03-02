@@ -91,4 +91,8 @@ I then went to web01, made sure to navigate to my `/var/log/httpd` directory, an
 
 ![image](https://github.com/user-attachments/assets/63f48bfc-6c36-4573-b45e-0b0adfb81d67)
 
+Finally, I went and found the log within Wazuh, and took a screenshot for my sixth deliverable:
+
+![image](https://github.com/user-attachments/assets/9bdb1640-f429-41a3-9308-adee695cf27d)
+
 
