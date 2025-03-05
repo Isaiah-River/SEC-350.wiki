@@ -6,7 +6,7 @@
     * [Part 02 - Testing malicious HTTP requests against web01](#part-02---testing-malicious-http-requests-against-web01)
 * [Deliverables](#deliverables)
 ## Overview
-In this lab, I modified web01 by adding a web application firewall (WAF).  The Wazuh agent should currently be able to forward Apache error logs so a good deal of the work is already done. After configuring the WAF, I then ran malicious HTTP requests against web01 to see how our WAF performs.
+In this [lab](https://github.com/user-attachments/files/19091586/SEC-350.Lab.5.1.Wazuh.WAF.pdf), I modified web01 by adding a web application firewall (WAF). The Wazuh agent should currently be able to forward Apache error logs so a good deal of the work is already done. After configuring the WAF, I then ran malicious HTTP requests against web01 to see how our WAF performs.
 
 ## Objectives
 * 
