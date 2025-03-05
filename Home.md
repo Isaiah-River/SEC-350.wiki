@@ -39,7 +39,7 @@ Students will examine network-based threats whether originating from the Interne
 * Encryption – The Foundation for the Virtual Private Network
 
 ## Course Outcomes:
-Upon completion of this course, the student will be able to
+Upon completion of this course, the student will be able to:
 * The student will be able to segment, defend and establish visibility over an enterprise network.
 * The student will be able to configure network security devices such as network firewalls in order to segment a network and enforce network security policies.
 * The student will be able to research, design and deploy a logging infrastructure in order to gain visibility into enterprise security events.
