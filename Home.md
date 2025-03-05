@@ -22,6 +22,8 @@
         * [Lab 3‐2 ‐ Wazuh](https://github.com/Isaiah-River/SEC-350/wiki#lab-32--wazuh)
     * [Week 4](#week-4)
         * [Lab 4-1 - Network Firewalls 1](#lab-4-1---network-firewalls-1)
+    * [Week 5](#week-5)
+        * [Lab 5‐1 ‐ Wazuh WAF](#lab-51--wazuh-waf)
 
 ## Course Description:
 
