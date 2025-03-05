@@ -98,6 +98,13 @@ Upon completion of this course, the student will be able to
 >
 > In this [lab](https://github.com/user-attachments/files/18985472/SEC-350.Lab.4.1.-.Network.Firewalls.1.pdf), I worked to configure my firewalls with much stricter policies. This involved setting up a rule to drop packets by default, and then allowing only the relevant traffic through each segment of my network.
 
+### Week 5:
+* Lecture
+#### [Lab 5‐1 ‐ Wazuh WAF](https://github.com/Isaiah-River/SEC-350/wiki/Lab-5%E2%80%901-%E2%80%90-Wazuh-WAF)
+> **Overview:**
+> 
+> In this [lab](https://github.com/user-attachments/files/19091586/SEC-350.Lab.5.1.Wazuh.WAF.pdf), I modified web01 by adding a web application firewall (WAF). The Wazuh agent should currently be able to forward Apache error logs so a good deal of the work is already done. After configuring the WAF, I then ran malicious HTTP requests against web01 to see how our WAF performs.
+
 <!--Back to Top button-->
 <p align="center";>
 <a href="#"><img alt="Static Badge" src="https://img.shields.io/badge/Back%20to%20Top%20-%20Back%20to%20Top?style=flat&color=%23555"></a>
