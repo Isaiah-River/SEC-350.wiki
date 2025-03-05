@@ -15,11 +15,13 @@ In this lab, I modified web01 by adding a web application firewall (WAF).  The W
 To start this lab, I went to fw01, and configured a connection between the WAN and DMZ networks for completing some software updates. I did this by running the following commands:
 
 ```
+# Set a temporary network rule to allow traffic between the DMZ and the WAN
 set firewall name WAN-to-DMZ rule 1 action accept
 set firewall name WAN-to-DMZ rule 1 state establish enabled
 set firewall name DMZ-to-WAN rule 999 action accept
 set firewall name DMZ-to-WAN rule 999 source address 172.16.50.3
 
+# Commit and save changes
 commit
 save
 ```
@@ -27,8 +29,10 @@ save
 From here I went and installed mod_security on web01, and the various other dependencies by running the command `sudo yum install mod_security mod_security_crs php php-common php-opcache php-cli php-gd php-curl php-mysqlnd -y`. With these installed, I went back to fw01 and ran the commands to delete the temporary rule I set up:
 
 ```
+# Remove the temporary firewall rule
 delete firewall rule name WAN-to-DMZ rule 999
 
+# Commit and save changes
 commit
 save
 ```
@@ -36,10 +40,11 @@ save
 I then went back to web01, and ran the following commands to ensure that I had installed mod_security:
 
 ```
+# Restart Apache
 sudo systemctl restart httpd
 
+# Check that HTTP has mod_security installed 
 sudo httpd | grep security2
-
 sudo -i 
 cd /var/log/httpd
 head -n20 error_log | grep ModSecurity
@@ -49,7 +54,10 @@ I took a screenshot of the output for my first deliverable:
 
 ![image](https://github.com/user-attachments/assets/ad2f3dd9-37a2-412d-ba87-abd105325c95)
 
+After this I went to rw01, and went to curl my webserver. To do this I first had to install the curl command. I did this with the following commands:
+
 ```
+# Install curl functionality on rw01
 sudo apt upgrade
 sudo apt update
 sudo apt install curl -y
@@ -64,7 +72,6 @@ I took a screenshot of this for my second deliverable:
 ### Part 02 - Testing malicious HTTP requests against web01
 
 I then went back to web01, and created an index.php file with the following content:
-
 
 ```
 <html>
