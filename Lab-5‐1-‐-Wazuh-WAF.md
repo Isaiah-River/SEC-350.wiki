@@ -62,6 +62,7 @@ sudo apt upgrade
 sudo apt update
 sudo apt install curl -y
 
+# Curl the webserver
 curl http://172.16.50.3
 ```
 
