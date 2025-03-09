@@ -28,3 +28,13 @@ sudo systemctl start osqueryd
 sudo systemctl status osqueryd
 ```
 
+### Part 02 - Connecting OSQuery with Wazuh
+Going to mgmt01, I navigated to Wazuh, and then went underneath the Wazuh dropdown menu, selected management, and went to groups. 
+
+![image](https://github.com/user-attachments/assets/62619f0d-bbf8-4b9f-a1d7-1713636319c3)
+
+Here I selected the Linux group, and then went to the Files tab and edited the agent.conf file. Here I populated it with the following lines:
+```
+
+```
+
