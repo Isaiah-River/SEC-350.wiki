@@ -10,6 +10,9 @@ set firewall name DMZ-to-WAN default-action accept
 ```
 On web01:
 ```
+# Install Yum utils
+sudo yum install yum-utils
+
 # Pull the package for OSQuery, and install it.
 curl -L https://pkg.osquery.io/rpm/GPG | sudo tee /etc/pki/rpm-gpg/RPM-GPG-KEY-osquery
 sudo yum-config-manager --add-repo https://pkg.osquery.io/rpm/osquery-s3-rpm.repo
