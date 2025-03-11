@@ -55,6 +55,21 @@ Here I selected the Linux group, and then went to the Files tab and edited the a
 
 ### Part 04 - Using OSQuery
 
+To start working with OSQuery, I ran some basic commands to familiarize myself with the tool.
+
+web01:
+```
+# Enter the OSQuery interace
+sudo osqueryi
+
+# Pull all the uptime information
+select * from uptime;
+
+* Pull a list of users and their account descriptions
+select username, description from users;
+
+```
+
 ### Part 05 - Pros & Cons of OSQuery
 | **Pros**                      |                                                                                                                                                                                                                                           | **Cons**                              |                                                                                                                                                                                               |
 |-------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
