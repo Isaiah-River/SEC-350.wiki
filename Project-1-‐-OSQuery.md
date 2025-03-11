@@ -3,7 +3,9 @@
 ## Objectives
 ## Completing the project
 ### Part 01 - What is OSQuery?
-OSQuery is an open‐source operating system instrumentation framework that transforms your computer into a high‐performance relational database. In essence, it allows you to use familiar SQL queries to extract detailed information about system components, such as running processes, network connections, user accounts, and hardware data—from a wide variety of operating systems. 
+OSQuery is an open‐source operating system instrumentation framework that transforms your computer into a high‐performance relational database. In essence, it allows you to use familiar SQL queries to extract detailed information about system components, such as running processes, network connections, user accounts, and hardware data from a wide variety of operating systems. 
+
+![image](https://github.com/user-attachments/assets/01ceb5f9-4f76-4758-8df7-9a8acc6eb6f8)
 
 
 ### Part 02 - Installing OSQuery
