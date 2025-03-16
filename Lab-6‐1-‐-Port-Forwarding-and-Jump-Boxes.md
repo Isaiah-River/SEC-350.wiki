@@ -47,13 +47,55 @@ After this, I went to rw01, and curled my WAN address with the command `curl htt
 For this next part, I went to repurpose my log01 box as a jump box. To do so I did the following:
 
 ```
-# Set the hostname
-sudo hostname jump01-isaiah
-
 # Remove rsyslog
 sudo yum remove rsyslog -y
 
-# Adjust the networking to give it an address of 172.16.50.4
+# Adjust the networking to give it an address of 172.16.50.4, and a hostname of jump01-isaiah
 nmtui
+
+# Show IP configuration
+ip a
+
+curl http://172.16.50.3
 ```
+
+I then took a screenshot for my third deliverable:
+
+![image](https://github.com/user-attachments/assets/9fc19906-daa1-4a1d-b6fd-f40611ae8796)
+
+### Part 04 - Firewalls and SSH
+
+At this point I adjusted my firewall to allow mgmt to SSH into any box on the DMZ network. To do so, I ran the following commands:
+
+```
+# Remove SSH service to any address
+delete service ssh listen-address 0.0.0.0
+
+# Set SSH service to the MGMT network
+set service ssh listen-address 172.16.150.2
+
+# Commit and save
+commit
+save
+```
+
+### Part 05 - Key generation on rw01
+
+Next up I went to create SSH keys on rw01. To do so, I went to my firewall and temporarily opened up my network to copy keys from one PC to another. I did this through the following commands on fw01.
+
+
+```
+ssh 10.0.17.42
+ssh-keygen -t rsa -C "Isaiah-Sec350"
+cd /home/isaiah/.ssh
+ls
+exit
+
+scp 10.0.17.42:/home/isaiah/.ssh/id_rsa.pub /home/isaiah/.ssh
+
+sudo adduser isaiah-jump
+sudo cp /home/isaiah/.ssh./id_rsa.pub /home/
+```
+
+
 
