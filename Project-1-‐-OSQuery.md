@@ -68,7 +68,7 @@ After this, I adjusted my OSQuery configuration file with the following content 
 {
  "options": {
  "config_plugin": "filesystem",
- "config_plugin": "filesystem",
+ "logger_plugin": "filesystem",
  "utc": "true"
  },
  "schedule": {
