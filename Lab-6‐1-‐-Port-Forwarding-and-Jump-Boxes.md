@@ -127,4 +127,25 @@ I then went to rw01, and ran the command `ssh -i /.ssh/id_rsa isaiah-jump@10.0.1
 
 ### Part 07 - Installing Wazuh agent on jump01
 
+For this part, I went to my Wazuh dashboard, and then to "Agents" and selected "Deploy a new agent". I then selected the following settings:
 
+```
+OS: RPM amd64
+Server Address: 172.16.200.10
+Group: linux
+```
+
+I then copied the command it provided and ran the following on jump01:
+
+```
+curl -o wazuh-agent-4.7.5-1.x86_64.rpm https://packages.wazuh.com/4.x/yum/wazuh-agent-4.7.5-1.x86_64.rpm && sudo WAZUH_MANAGER='172.16.200.10' WAZUH_AGENT_GROUP='linux' rpm -ihv wazuh-agent-4.7.5-1.x86_64.rpm
+
+# Reload daemons, and enable and start the Wazuh agent
+sudo systemctl daemon-reload
+sudo systemctl enable wazuh-agent
+sudo systemctl start wazuh-agent
+```
+
+I then went back into my Wazuh dashboard, and ensured my agent was up and running. I took a screenshot for my fifth deliverable:
+
+![image](https://github.com/user-attachments/assets/4bb8fdf0-d6c0-415c-bbf2-a9a57dccb64e)
