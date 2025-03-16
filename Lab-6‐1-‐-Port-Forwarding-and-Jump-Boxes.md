@@ -121,4 +121,10 @@ commit
 save
 ```
 
+I then went to rw01, and ran the command `ssh -i /.ssh/id_rsa isaiah-jump@10.0.17.142` to remote into jump01 without a password. I took a screenshot for my fourth deliverable:
+
+![image](https://github.com/user-attachments/assets/9f67d0fa-fe2b-4fc7-94b4-4e913f3dc39d)
+
+### Part 07 - Installing Wazuh agent on jump01
+
 
