@@ -104,19 +104,23 @@ sudo chown -R isaiah-jump:isaiah-jump /home/isaiah-jump/.ssh
 After this, I edited my SSH settings by running the command `vi /etc/ssh/sshd_config` and made sure to uncomment the pubkey authentication line. I then ran the command `sudo systemctl restart sshd` to restart the SSH daemon. 
 
 ### Part 06 - Port Forward TCP/22 to Jump
+At this point I went to set up port forwarding of traffic on TCP/22 to my jump box. I did this by running the following commands:
 ```
+# Set up an SSH rule to allow SSH capabilities
 set firewall name WAN-to-DMZ rule 20 action accept
 set firewall name WAN-to-DMZ rule 20 description "ssh capabilities"
 set firewall name WAN-to-DMZ rule 20 destination address 172.16.50.4
 set firewall name WAN-to-DMZ rule 20 destination port 22
 set firewall name WAN-to-DMZ rule 20 protocol tcp
 
+# Set up a NAT to send SSH traffic to jump01.
 set nat destination rule 20 description "ssh to jump"
 set nat destination rule 20 inbound-interface eth0
 set nat destination rule 20 destination port 22
 set nat destination rule 20 protocol tcp
 set nat destination rule 20 translation address 172.16.50.4
 
+# Commit and save
 commit
 save
 ```
