@@ -1,4 +1,9 @@
 # Navigation
+# Navigation
+* [Overview](#overview)
+* [Objectives](#objectives)
+* [Completing the project](#completing-the-project)
+    * 
 ## Overview
 In this project, I worked to familiarize myself with OSQuery, a powerful tool that allows one to make various queries to one's system. I then integrated this into Wazuh with some basic logging. 
 ## Objectives
