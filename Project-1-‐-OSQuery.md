@@ -14,12 +14,14 @@ In this project, I worked to familiarize myself with OSQuery, a powerful tool th
 OSQuery is an open‐source operating system instrumentation framework that transforms your computer into a high‐performance relational database. In essence, it allows you to use familiar SQL queries to extract detailed information about system components, such as running processes, network connections, user accounts, and hardware data from a wide variety of operating systems. 
 
 ### Part 02 - Installing OSQuery
-On fw01:
+
+To install OSQuery, I first needed to allow traffic from the DMZ network to the WAN I did this by running the following commands:
 ```
 # Temporarily allow connection to the WAN to install OSQuery
 set firewall name DMZ-to-WAN default-action accept
 ```
-On web01:
+
+After this I was ready to install the OSQuery. I did so with the following commands:
 ```
 # Install Yum utils
 sudo yum install yum-utils
@@ -38,6 +40,8 @@ sudo systemctl enable osqueryd
 sudo systemctl start osqueryd
 sudo systemctl status osqueryd
 ```
+
+After ensuring that OSQuery was up and running, I moved on to adjusting my configuration for integration with Wazuh.
 
 ### Part 03 - Connecting OSQuery with Wazuh
 Going to mgmt01, I navigated to Wazuh, and then went underneath the Wazuh dropdown menu, selected management, and went to groups. 
@@ -67,14 +71,22 @@ After this, I adjusted my OSQuery configuration file with the following content 
 ```
 {
  "options": {
+ "disable_events": "false",
+ "disable_audit": "false"
+ "enable_syslog": "true",
  "config_plugin": "filesystem",
  "logger_plugin": "filesystem",
- "utc": "true"
+ "utc": "true",
+ "logger_path": "/var/log/osquery",
+ "disable_logging": "false"
+
  },
+
+ // Set some basic scheduled tasks
  "schedule": {
  "system_info": {
  "query": "SELECT hostname, cpu_brand, physical_memory FROM system_info;",
- "interval": 3600
+ "interval": 60
  },
 
  "high_load_average": {
@@ -99,12 +111,14 @@ After this, I adjusted my OSQuery configuration file with the following content 
 }
 ```
 
-I then reloaded OSQuery by running the command `sudo systemctl restart osqueryd`.
+This ensured that logging was on and working, as well as set up several scheduled queries. I also enabled some of the default OSQuery packs. I then reloaded OSQuery by running the command `sudo systemctl restart osqueryd`. After this I navigated back into Wazuh, and then to my OSQuery section. Here I was able to find the scheduled "system_info" query that I set up in the configuration.
+
+![image](https://github.com/user-attachments/assets/b159017b-38b0-4a34-881a-eda87c490f9b)
+
 ### Part 04 - Using OSQuery
 
-To start working with OSQuery, I ran some basic commands to familiarize myself with the tool.
+To start working with the OSQuery interface, I ran some basic commands to familiarize myself with the tool. On web01, I ran the following commands:
 
-web01:
 ```
 # Enter the OSQuery interface
 sudo osqueryi
