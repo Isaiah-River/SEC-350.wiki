@@ -9,7 +9,8 @@
     * [Part 05 - Pros & Cons of OSQuery](#part-05---pros--cons-of-osquery)
     * [Part 06 - Demo Video](#part-06---demo-video)
 ## Overview
-In this project, I worked to familiarize myself with OSQuery, a powerful tool that allows one to make various queries to one's system. I then integrated this into Wazuh with some basic logging. 
+In this [project](https://github.com/user-attachments/files/19268458/SEC-350-.Project.1.-.OSQuery.docx), I worked to familiarize myself with OSQuery, a powerful tool that allows one to make various queries to one's system. I then integrated this into Wazuh with some basic logging. 
+
 ## Objectives
 * Conduct research on OSQuery
 * Install OSQuery on either web01
