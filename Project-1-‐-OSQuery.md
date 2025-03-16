@@ -1,5 +1,4 @@
 # Navigation
-# Navigation
 * [Overview](#overview)
 * [Objectives](#objectives)
 * [Completing the project](#completing-the-project)
