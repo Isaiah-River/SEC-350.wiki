@@ -53,5 +53,7 @@ sudo hostname jump01-isaiah
 # Remove rsyslog
 sudo yum remove rsyslog -y
 
-# 
+# Adjust the networking to give it an address of 172.16.50.4
+nmtui
 ```
+
