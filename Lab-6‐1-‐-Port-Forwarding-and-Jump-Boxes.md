@@ -101,5 +101,6 @@ sudo chmod 600 /home/isaiah-jump/.ssh/authorized_keys
 sudo chown -R isaiah-jump:isaiah-jump /home/isaiah-jump/.ssh
 ```
 
+After this, I edited my SSH settings by running the command `vi /etc/ssh/sshd_config` and made sure to uncomment pubkey authentication. 
 
 
