@@ -140,6 +140,8 @@ select * from uptime;
 select username, description from users;
 ```
 
+Overall, working with OSQuery's interface is relatively simple, it uses an SQL-like language, making it familiar to users who already have some experience working with other databases. It also seems particularly flexible, allowing for a wide range of use-cases.
+
 ### Part 05 - Pros & Cons of OSQuery
 | **Pros**                      |                                                                                                                                                                                                                                           | **Cons**                              |                                                                                                                                                                                               |
 |-------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
