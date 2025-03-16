@@ -94,13 +94,31 @@ exit
 scp 10.0.17.42:/home/isaiah/.ssh/id_rsa.pub /home/isaiah/.ssh
 
 sudo adduser isaiah-jump
-sudo passwd isaiah-jump 
+sudo passwd -d isaiah-jump 
 sudo cp /home/isaiah/.ssh./id_rsa.pub /home/isaiah-jump/.ssh/authorized_keys
 sudo chmod 700 /home/isaiah-jump/.ssh
 sudo chmod 600 /home/isaiah-jump/.ssh/authorized_keys
 sudo chown -R isaiah-jump:isaiah-jump /home/isaiah-jump/.ssh
 ```
 
-After this, I edited my SSH settings by running the command `vi /etc/ssh/sshd_config` and made sure to uncomment pubkey authentication. 
+After this, I edited my SSH settings by running the command `vi /etc/ssh/sshd_config` and made sure to uncomment the pubkey authentication line. I then ran the command `sudo systemctl restart sshd` to restart the SSH daemon. 
+
+### Part 06 - Port Forward TCP/22 to Jump
+```
+set firewall name WAN-to-DMZ rule 20 action accept
+set firewall name WAN-to-DMZ rule 20 description "ssh capabilities"
+set firewall name WAN-to-DMZ rule 20 destination address 172.16.50.4
+set firewall name WAN-to-DMZ rule 20 destination port 22
+set firewall name WAN-to-DMZ rule 20 protocol tcp
+
+set nat destination rule 20 description "ssh to jump"
+set nat destination rule 20 inbound-interface eth0
+set nat destination rule 20 destination port 22
+set nat destination rule 20 protocol tcp
+set nat destination rule 20 translation address 172.16.50.4
+
+commit
+save
+```
 
 
