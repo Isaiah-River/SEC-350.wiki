@@ -31,7 +31,7 @@ sudo yum-config-manager --enable osquery-s3-rpm-repo
 sudo yum install osquery
 
 # Copy the sample configuration to the regular configuration
-sudo cp /opt/osquery/share/osquery/osquery.example.conf /etc/osquery.conf
+sudo cp /opt/osquery/share/osquery/osquery.example.conf /etc/osquery/osquery.conf
 
 # Enable OSQuery on startup, and start the service
 sudo systemctl enable osqueryd
