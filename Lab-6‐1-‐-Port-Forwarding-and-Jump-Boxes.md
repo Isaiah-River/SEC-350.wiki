@@ -42,4 +42,16 @@ After this, I went to rw01, and curled my WAN address with the command `curl htt
 
 ![image](https://github.com/user-attachments/assets/5e5d6cca-5de7-48af-aee1-771329b2b305)
 
-### Part 03 - 
+### Part 03 - Configuring log01 as a jump box
+
+For this next part, I went to repurpose my log01 box as a jump box. To do so I did the following:
+
+```
+# Set the hostname
+sudo hostname jump01-isaiah
+
+# Remove rsyslog
+sudo yum remove rsyslog -y
+
+# 
+```
