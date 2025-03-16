@@ -94,7 +94,11 @@ exit
 scp 10.0.17.42:/home/isaiah/.ssh/id_rsa.pub /home/isaiah/.ssh
 
 sudo adduser isaiah-jump
-sudo cp /home/isaiah/.ssh./id_rsa.pub /home/
+sudo passwd isaiah-jump 
+sudo cp /home/isaiah/.ssh./id_rsa.pub /home/isaiah-jump/.ssh/authorized_keys
+sudo chmod 700 /home/isaiah-jump/.ssh
+sudo chmod 600 /home/isaiah-jump/.ssh/authorized_keys
+sudo chown -R isaiah-jump:isaiah-jump /home/connor.jump/.ssh
 ```
 
 
