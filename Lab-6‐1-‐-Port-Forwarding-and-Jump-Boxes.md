@@ -2,7 +2,13 @@
 * [Overview](#overview)
 * [Objectives](#objectives)
 * [Completing the lab](#completing-the-lab)
-
+    * [Part 01 - Remove static route from rw01](#part-01---remove-static-route-from-rw01)
+    * [Part 02 - Port forwarding](#part-02---port-forwarding)
+    * [Part 03 - Configuring log01 as a jump box](#part-03---configuring-log01-as-a-jump-box)
+    * [Part 04 - Firewalls and SSH](#part-04---firewalls-and-ssh)
+    * [Part 05 - Key generation on rw01](#part-05---key-generation-on-rw01)
+    * [Part 06 - Port Forward TCP/22 to Jump](#part-06---port-forward-tcp22-to-jump)
+    * [Part 07 - Installing Wazuh agent on jump01](#part-07---installing-wazuh-agent-on-jump01)
 * [Deliverables](#deliverables)
 ## Overview
 ## Objectives
@@ -158,3 +164,5 @@ sudo systemctl start wazuh-agent
 I then went back into my Wazuh dashboard, and ensured my agent was up and running. I took a screenshot for my fifth deliverable:
 
 ![image](https://github.com/user-attachments/assets/4bb8fdf0-d6c0-415c-bbf2-a9a57dccb64e)
+
+## Deliverables
