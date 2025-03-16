@@ -92,21 +92,31 @@ save
 
 ### Part 05 - Key generation on rw01
 
-Next up I went to create SSH keys on rw01. To do so, I went to my firewall and temporarily opened up my network to copy keys from one PC to another. I did this through the following commands on fw01.
-
+Next up I went to create SSH keys on rw01, and then copied them over to jump01. To do so I ran the following commands:
 
 ```
+# SSH into rw01
 ssh 10.0.17.42
+
+# Generate a keypair
 ssh-keygen -t rsa -C "Isaiah-Sec350"
-cd /home/isaiah/.ssh
-ls
+
+# Exit out of SSH
 exit
 
+# Secure copy the public key from rw01 to jump01
 scp 10.0.17.42:/home/isaiah/.ssh/id_rsa.pub /home/isaiah/.ssh
 
+# Create a new user
 sudo adduser isaiah-jump
+
+# Remove their password
 sudo passwd -d isaiah-jump 
+
+# Copy the public key to the new users authorized keys 
 sudo cp /home/isaiah/.ssh./id_rsa.pub /home/isaiah-jump/.ssh/authorized_keys
+
+# Adjust permissions
 sudo chmod 700 /home/isaiah-jump/.ssh
 sudo chmod 600 /home/isaiah-jump/.ssh/authorized_keys
 sudo chown -R isaiah-jump:isaiah-jump /home/isaiah-jump/.ssh
