@@ -3,7 +3,12 @@
 * [Overview](#overview)
 * [Objectives](#objectives)
 * [Completing the project](#completing-the-project)
-    * 
+    * [Part 01 - What is OSQuery?](#part-01---what-is-osquery)
+    * [Part 02 - Installing OSQuery](#part-02---installing-osquery)
+    * [Part 03 - Connecting OSQuery with Wazuh](#part-03---connecting-osquery-with-wazuh)
+    * [Part 04 - Using OSQuery](#part-04---using-osquery)
+    * [Part 05 - Pros & Cons of OSQuery](#part-05---pros--cons-of-osquery)
+    * [Part 06 - Demo Video](#part-06---demo-video)
 ## Overview
 In this project, I worked to familiarize myself with OSQuery, a powerful tool that allows one to make various queries to one's system. I then integrated this into Wazuh with some basic logging. 
 ## Objectives
@@ -144,3 +149,4 @@ select username, description from users;
 | SQL-Based Query Language      | Leveraging the familiarity of SQL, OSQuery makes it easier for teams to write and adapt queries without needing to learn a new, proprietary language.                                                                                     | Potential Performance Impact          | If queries are not well-optimized or scheduled too aggressively, the polling mechanism can consume considerable resources, impacting endpoint performance.                                    |
 
 ### Part 06 - Demo Video
+My demo video for the project can be viewed at this [link here](https://drive.google.com/file/d/1EBELfzMXQK9Nfl8dB0KV3Uyr1cbmfChP/view?usp=sharing).
