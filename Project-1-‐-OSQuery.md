@@ -43,13 +43,13 @@ Here I selected the Linux group, and then went to the Files tab and edited the a
 
 ```
 <agent_config>
-	<woodle name="osquery">
+	<wodle name="osquery">
 	    <disabled>no</disabled>
 	    <run_daemon>yes</run_daemon>
 	    <bin_path>/usr/bin/</bin_path>
 	    <log_path>/var/log/osquery/osqueryd.results.log</log_path>
 	    <config_path>/etc/osquery/osquery.conf</config_path>
-	</woodle>
+	</wodle>
 </agent_config>
 ```
 
