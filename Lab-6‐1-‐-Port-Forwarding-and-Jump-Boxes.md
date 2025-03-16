@@ -37,3 +37,9 @@ show nat destination rule 10
 ```
 
 ![image](https://github.com/user-attachments/assets/6c95d4d9-2be6-4c7a-8083-8872d0808e5f)
+
+After this, I went to rw01, and curled my WAN address with the command `curl http://10.0.17.142`. I took a screenshot for my second deliverable:
+
+![image](https://github.com/user-attachments/assets/5e5d6cca-5de7-48af-aee1-771329b2b305)
+
+### Part 03 - 
