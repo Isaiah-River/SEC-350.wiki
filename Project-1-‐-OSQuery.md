@@ -1,6 +1,14 @@
 # Navigation
 ## Overview
+In this project, I worked to familiarize myself with OSQuery, a powerful tool that allows one to make various queries to one's system. I then integrated this into Wazuh with some basic logging. 
 ## Objectives
+* Conduct research on OSQuery
+* Install OSQuery on either web01
+* Demonstrate some of the features of the OSQuery client application
+* Integrate OSQuery with Wazuh
+* Develop an end-to-end demonstration showing an event that is detected through OSQuery and makes it to Wazuh
+* Determining the pros & cons of the tool
+
 ## Completing the project
 ### Part 01 - What is OSQuery?
 OSQuery is an open‐source operating system instrumentation framework that transforms your computer into a high‐performance relational database. In essence, it allows you to use familiar SQL queries to extract detailed information about system components, such as running processes, network connections, user accounts, and hardware data from a wide variety of operating systems. 
