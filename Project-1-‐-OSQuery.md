@@ -152,3 +152,8 @@ Overall, working with OSQuery's interface is relatively simple, it uses an SQL-l
 
 ### Part 06 - Demo Video
 My demo video for the project can be viewed at this [link here](https://drive.google.com/file/d/1EBELfzMXQK9Nfl8dB0KV3Uyr1cbmfChP/view?usp=sharing).
+
+<!--Back to Top button-->
+<p align="center";>
+<a href="#"><img alt="Static Badge" src="https://img.shields.io/badge/Back%20to%20Top%20-%20Back%20to%20Top?style=flat&color=%23555"></a>
+</p>
