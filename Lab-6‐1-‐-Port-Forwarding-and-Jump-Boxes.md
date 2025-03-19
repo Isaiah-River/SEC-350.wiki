@@ -11,9 +11,7 @@
     * [Part 07 - Installing Wazuh agent on jump01](#part-07---installing-wazuh-agent-on-jump01)
 * [Deliverables](#deliverables)
 ## Overview
-In this [lab](https://github.com/user-attachments/files/19341147/SEC-350.Lab.6.1.Port.Forwarding.and.Jump.Boxes.pdf),  I fine tuned my network configurations to remove rw01 static route to my webserver. I also configured port forwarding via NAT for my webserver as well as a ne
-
-wly configured jump box.
+In this [lab](https://github.com/user-attachments/files/19341147/SEC-350.Lab.6.1.Port.Forwarding.and.Jump.Boxes.pdf),  I fine tuned my network configurations to remove rw01 static route to my webserver. I also configured port forwarding via NAT for my webserver as well as a newly configured jump box. I then set up SSH keys between jump01 and rw01, and installed a Wazuh agent on jump01.
 
 ## Objectives
 * Set up NAT to the web server as well as the newly created jump box
