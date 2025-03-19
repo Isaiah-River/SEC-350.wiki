@@ -11,3 +11,6 @@
 * [Lab 4-1 - Network Firewalls 1](https://github.com/Isaiah-River/SEC-350/wiki/Lab-4%E2%80%901-%E2%80%90-Network-Firewalls-1)
 ### [Week 5](https://github.com/Isaiah-River/SEC-350/wiki#week-5)
 * [Lab 5‐1 ‐ Wazuh WAF](https://github.com/Isaiah-River/SEC-350/wiki/Lab-5%E2%80%901-%E2%80%90-Wazuh-WAF)
+### [Week 6]()
+* [Lab 6‐1 ‐ Port Forwarding and Jump Boxes](https://github.com/Isaiah-River/SEC-350/wiki/Lab-6%E2%80%901-%E2%80%90-Port-Forwarding-and-Jump-Boxes)
+* [Project 1 ‐ OSQuery](https://github.com/Isaiah-River/SEC-350/wiki/Project-1-%E2%80%90-OSQuery)
