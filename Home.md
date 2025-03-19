@@ -24,7 +24,9 @@
         * [Lab 4-1 - Network Firewalls 1](#lab-4-1---network-firewalls-1)
     * [Week 5](#week-5)
         * [Lab 5‐1 ‐ Wazuh WAF](#lab-51--wazuh-waf)
-
+    * [Week 6](#week-6)
+        * [Lab 6‐1 ‐ Port Forwarding and Jump Boxes](#lab-61--port-forwarding-and-jump-boxes)
+        * [Project 1 ‐ OSQuery](#project-1--osquery)
 ## Course Description:
 
 Students will examine network-based threats whether originating from the Internet or the local LAN, and learn about ways to protect, detect, and defend the enterprise network from such attacks. The relationship between user network policy and securing the network will also be explored. Students will participate in hands-on experiments and demonstrate their understanding of subject matter via projects and presentations
