@@ -7,11 +7,15 @@
     * [Part 03 - Configuring log01 as a jump box](#part-03---configuring-log01-as-a-jump-box)
     * [Part 04 - Firewalls and SSH](#part-04---firewalls-and-ssh)
     * [Part 05 - Key generation on rw01](#part-05---key-generation-on-rw01)
-    * [Part 06 - Port Forward TCP/22 to Jump](#part-06---port-forward-tcp22-to-jump)
+    * [Part 06 - Port Forward TCP/22 to jump01](#part-06---port-forward-tcp22-to-jump01)
     * [Part 07 - Installing Wazuh agent on jump01](#part-07---installing-wazuh-agent-on-jump01)
 * [Deliverables](#deliverables)
 ## Overview
+In this lab,  I fine tuned my network configurations to remove rw01 static route to my webserver. I also configured port forwarding via NAT for my webserver as well as a newly configured jump box.
 ## Objectives
+* Set up NAT to the web server as well as the newly created jump box
+* Create and share a keypair between jump01 and rw01. 
+* Install a Wazuh agent on jump01
 ## Completing the lab
 ### Part 01 - Remove static route from rw01
 To start this lab, I removed the static route from rw01 and the DMZ network. I did this by running the following commands:
@@ -124,7 +128,7 @@ sudo chown -R isaiah-jump:isaiah-jump /home/isaiah-jump/.ssh
 
 After this, I edited my SSH settings by running the command `vi /etc/ssh/sshd_config` and made sure to uncomment the pubkey authentication line. I then ran the command `sudo systemctl restart sshd` to restart the SSH daemon. 
 
-### Part 06 - Port Forward TCP/22 to Jump
+### Part 06 - Port Forward TCP/22 to jump01
 At this point I went to set up port forwarding of traffic on TCP/22 to my jump box. I did this by running the following commands:
 ```
 # Set up an SSH rule to allow SSH capabilities
