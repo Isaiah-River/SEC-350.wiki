@@ -111,4 +111,8 @@ Finally, I went and found the log within Wazuh, and took a screenshot for my six
 
 ![image](https://github.com/user-attachments/assets/9bdb1640-f429-41a3-9308-adee695cf27d)
 
+<!--Back to Top button-->
+<p align="center";>
+<a href="#"><img alt="Static Badge" src="https://img.shields.io/badge/Back%20to%20Top%20-%20Back%20to%20Top?style=flat&color=%23555"></a>
+</p>
 
