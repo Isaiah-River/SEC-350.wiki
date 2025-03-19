@@ -181,3 +181,8 @@ I then went back into my Wazuh dashboard, and ensured my agent was up and runnin
 ![image](https://github.com/user-attachments/assets/4bb8fdf0-d6c0-415c-bbf2-a9a57dccb64e)
 
 ## Deliverables
+
+<!--Back to Top button-->
+<p align="center";>
+<a href="#"><img alt="Static Badge" src="https://img.shields.io/badge/Back%20to%20Top%20-%20Back%20to%20Top?style=flat&color=%23555"></a>
+</p>
