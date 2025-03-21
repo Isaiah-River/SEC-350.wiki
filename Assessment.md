@@ -1,15 +1,9 @@
 ### fw01
 ```
 configure
-set system host-name fw1-yourname
+
 set interfaces ethernet eth0 description SEC350-WAN
-set interfaces ethernet eth1 description SEC350-DMZ
-set interfaces ethernet eth1 description SEC350-LAN
-
 set interfaces ethernet eth0 address 10.0.17.142/24
-set interfaces ethernet eth1 address 172.16.50.2/29
-set interfaces ethernet eth2 address 172.16.150.2/24
-
 set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
 set system name-server 10.0.17.2
 
