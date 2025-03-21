@@ -35,8 +35,15 @@ Download this script:
 
 https://tinyurl.com/sec350edge01
 
-Start PowerShell from downloads
+Start PowerShell
 ```
-scp ./edge01.sh vyos@10.0.17.142/home/vyos/
+scp ~\Downloads\edge01.sh vyos@10.0.17.142/home/vyos/
+```
+
+edge01:
+
+```
+chmod +x edge01.sh
+./edge01.sh
 ```
 
