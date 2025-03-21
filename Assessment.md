@@ -22,9 +22,14 @@ Adjust internet connection:
 
 ![image](https://github.com/user-attachments/assets/2bbb746e-c923-496e-a75e-d571834b1b37)
 
-Download and run this script:
+Download
 
 https://tinyurl.com/sec350traveler
+
+```
+set-executionpolicy remotesigned
+~/Downloads/rw01.ps1
+```
 
 Download this script:
 
