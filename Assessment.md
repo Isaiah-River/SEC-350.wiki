@@ -23,8 +23,15 @@ Adjust internet connection:
 ![image](https://github.com/user-attachments/assets/2bbb746e-c923-496e-a75e-d571834b1b37)
 
 Download and run this script:
+
 https://tinyurl.com/sec350traveler
 
+Download this script:
 
+https://tinyurl.com/sec350edge01
 
+Start PowerShell from downloads
+```
+scp ./edge01.sh vyos@10.0.17.142/home/vyos/
+```
 
