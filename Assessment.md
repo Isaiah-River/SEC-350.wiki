@@ -1,3 +1,6 @@
+# Part 01 - Temporary Networking Setup
+** NOTE: Set everything to WAN to start **
+
 ## fw01
 ```
 configure
