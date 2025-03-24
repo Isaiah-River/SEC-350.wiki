@@ -25,13 +25,18 @@ set-executionpolicy remotesigned
 ~/Downloads/rw01.ps1
 ```
 
-Download this script:
+Download these scripts:
 
 https://tinyurl.com/sec350edge01
+https://github.com/Isaiah-River/SEC-350/blob/main/Assessment/nginx01/00-installer-config.yaml
 
 Start PowerShell
 ```
 scp ~\Downloads\edge01.sh vyos@10.0.17.142/home/vyos/
+scp ~\Downloads\00-installer-config.yaml champuser@10.0.17.250/home/champuser/
+scp ~\Downloads\nginx01.sh champuser@10.0.17.250/home/champuser/
+scp ~\Downloads\index.html champuser@10.0.17.250/home/champuser/
+
 ```
 
 ## edge01:
@@ -53,6 +58,20 @@ sudo vi /etc/netplan/00-installer-config.yaml
 ```
 sudo netplan apply
 sudo apt update
-sudo apt-get install nginx
+sudo apt-get install nginx -y
+sudo passwd champuser
+sudo adduser isaiah
+sudo passwd isaiah
+```
+
+```
+sudo mv /home/champuser/index.html 
+sudo mv /etc/netplan/00-installer-config.yaml /etc/netplan/00-installer-config.yaml.old
+sudo firewall-cmd --zone=public --add-port=80/tcp --permanent
+sudo firewall-cmd --zone=public --add-port=443/tcp --permanent
+sudo firewall-cmd --reload
+sudo systemctl restart nginx
+sudo cp /home/champuser/00-installer-config.yaml /etc/netplan/00-installer-config.yaml
+sudo netplan apply
 ```
 
