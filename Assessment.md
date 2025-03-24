@@ -1,4 +1,4 @@
-### fw01
+## fw01
 ```
 configure
 
@@ -11,7 +11,7 @@ commit
 save
 ```
 
-### traveler01:
+## traveler01:
 Adjust internet connection:
 
 ![image](https://github.com/user-attachments/assets/2bbb746e-c923-496e-a75e-d571834b1b37)
@@ -34,10 +34,18 @@ Start PowerShell
 scp ~\Downloads\edge01.sh vyos@10.0.17.142/home/vyos/
 ```
 
-edge01:
+## edge01:
 
 ```
 chmod +x edge01.sh
 ./edge01.sh
 ```
 
+## nginx01
+
+
+```
+sudo vi /etc/netplan/00-installer-config.yaml
+```
+
+![image](https://github.com/user-attachments/assets/4d1892c4-463c-4cb6-8aea-f5c0b7cb19c0)
