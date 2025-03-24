@@ -70,6 +70,8 @@ sudo mv /etc/netplan/00-installer-config.yaml /etc/netplan/00-installer-config.y
 sudo firewall-cmd --zone=public --add-port=80/tcp --permanent
 sudo firewall-cmd --zone=public --add-port=443/tcp --permanent
 sudo firewall-cmd --reload
+sudo systemctl start nginx
+sudo systemctl enable nginx
 sudo systemctl restart nginx
 sudo cp /home/champuser/00-installer-config.yaml /etc/netplan/00-installer-config.yaml
 sudo netplan apply
