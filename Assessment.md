@@ -48,4 +48,11 @@ chmod +x edge01.sh
 sudo vi /etc/netplan/00-installer-config.yaml
 ```
 
-![image](https://github.com/user-attachments/assets/4d1892c4-463c-4cb6-8aea-f5c0b7cb19c0)
+![image](https://github.com/user-attachments/assets/41eb0d04-d05d-4cf1-a71e-1bc6d8fc75b2)
+
+```
+sudo netplan apply
+sudo apt update
+sudo apt-get install nginx
+```
+
