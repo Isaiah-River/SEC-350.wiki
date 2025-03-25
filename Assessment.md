@@ -91,17 +91,17 @@ scp ~\Downloads\dhcp\isc-dhcp-server champuser@10.0.17.251/home/champuser/
 ## nginx01:
 
 ```
-chmod +x edge01.sh
+chmod +x nginx01.sh
 cd ~
-./edge01.sh
+./nginx01.sh
 ```
 
 ## dhcp01:
 
 ```
-chmod +x edge01.sh
+chmod +x dhcp01.sh
 cd ~
-./edge01.sh
+./dhcp01.sh
 ```
 
 ## edge01:
