@@ -113,6 +113,8 @@ cd ~
 
 ### Part 04 - Installing Wazuh Agents
 
+## mgmt01
+
 ```
 ssh isaiah@172.16.50.3
 
