@@ -32,8 +32,8 @@ sudo netplan apply
 sudo apt update
 sudo apt-get install nginx -y
 sudo passwd champuser
+sudo adduser isaiah
 sudo adduser isaiah sudo
-sudo passwd isaiah
 ```
 
 
@@ -50,8 +50,8 @@ sudo netplan apply
 sudo apt update
 sudo apt install isc-dhcp-server -y
 sudo passwd champuser
+sudo adduser isaiah
 sudo adduser isaiah sudo
-sudo passwd isaiah
 ```
 
 # Part 02 - Copying scripts to hosts
