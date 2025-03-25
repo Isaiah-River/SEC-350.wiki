@@ -113,4 +113,24 @@ cd ~
 
 ### Part 04 - Installing Wazuh Agents
 
+```
+ssh isaiah@172.16.50.3
+
+wget https://packages.wazuh.com/4.x/apt/pool/main/w/wazuh-agent/wazuh-agent_4.7.5-1_amd64.deb && sudo WAZUH_MANAGER='172.16.50.3' WAZUH_AGENT_GROUP='linux' WAZUH_AGENT_NAME='nginx01' dpkg -i ./wazuh-agent_4.7.5-1_amd64.deb
+
+daemon-reload
+sudo systemctl enable wazuh-agent
+sudo systemctl start wazuh-agent
+
+exit
+
+ssh isaiah@172.16.150.5
+
+wget https://packages.wazuh.com/4.x/apt/pool/main/w/wazuh-agent/wazuh-agent_4.7.5-1_amd64.deb && sudo WAZUH_MANAGER='172.16.150.5' WAZUH_AGENT_GROUP='linux' WAZUH_AGENT_NAME='dhcp01' dpkg -i ./wazuh-agent_4.7.5-1_amd64.deb
+
+daemon-reload
+sudo systemctl enable wazuh-agent
+sudo systemctl start wazuh-agent
+```
+
 ### Part 05 - SSH keys
