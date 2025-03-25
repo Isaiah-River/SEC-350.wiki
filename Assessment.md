@@ -81,3 +81,30 @@ sudo systemctl restart nginx
 sudo netplan apply
 ```
 
+dhcp01:
+```
+sudo vi /etc/netplan/00-installer-config.yaml
+```
+![image](https://github.com/user-attachments/assets/10f95f91-961b-4ca7-a5dc-20d762b28658)
+
+
+
+```
+sudo netplan apply
+sudo apt update
+sudo apt install isc-dhcp-server -y
+sudo passwd champuser
+sudo adduser isaiah sudo
+sudo passwd isaiah
+```
+
+```
+sudo cp /home/champuser/isc-dhcp-server /etc/default/isc-dhcp-server
+sudo cp /home/champuser/dhcpd.conf /etc/dhcp/dhcpd.conf
+sudo ufw allow 67/udp
+sudo ufw allow 68/udp
+sudo ufw reload
+sudo start isc-dhcp-server
+sudo enable isc-dhcp-server
+
+```
