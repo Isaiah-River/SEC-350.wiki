@@ -111,3 +111,6 @@ cd ~
 ./edge01.sh
 ```
 
+### Part 04 - Installing Wazuh Agents
+
+### Part 05 - SSH keys
