@@ -68,15 +68,16 @@ sudo passwd isaiah
 ```
 
 ```
-sudo mv /home/champuser/index.html 
+sudo mv /var/www/html/index.nginx-debian.html /var/www/html/index.nginx-debian.html.old
+sudo cp /home/champuser/index.html /var/www/html/index.html
 sudo mv /etc/netplan/00-installer-config.yaml /etc/netplan/00-installer-config.yaml.old
+sudo cp /home/champuser/00-installer-config.yaml /etc/netplan/00-installer-config.yaml
 sudo firewall-cmd --zone=public --add-port=80/tcp --permanent
 sudo firewall-cmd --zone=public --add-port=443/tcp --permanent
 sudo firewall-cmd --reload
 sudo systemctl start nginx
 sudo systemctl enable nginx
 sudo systemctl restart nginx
-sudo cp /home/champuser/00-installer-config.yaml /etc/netplan/00-installer-config.yaml
 sudo netplan apply
 ```
 
