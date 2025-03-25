@@ -72,16 +72,16 @@ https://github.com/Isaiah-River/SEC-350/blob/main/Assessment
 
 Start PowerShell
 ```
-scp ~\Downloads\edge01.sh vyos@10.0.17.142/home/vyos/
+scp C:\Users\champuser\Downloads\edge01.sh vyos@10.0.17.142:/home/vyos/
 
-scp ~\Downloads\nginx01\00-installer-config.yaml champuser@10.0.17.250/home/champuser/
-scp ~\Downloads\nginx01\nginx01.sh champuser@10.0.17.250/home/champuser/
-scp ~\Downloads\nginx01\index.html champuser@10.0.17.250/home/champuser/
+scp C:\Users\champuser\Downloads\nginx01\00-installer-config.yaml champuser@10.0.17.250:/home/champuser/
+scp C:\Users\champuser\Downloads\nginx01\nginx01.sh champuser@10.0.17.250:/home/champuser/
+scp C:\Users\champuser\Downloads\nginx01\index.html champuser@10.0.17.250:/home/champuser/
 
-scp ~\Downloads\dhcp\00-installer-config.yaml champuser@10.0.17.251/home/champuser/
-scp ~\Downloads\dhcp\dhcp01.sh champuser@10.0.17.251/home/champuser/
-scp ~\Downloads\dhcp\dhcpd.conf champuser@10.0.17.251/home/champuser/
-scp ~\Downloads\dhcp\isc-dhcp-server champuser@10.0.17.251/home/champuser/
+scp C:\Users\champuser\Downloads\dhcp\00-installer-config.yaml champuser@10.0.17.251:/home/champuser/
+scp C:\Users\champuser\Downloads\dhcp\dhcp01.sh champuser@10.0.17.251:/home/champuser/
+scp C:\Users\champuser\Downloads\dhcp\dhcpd.conf champuser@10.0.17.251:/home/champuser/
+scp C:\Users\champuser\Downloads\dhcp\isc-dhcp-server champuser@10.0.17.251:/home/champuser/
 
 ```
 
