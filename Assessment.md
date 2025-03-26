@@ -1,5 +1,5 @@
 # Part 01 - Temporary Networking Setup & Initial Commands
-** NOTE: Set everything to WAN to start **
+**NOTE: Set everything to WAN to start**
 
 ## fw01
 ```
