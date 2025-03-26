@@ -134,5 +134,3 @@ daemon-reload
 sudo systemctl enable wazuh-agent
 sudo systemctl start wazuh-agent
 ```
-
-### Part 05 - SSH keys
