@@ -35,4 +35,12 @@ set firewall name LAN-to-MGMT rule 13 source address '172.16.50.4'
 
 Connecting
 
+Open up tunnel:
 ssh -v -N -L 3390:172.16.200.11:3389 isaiah@10.0.17.142
+
+Open remote desktop:
+![image](https://github.com/user-attachments/assets/d83d3c9a-8a1d-4d4f-b220-2c62559cb7a9)
+
+
+![image](https://github.com/user-attachments/assets/2eaf7500-3937-40c4-beba-0c843b70fb9f)
+
