@@ -26,14 +26,14 @@ set nat destination rule 50 translation port 3389
 set nat destination rule 50 destination port 3389
 
 
-set firewall name LAN-to-MGMT rule 50 action accept
-set firewall name LAN-to-MGMT rule 50 protocol tcp
-set firewall name LAN-to-MGMT rule 50 destination port 3389
-set firewall name LAN-to-MGMT rule 50 source address 172.16.150.0/24
-set firewall name LAN-to-MGMT rule 50 destination address 172.16.200.11
-set nat destination rule 50 inbound-interface eth0
-set nat destination rule 50 translation address 172.16.200.11
-set nat destination rule 50 protocol tcp
-set nat destination rule 50 translation port 3389
-set nat destination rule 50 destination port 3389
+set firewall name LAN-to-MGMT rule 60 action accept
+set firewall name LAN-to-MGMT rule 60 protocol tcp
+set firewall name LAN-to-MGMT rule 60 destination port 3389
+set firewall name LAN-to-MGMT rule 60 source address 172.16.150.0/24
+set firewall name LAN-to-MGMT rule 60 destination address 172.16.200.11
+set nat destination rule 60 inbound-interface eth0
+set nat destination rule 60 translation address 172.16.200.11
+set nat destination rule 60 protocol tcp
+set nat destination rule 60 translation port 3389
+set nat destination rule 60 destination port 3389
 ```
