@@ -14,27 +14,25 @@ I then went to mgmt02's firewall settings, and then to "Advanced settings". Here
 
 ### Part 02 - Adjusting edge01
 
+edge 02 
 ```
-set firewall name DMZ-to-LAN rule 50 action accept
-set firewall name LAN-to-MGMT rule 50 protocol tcp
-set firewall name DMZ-to-LAN rule 50 description "RDP to LAN"
-set firewall name DMZ-to-LAN rule 50 destination address 172.16.150.3
-set firewall name DMZ-to-LAN rule 50 destination port 3389
-set nat destination rule 50 inbound-interface eth0
-set nat destination rule 50 translation address 172.16.150.3
-set nat destination rule 50 protocol tcp
-set nat destination rule 50 translation port 3389
-set nat destination rule 50 destination port 3389
-
-
-set firewall name LAN-to-MGMT rule 60 action accept
-set firewall name LAN-to-MGMT rule 60 protocol tcp
-set firewall name LAN-to-MGMT rule 60 destination port 3389
-set firewall name LAN-to-MGMT rule 60 source address 172.16.150.0/24
-set firewall name LAN-to-MGMT rule 60 destination address 172.16.200.11
-set nat destination rule 60 inbound-interface eth0
-set nat destination rule 60 translation address 172.16.200.11
-set nat destination rule 60 protocol tcp
-set nat destination rule 60 translation port 3389
-set nat destination rule 60 destination port 3389
+set firewall name DMZ-to-LAN rule 15 action 'accept'
+set firewall name DMZ-to-LAN rule 15 description 'jump RDP access to Mgmt02'
+set firewall name DMZ-to-LAN rule 15 destination address '172.16.200.11'
+set firewall name DMZ-to-LAN rule 15 destination port '3389'
+set firewall name DMZ-to-LAN rule 15 protocol 'tcp'
+set firewall name DMZ-to-LAN rule 15 source address '172.16.50.4'
 ```
+fw-mgmt
+```
+set firewall name LAN-to-MGMT rule 13 action 'accept'
+set firewall name LAN-to-MGMT rule 13 description 'jump RDP access to Mgmt02'
+set firewall name LAN-to-MGMT rule 13 destination address '172.16.200.11'
+set firewall name LAN-to-MGMT rule 13 destination port '3389'
+set firewall name LAN-to-MGMT rule 13 protocol 'tcp'
+set firewall name LAN-to-MGMT rule 13 source address '172.16.50.4'
+```
+
+Connecting
+
+ssh -v -N -L 3390:172.16.200.11:3389 isaiah@10.0.17.142
