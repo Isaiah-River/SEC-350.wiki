@@ -16,6 +16,7 @@ I then went to mgmt02's firewall settings, and then to "Advanced settings". Here
 
 ```
 set firewall name DMZ-to-LAN rule 50 action accept
+set firewall name LAN-to-MGMT rule 50 protocol tcp
 set firewall name DMZ-to-LAN rule 50 description "RDP to LAN"
 set firewall name DMZ-to-LAN rule 50 destination address 172.16.150.3
 set firewall name DMZ-to-LAN rule 50 destination port 3389
