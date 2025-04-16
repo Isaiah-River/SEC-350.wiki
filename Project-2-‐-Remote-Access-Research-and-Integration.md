@@ -1,4 +1,4 @@
-$ docker run -d \
+```docker run -d \
   --name=wg-easy \
   -e WG_HOST=172.16.50.4 \
   -e PASSWORD=KWPWG501!123 \
@@ -11,7 +11,7 @@ $ docker run -d \
   --sysctl="net.ipv4.ip_forward=1" \
   --restart unless-stopped \
   weejewel/wg-easy
-
+```
 
 
 # Navigation
