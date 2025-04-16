@@ -8,6 +8,21 @@ For my project I worked alone, as I've been unable to get in touch with my group
 
 ### Part 01 - Installing Wireguard
 
+edge 01
+```
+# Enter Config Mode
+configure
+
+# Firewall Rule used to give WAN access to Jump
+set firewall name DMZ-to-WAN rule 999 action accept
+set firewall name DMZ-to-WAN rule 999 description "Allow Jump to WAN"
+set firewall name DMZ-to-WAN rule 999 source address 172.16.50.4
+
+# Set Config
+commit
+```
+
+jump01
 ```
 # Install Wireguard
 sudo apt install wireguard
