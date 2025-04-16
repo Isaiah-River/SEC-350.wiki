@@ -27,19 +27,19 @@ sudo systemctl status wireguard
 configure
 
 # Allow Wireguard traffic from WAN to JUMP
-set firewall name WAN-to-DMZ rule 20 action accept
-set firewall name WAN-to-DMZ rule 20 description 'Allow Wireguard from WAN to JUMP'
-set firewall name WAN-to-DMZ rule 20 destination address 172.16.50.4
-set firewall name WAN-to-DMZ rule 20 destination port 51820
-set firewall name WAN-to-DMZ rule 20 protocol udp
+set firewall name WAN-to-DMZ rule 25 action accept
+set firewall name WAN-to-DMZ rule 25 description 'Allow Wireguard from WAN to JUMP'
+set firewall name WAN-to-DMZ rule 25 destination address 172.16.50.4
+set firewall name WAN-to-DMZ rule 25 destination port 51820
+set firewall name WAN-to-DMZ rule 25 protocol udp
 
 # Add NAT Forward Rule for Wireguard
-set nat destination rule 20 description 'WG->JUMP'
-set nat destination rule 20 destination port 51820
-set nat destination rule 20 inbound-interface eth0
-set nat destination rule 20 protocol udp
-set nat destination rule 20 translation address 172.16.50.4
-set nat destination rule 20 translation port 51820
+set nat destination rule 25 description 'WG->JUMP'
+set nat destination rule 25 destination port 51820
+set nat destination rule 25 inbound-interface eth0
+set nat destination rule 25 protocol udp
+set nat destination rule 25 translation address 172.16.50.4
+set nat destination rule 25 translation port 51820
 
 # Save Configuration
 commit
