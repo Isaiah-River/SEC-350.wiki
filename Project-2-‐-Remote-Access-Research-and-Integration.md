@@ -24,8 +24,11 @@ commit
 
 jump01
 ```
-# Install Wireguard
-sudo apt install wireguard
+# Install Docker
+curl -sSL https://get.docker.com | sh
+exit
+
+
 
 # Allow Wireguard traffic through Firewalld
 sudo firewall-cmd --add-port=51820/udp --permanent
