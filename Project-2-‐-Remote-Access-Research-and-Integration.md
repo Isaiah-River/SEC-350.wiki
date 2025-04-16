@@ -1,4 +1,5 @@
-```docker run -d \
+```
+  docker run -d \
   --name=wg-easy \
   -e WG_HOST=172.16.50.4 \
   -e PASSWORD=KWPWG501!123 \
