@@ -1,8 +1,3 @@
-```
-docker run -d --name=wg-easy -e WG_HOST=172.16.50.4 -e PASSWORD=KWPWG501 -v ~/.wg-easy:/etc/wireguard -p 51820:51820/udp -p 51821:51821/tcp --cap-add=NET_ADMIN --cap-add=SYS_MODULE --sysctl="net.ipv4.conf.all.src_valid_mark=1" --sysctl="net.ipv4.ip_forward=1" --restart unless-stopped weejewel/wg-easy
-```
-
-
 # Navigation
 ## Overview
 
@@ -29,22 +24,24 @@ commit
 
 jump01
 ```
-# Install Docker
-curl -sSL https://get.docker.com | sh
-exit
+# Install Wireguard
+sudo yum install yum-utils epel-release
+sudo yum-config-manager --setopt=centosplus.includepkgs=kernel-plus --enablerepo=centosplus --save
+sudo sed -e 's/^DEFAULTKERNEL=kernel$/DEFAULTKERNEL=kernel-plus/' -i /etc/sysconfig/kernel
+sudo yum install kernel-plus wireguard-tools
 
+# Reboot VM
+sudo reboot
 
-
-# Allow Wireguard traffic through Firewalld
+# Allow Wireguard traffic through the firwall
 sudo firewall-cmd --add-port=51820/udp --permanent
+sudo firewall-cmd --zone=public --add-masquerade --permanent
 sudo firewall-cmd --reload
-
-sudo systemctl start wireguard
-sudo systemctl status wireguard
 ```
 
 ### Part 02 - Adjusting firewalls to allow for VPN services
 
+Edge01: 
 ```
 # Enter Config Mode
 configure
@@ -68,3 +65,50 @@ set nat destination rule 25 translation port 51820
 commit
 save
 ```
+
+### Part 03 - Configuring Wireguard
+
+```
+# Generate Wireguard Server & Client keypairs
+sudo wg genkey | sudo tee /etc/wireguard/srvkey-private | sudo wg pubkey | sudo tee /etc/wireguard/srvkey-public
+sudo wg genkey | sudo tee /etc/wireguard/client-private | sudo wg pubkey | sudo tee /etc/wireguard/client-public
+
+sudo vi /etc/wireguard/wg0.conf
+```
+
+I then populated the configuration with the following content:
+
+```
+[Interface]
+Address = 10.10.10.1/24
+SaveConfig = true
+PrivateKey = <Insert server private key>
+ListenPort = 51820
+PreUp = sysctl -w net.ipv4.ip_forward=1
+PreUp = iptables -t nat -A PREROUTING -p tcp -d 10.10.10.1 --dport 3389 -j DNAT --to-destination 172.16.200.11:3389
+PreUp = iptables -t nat -A POSTROUTING -o $netadapter
+PostDown = iptables -t nat -D PREROUTING -p tcp -d 10.10.10.1 --dport 3389 -j DNAT --to-destination 172.16.200.11:3389
+PostDown = iptables -t nat -D POSTROUTING -o $netadapter
+
+[Peer]
+PublicKey = <Insert client public key>
+AllowedIPs = 10.10.10.2/24
+PersistentKeepalive = 25
+```
+
+After this, I went to jump01, and downloaded Wireguard. I then created a new tunnel, I then right clicked and edited my tunnel, adding into the following content:
+
+```
+[Interface]
+PrivateKey = <Insert Client Private Key>
+Address = 10.10.10.2/24
+
+[Peer]
+PublicKey = <Insert Server Public Key>
+AllowedIPs = 10.10.10.1/24
+Endpoint = 10.0.17.142:51820
+PersistentKeepalive = 25
+```
+
+![image](https://github.com/user-attachments/assets/0af58e35-c93d-46e0-bd59-73155301d189)
+
