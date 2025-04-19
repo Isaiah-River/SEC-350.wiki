@@ -97,7 +97,7 @@ save
 
 I then went on to finish up my WireGuard configuration.
 
-### Part 03 - Configuring WireGuard
+### Part 04 - Configuring WireGuard and enabling Remote Desktop Services
 
 To start with my Wireguard configuration I went to jump01, and ran the following commands:
 
@@ -151,7 +151,7 @@ After this, I clicked "Activate" on my tunnel and ensured I was able to ping my 
 
 ![image](https://github.com/user-attachments/assets/7afb3aae-ba10-4654-8319-eeb14187ce56)
 
-After this, I used Remote Desktop to remote into `10.10.10.1`, which brought me to my mgmt02 VM.
+After this, I went to mgmt02 and navigated to "Remote Desktop Settings", and then enabled remote desktop. After this I went back to jump01, and used Remote Desktop to remote into `10.10.10.1`, which brought me to my mgmt02 VM.
 
 ![image](https://github.com/user-attachments/assets/e715eb1f-d4ba-48dd-a850-c98306a05579)
 
