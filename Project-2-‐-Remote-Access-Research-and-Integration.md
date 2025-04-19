@@ -14,6 +14,8 @@ For my project, I worked alone, as I've been unable to get in touch with my grou
 * Installing & configuring WireGuard
     * Setting up client and server sides with key pairs and configurations
 * Configuring firewalls to allow WireGuard traffic
+* Remoting from traveler to mgmt02 using WireGuard
+
 ## Completing the project
 
 ### Part 01 - Installing WireGuard
