@@ -1,10 +1,10 @@
 # Navigation
-* Overview
-* Objectives
-* Completing the lab
-    * 
-    * 
-    * 
+* [Overview](#overview)
+* [Objectives](#objectives)
+* [Completing the lab](#completing-the-lab)
+    * []()
+    * []()
+    * []()
 
 ## Overview
 
