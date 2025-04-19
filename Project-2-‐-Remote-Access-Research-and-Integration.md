@@ -1,10 +1,10 @@
 # Navigation
 * [Overview](#overview)
 * [Objectives](#objectives)
-* [Completing the lab](#completing-the-lab)
-    * []()
-    * []()
-    * []()
+* [Completing the project](#completing-the-project)
+    * [Part 01 - Installing WireGuard](#part-01---installing-wireguard)
+    * [Part 02 - Adjusting firewalls to allow for VPN services](#part-02---adjusting-firewalls-to-allow-for-vpn-services)
+    * [Part 03 - Configuring WireGuard](#part-03---configuring-wireguard)
 
 ## Overview
 
