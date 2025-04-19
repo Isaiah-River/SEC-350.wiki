@@ -1,4 +1,11 @@
 # Navigation
+* Overview
+* Objectives
+* Completing the lab
+    * 
+    * 
+    * 
+
 ## Overview
 
 For my project, I worked alone, as I've been unable to get in touch with my groupmate. I decided to focus on WireGuard, a relatively simple and straightforward VPN solution.
