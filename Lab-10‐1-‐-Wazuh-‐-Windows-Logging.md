@@ -3,8 +3,54 @@
 ## Completing the lab
 ### Part 01 - Installing Active Directory on mgmt02
 
-To start this lab, I went to mgmt02, and opened Server Manager. Here I went to "Add roles and features", and added active directory services to mgmt02.
+To start this lab, I went to mgmt02, and opened Server Manager. Here I went to "Add roles and features", and added Active Directory services to mgmt02.
 
 ![image](https://github.com/user-attachments/assets/21c2a347-7324-4b47-b814-722299de7579)
 
-I then installed the service, and then promoted the server, completing my configuration. I selected to create a new forest, which I named "isaiah.local", settting a DSRM password, and keeping my other settings the defaults.
+I then installed the service, and then promoted the server, completing my configuration. I selected to create a new forest, which I named "isaiah.local", setting a DSRM password, and keeping my other settings the defaults.
+
+After this, I went to "Active Directory Users & Computers", and I created a new user within my domain. I made sure to add them to the Administrators group. After this I ran the following commands to set up my DNS services and create a PTR record.
+
+```
+# Setup DNS and make records
+Install-WindowsFeature DNS -IncludeManagementTools
+Add-DnsServerPrimaryZone -NetworkID 172.16.200.0/24 -ReplicationScope “Domain”
+Add-DnsServerPrimaryZone -NetworkID 172.16.150.0/24 -ReplicationScope “Domain”
+Add-DnsServerResourceRecordPtr -Name "11" -ZoneName “200.16.172.in-addr.arpa” -AllowUpdateAny -AgeRecord -PtrDomainName "mgmt02-isaiah.isaiah.local."
+```
+
+### Part 02 - Adjusting configuration to allow wks to communicate with mgmt02
+
+fw-mgmt:
+
+```
+configure
+set firewall name MGMT-to-LAN rule 40 action 'accept'
+set firewall name MGMT-to-LAN rule 40 description 'Windows AD'
+set firewall name MGMT-to-LAN rule 40 source address '172.16.200.11'
+set firewall name MGMT-to-LAN rule 40 source port '53,88,135,137-138,389,445,464,636,3268-3269,1024-65535'
+set firewall name MGMT-to-LAN rule 40 protocol 'tcp_udp'
+set firewall name LAN-to-MGMT rule 41 action 'accept'
+set firewall name LAN-to-MGMT rule 41 description 'Windows AD'
+set firewall name LAN-to-MGMT rule 41 destination address '172.16.200.11'
+set firewall name LAN-to-MGMT rule 41 destination port '53,88,135,137-138,389,445,464,636,3268-3269,1024-65535'
+set firewall name LAN-to-MGMT rule 41 protocol 'tcp_udp'
+commit
+save
+```
+
+dhcp01:
+```
+sudo vi /etc/dhcp/dhcpd.conf
+```
+![image](https://github.com/user-attachments/assets/7b604175-7381-482f-8fed-960cac42b118)
+
+```
+sudo systemctl restart isc-dhcp-server
+```
+
+wks01:
+I then went and adjusted my IPv4 settings, setting my DNS to `172.16.200.11`. I then ran the command `Add-Computer -Domain “isaiah.local” -restart`
+
+![image](https://github.com/user-attachments/assets/6d9e29c4-8593-4769-beda-f5e7195668ac)
+
