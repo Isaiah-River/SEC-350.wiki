@@ -54,3 +54,17 @@ I then went and adjusted my IPv4 settings, setting my DNS to `172.16.200.11`. I 
 
 ![image](https://github.com/user-attachments/assets/6d9e29c4-8593-4769-beda-f5e7195668ac)
 
+After a restart, I logged into my domain account. I then started a PowerShell terminal and ran the following commands:
+
+```
+whoami
+ipconfig /all
+```
+
+I then took a screenshot for my first deliverable:
+
+![image](https://github.com/user-attachments/assets/14a7d2ae-355d-42ef-9818-bf14b4a4a51f)
+
+### Part 03 - Installing Wazuh Agents on wks and mgmt02
+
+For this part, I started by creating a new Wazuh Group by going to my Wazuh dashboard, and navigating to "Management" and then to "Groups". Here I added a new group named "Windows".
