@@ -108,7 +108,13 @@ After this, I went back to my Wazuh dashboard, and refreshed to see my new agent
 
 ![image](https://github.com/user-attachments/assets/893f80c2-33e2-4872-92a6-807cbcc11edc)
 
-I then repeated these steps for wks01.
+I then repeated these steps for wks01, and took a screenshot for my second deliverable:
+
+![image](https://github.com/user-attachments/assets/8f494d39-983b-45fd-a9ca-6d3234762209)
+
+### Part 04 - Testing Wazuh
+
+
 
 
 
