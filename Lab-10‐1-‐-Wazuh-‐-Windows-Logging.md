@@ -69,8 +69,9 @@ I then took a screenshot for my first deliverable:
 
 For this part, I started by creating a new Wazuh Group by going to my Wazuh dashboard, and navigating to "Management" and then to "Groups". Here I added a new group named "Windows".
 
-After this I went to fw-mgmt01, and I ran the following commands to temporarily allow mgmt02 to reach the web. 
+After this I went to fw-mgmt01 and edge01, and I ran the following commands to temporarily allow mgmt02 to reach the web. 
 
+fw-mgmt:
 ```
 set firewall name MGMT-to-LAN rule 40 action 'accept'
 set firewall name MGMT-to-LAN rule 40 description 'Allow mgmt02 to reach the internet'
@@ -78,23 +79,32 @@ set firewall name MGMT-to-LAN rule 40 protocol 'tcp'
 set firewall name MGMT-to-LAN rule 40 destination port '80,443'
 set firewall name MGMT-to-LAN rule 40 source address '172.16.200.11'
 ```
+edge01:
+
+```
+configure
+set firewall name WAN-to-LAN default-action accept
+
+commit
+save
+```
 
 I then went to my Wazuh dashboard, and deployed a new agent, setting the IP and group as necessary. I copied the command it provided and ran it on mgmt02.
 
 ![image](https://github.com/user-attachments/assets/aebf2286-2d58-4796-a4b6-1219c604f6a0)
 
-mgmt01:
-```
-mkdir mgmt
-cd mgmt
-wget 
-https://packages.wazuh.com/4.x/windows/wazuh-agent-4.7.5-1.msi
-```
+After this, I navigated to `C:/Program Files (x86)\ossec-agent`. Here I adjusted my `ossec.conf` file, setting my address for my Wazuh manager:
 
-mgmt02:
-```
-sftp isaiah@172.16.150.10:/home/isaiah/mgmt/wazuh-agent-4.7.5-1.msi ${env:tmp}\wazuh-agent-4.7.5-1.msi
-msiexec.exe /i ${env:tmp}\wazuh-agent-4.7.5-1.msi /q WAZUH_MANAGER='172.16.200.10' WAZUH_REGISTRATION_SERVER='172.16.200.10' WAZUH_AGENT_GROUP='Windows'
+![image](https://github.com/user-attachments/assets/f694cfdf-f3f0-443a-af50-c8890c2b4c24)
 
+I then ran the file win32ui.exe to enter my authentication key. To get my authentication key, I SSHed into my Wazuh manager, and ran the command `sudo /var/ossec/bin/manage_agents`. I deployed an agent for my mgmt02 VM, and then extracted the key. I pasted this into the field for the key, and ran the following commands to restart my Wazuh agent:
+
+```
+NET STOP WazuhSvc
 NET START WazuhSvc
 ```
+
+After this, I went back to my Wazuh dashboard, and refreshed to see my new agent connected. 
+
+![image](https://github.com/user-attachments/assets/893f80c2-33e2-4872-92a6-807cbcc11edc)
+
