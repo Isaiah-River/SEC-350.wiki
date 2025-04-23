@@ -108,3 +108,7 @@ After this, I went back to my Wazuh dashboard, and refreshed to see my new agent
 
 ![image](https://github.com/user-attachments/assets/893f80c2-33e2-4872-92a6-807cbcc11edc)
 
+I then repeated these steps for wks01.
+
+
+
