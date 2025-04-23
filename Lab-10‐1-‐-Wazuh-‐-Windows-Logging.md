@@ -68,3 +68,33 @@ I then took a screenshot for my first deliverable:
 ### Part 03 - Installing Wazuh Agents on wks and mgmt02
 
 For this part, I started by creating a new Wazuh Group by going to my Wazuh dashboard, and navigating to "Management" and then to "Groups". Here I added a new group named "Windows".
+
+After this I went to fw-mgmt01, and I ran the following commands to temporarily allow mgmt02 to reach the web. 
+
+```
+set firewall name MGMT-to-LAN rule 40 action 'accept'
+set firewall name MGMT-to-LAN rule 40 description 'Allow mgmt02 to reach the internet'
+set firewall name MGMT-to-LAN rule 40 protocol 'tcp'
+set firewall name MGMT-to-LAN rule 40 destination port '80,443'
+set firewall name MGMT-to-LAN rule 40 source address '172.16.200.11'
+```
+
+I then went to my Wazuh dashboard, and deployed a new agent, setting the IP and group as necessary. I copied the command it provided and ran it on mgmt02.
+
+![image](https://github.com/user-attachments/assets/aebf2286-2d58-4796-a4b6-1219c604f6a0)
+
+mgmt01:
+```
+mkdir mgmt
+cd mgmt
+wget 
+https://packages.wazuh.com/4.x/windows/wazuh-agent-4.7.5-1.msi
+```
+
+mgmt02:
+```
+sftp isaiah@172.16.150.10:/home/isaiah/mgmt/wazuh-agent-4.7.5-1.msi ${env:tmp}\wazuh-agent-4.7.5-1.msi
+msiexec.exe /i ${env:tmp}\wazuh-agent-4.7.5-1.msi /q WAZUH_MANAGER='172.16.200.10' WAZUH_REGISTRATION_SERVER='172.16.200.10' WAZUH_AGENT_GROUP='Windows'
+
+NET START WazuhSvc
+```
